@@ -16,13 +16,13 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-white/60 bg-white/90 shadow-xl shadow-slate-900/5 backdrop-blur-xl">
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-5 px-4 py-4">
-        <Link href="/" className="flex items-center gap-3" aria-label={business.name}>
-          <span className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-blue-950 text-white shadow-2xl shadow-blue-950/20">
+        <Link href="/" className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3" aria-label={business.name}>
+          <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-950 text-white shadow-2xl shadow-blue-950/20 sm:h-12 sm:w-12">
             <Wrench className="h-6 w-6" aria-hidden="true" />
           </span>
-          <span className="flex flex-col leading-tight">
-            <span className="text-lg font-black text-blue-950">{business.name}</span>
-            <span className="text-sm font-bold text-slate-500">אינסטלציה וביובית 24/7</span>
+          <span className="flex min-w-0 flex-col leading-tight">
+            <span className="truncate text-base font-black text-blue-950 sm:text-lg">{business.name}</span>
+            <span className="truncate text-xs font-bold text-slate-500 sm:text-sm">אינסטלציה וביובית 24/7</span>
           </span>
         </Link>
 
@@ -48,7 +48,7 @@ export function Header() {
           </a>
         </div>
 
-        <details className="group relative lg:hidden">
+        <details className="group relative shrink-0 lg:hidden">
           <summary className="flex h-12 w-12 cursor-pointer list-none items-center justify-center rounded-lg border border-slate-200 bg-white text-blue-950 shadow-lg shadow-slate-200/60 transition hover:bg-blue-50">
             <Menu className="h-6 w-6" aria-hidden="true" />
             <span className="sr-only">פתח תפריט</span>
