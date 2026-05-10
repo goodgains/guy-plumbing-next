@@ -16,7 +16,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-white/60 bg-white/90 shadow-xl shadow-slate-900/5 backdrop-blur-xl">
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:gap-5">
-        <Link href="/" className="flex min-w-0 flex-1 items-center gap-2 overflow-hidden sm:gap-3" aria-label={business.name}>
+        <Link href="/" className="flex min-w-0 flex-1 items-center gap-2 overflow-hidden pr-6 sm:gap-3 sm:pr-0" aria-label={business.name}>
           <span className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-950 text-white shadow-2xl shadow-blue-950/20 sm:inline-flex sm:h-12 sm:w-12">
             <Wrench className="h-6 w-6" aria-hidden="true" />
           </span>
