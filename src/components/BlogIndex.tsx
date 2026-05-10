@@ -1,0 +1,122 @@
+﻿import Image from "next/image";
+import Link from "next/link";
+import { BookOpenCheck, Clock3, ShieldCheck, Wrench } from "lucide-react";
+import { blogPosts } from "@/data/blog-posts";
+import { BlogCard } from "./BlogCard";
+
+const categories = Array.from(new Set(blogPosts.map((post) => post.category)));
+
+export function BlogIndex() {
+  const [featured, ...posts] = blogPosts;
+
+  return (
+    <main>
+      <section className="relative isolate overflow-hidden bg-[#061226] py-24 text-white md:py-32">
+        <Image
+          src="/images/field/sewer-jetting-van.jpeg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover opacity-35"
+          priority
+          aria-hidden="true"
+        />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(239,68,68,0.32),transparent_34%),linear-gradient(135deg,rgba(3,7,18,0.96),rgba(7,23,51,0.86)_48%,rgba(3,7,18,0.96))]" />
+        <div className="absolute inset-0 soft-grid opacity-35" aria-hidden="true" />
+
+        <div className="relative mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1fr_0.72fr] lg:items-end">
+          <div>
+            <p className="text-lg font-black text-red-300">מדריכי אינסטלציה וביובית</p>
+            <h1 className="mt-5 max-w-4xl text-6xl font-black leading-[0.98] tracking-normal md:text-7xl">
+              ידע מקצועי קצר, ברור ושימושי לפני שמזמינים שירות.
+            </h1>
+            <p className="mt-7 max-w-3xl text-2xl leading-10 text-blue-100">
+              מאמרי הבלוג הישנים עברו ניקוי, קיצור ועריכה מחדש כדי לשמור על הערך המקצועי וה-SEO,
+              אבל להרגיש כמו אתר מודרני ולא כמו ארכיון WordPress.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              {categories.slice(0, 7).map((category) => (
+                <span
+                  key={category}
+                  className="rounded-full border border-white/20 bg-white/10 px-5 py-3 text-base font-black text-white backdrop-blur"
+                >
+                  {category}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className="glass-panel rounded-[2rem] p-6">
+            <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
+              {[
+                { icon: BookOpenCheck, label: "מאמרים משוכתבים", value: `${blogPosts.length}` },
+                { icon: ShieldCheck, label: "SEO ישן נשמר", value: "301" },
+                { icon: Clock3, label: "זמינות חירום", value: "24/7" },
+              ].map((item) => {
+                const Icon = item.icon;
+
+                return (
+                  <div key={item.label} className="rounded-[1.35rem] bg-white/10 p-5">
+                    <Icon className="h-7 w-7 text-red-300" aria-hidden="true" />
+                    <p className="mt-4 text-4xl font-black">{item.value}</p>
+                    <p className="mt-1 text-base font-bold text-blue-100">{item.label}</p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#eef3f8] py-20 md:py-28">
+        <div className="mx-auto max-w-7xl px-4">
+          <BlogCard post={featured} featured />
+        </div>
+      </section>
+
+      <section className="bg-white py-20 md:py-28">
+        <div className="mx-auto max-w-7xl px-4">
+          <div className="grid gap-7 lg:grid-cols-3">
+            {posts.map((post) => (
+              <div key={post.slug}>
+                <BlogCard post={post} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden bg-blue-950 py-20 text-white md:py-28">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_10%,rgba(239,68,68,0.25),transparent_32%)]" aria-hidden="true" />
+        <div className="relative mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div className="inline-flex h-24 w-24 items-center justify-center rounded-[1.6rem] bg-red-600 shadow-2xl shadow-red-950/30">
+            <Wrench className="h-11 w-11" aria-hidden="true" />
+          </div>
+          <div>
+            <p className="text-lg font-black text-red-300">צריך פתרון עכשיו?</p>
+            <h2 className="mt-4 text-5xl font-black leading-[1.05] md:text-6xl">
+              מדריך זה טוב. הצפה פעילה דורשת שיחה.
+            </h2>
+            <p className="mt-6 max-w-3xl text-xl leading-9 text-blue-100">
+              אם יש מים פעילים, ריח ביוב חריף, סתימה שחוזרת או חשד לנזילה סמויה, עדיף לקבל הכוונה לפי המקרה בשטח.
+            </p>
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+              <Link
+                href="/צור-קשר"
+                className="inline-flex min-h-16 items-center justify-center rounded-full bg-red-600 px-9 py-4 text-lg font-black text-white shadow-2xl shadow-red-950/30 transition hover:-translate-y-0.5 hover:bg-red-700"
+              >
+                קבל הצעת מחיר
+              </Link>
+              <Link
+                href="/פתיחת-סתימות"
+                className="inline-flex min-h-16 items-center justify-center rounded-full bg-white px-9 py-4 text-lg font-black text-blue-950 transition hover:bg-blue-50"
+              >
+                לשירותי פתיחת סתימות
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

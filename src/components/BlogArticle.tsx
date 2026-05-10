@@ -1,0 +1,207 @@
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowLeft, CalendarDays, CheckCircle2, Clock3, MessageCircle, Phone, ShieldCheck } from "lucide-react";
+import type { BlogPost } from "@/data/blog-posts";
+import { getRelatedBlogPosts } from "@/data/blog-posts";
+import { phoneHref, phoneLabel, whatsappHref } from "@/data/business";
+import { getRelatedServices } from "@/data/site-pages";
+import { articleSchema, breadcrumbSchema, faqSchema, localBusinessSchema } from "@/lib/schema";
+import { Breadcrumbs } from "./Breadcrumbs";
+import { CTASection } from "./CTASection";
+import { FAQ } from "./FAQ";
+import { JsonLd } from "./JsonLd";
+import { RelatedArticles } from "./RelatedArticles";
+
+export function BlogArticle({ post }: { post: BlogPost }) {
+  const relatedServices = getRelatedServices(post.relatedServiceSlugs);
+  const relatedPosts = getRelatedBlogPosts(post, 3);
+
+  return (
+    <>
+      <JsonLd
+        data={[
+          localBusinessSchema(),
+          articleSchema(post),
+          faqSchema(post.faqs),
+          breadcrumbSchema([
+            { name: "בית", path: "/" },
+            { name: "בלוג", path: "/blog" },
+            { name: post.title, path: `/blog/${post.slug}` },
+          ]),
+        ]}
+      />
+      <Breadcrumbs
+        items={[
+          { name: "בלוג", href: "/blog" },
+          { name: post.title, href: `/blog/${post.slug}` },
+        ]}
+      />
+
+      <main>
+        <section className="relative isolate overflow-hidden bg-[#061226] py-24 text-white md:py-32">
+          <Image
+            src={post.image}
+            alt=""
+            fill
+            sizes="100vw"
+            className="object-cover opacity-38"
+            priority
+            aria-hidden="true"
+          />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(239,68,68,0.32),transparent_34%),linear-gradient(135deg,rgba(3,7,18,0.96),rgba(7,23,51,0.82)_48%,rgba(3,7,18,0.98))]" />
+          <div className="absolute inset-0 soft-grid opacity-30" aria-hidden="true" />
+
+          <div className="relative mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1fr_380px] lg:items-end">
+            <div>
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="rounded-full bg-red-600 px-5 py-2 text-sm font-black text-white shadow-lg shadow-red-950/30">
+                  {post.category}
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-bold text-blue-100 backdrop-blur">
+                  <CalendarDays className="h-4 w-4" aria-hidden="true" />
+                  עודכן {new Date(post.updated).toLocaleDateString("he-IL")}
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-bold text-blue-100 backdrop-blur">
+                  <Clock3 className="h-4 w-4" aria-hidden="true" />
+                  {post.readingTime}
+                </span>
+              </div>
+
+              <h1 className="mt-7 max-w-5xl text-5xl font-black leading-[1.02] tracking-normal md:text-7xl">
+                {post.title}
+              </h1>
+              <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">
+                {post.excerpt}
+              </p>
+              <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+                <a
+                  href={phoneHref}
+                  className="inline-flex min-h-16 items-center justify-center gap-3 rounded-full bg-red-600 px-9 py-4 text-lg font-black text-white shadow-2xl shadow-red-950/30 transition hover:-translate-y-0.5 hover:bg-red-700"
+                >
+                  <Phone className="h-6 w-6" aria-hidden="true" />
+                  חייג עכשיו לשירות מהיר
+                </a>
+                <a
+                  href={whatsappHref}
+                  className="inline-flex min-h-16 items-center justify-center gap-3 rounded-full bg-white/95 px-9 py-4 text-lg font-black text-blue-950 shadow-2xl shadow-blue-950/20 transition hover:bg-white"
+                >
+                  <MessageCircle className="h-6 w-6" aria-hidden="true" />
+                  שלח וואטסאפ
+                </a>
+              </div>
+            </div>
+
+            <aside className="glass-panel rounded-[2rem] p-6">
+              <ShieldCheck className="h-9 w-9 text-red-300" aria-hidden="true" />
+              <p className="mt-5 text-3xl font-black">שירות מקצועי, לא ניחושים</p>
+              <p className="mt-4 text-lg leading-8 text-blue-100">
+                המדריך נותן כיוון, אבל תקלה פעילה דורשת אבחון לפי הבית, הצנרת והגישה בשטח.
+              </p>
+              <div className="mt-6 grid gap-3">
+                {post.takeaways.slice(0, 3).map((item) => (
+                  <div key={item} className="rounded-2xl bg-white/10 p-4 text-base font-bold leading-7 text-blue-50">
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section className="bg-[#eef3f8] py-20 md:py-28">
+          <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[minmax(0,1fr)_360px]">
+            <article className="overflow-hidden rounded-[2rem] bg-white shadow-2xl shadow-slate-900/10">
+              <div className="relative aspect-[1.75] overflow-hidden">
+                <Image
+                  src={post.image}
+                  alt={post.imageAlt}
+                  fill
+                  sizes="(min-width: 1024px) 820px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+
+              <div className="p-7 md:p-12">
+                <p className="text-2xl leading-10 text-slate-700 md:text-3xl md:leading-[1.55]">
+                  {post.description}
+                </p>
+
+                <div className="mt-10 rounded-[1.5rem] bg-blue-950 p-7 text-white shadow-2xl shadow-blue-950/20">
+                  <h2 className="text-3xl font-black">מה חשוב לקחת מהמאמר</h2>
+                  <ul className="mt-6 grid gap-4">
+                    {post.takeaways.map((item) => (
+                      <li key={item} className="flex items-start gap-3 text-lg leading-8 text-blue-50">
+                        <CheckCircle2 className="mt-1 h-6 w-6 shrink-0 text-red-300" aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="mt-12 space-y-12">
+                  {post.sections.map((section) => (
+                    <section key={section.title} className="border-t border-slate-200 pt-10 first:border-t-0 first:pt-0">
+                      <h2 className="text-4xl font-black leading-[1.1] text-blue-950 md:text-5xl">
+                        {section.title}
+                      </h2>
+                      <p className="mt-5 text-xl leading-9 text-slate-700">{section.body}</p>
+                      {section.bullets ? (
+                        <ul className="mt-7 grid gap-4 sm:grid-cols-3">
+                          {section.bullets.map((bullet) => (
+                            <li key={bullet} className="rounded-2xl bg-slate-50 p-5 text-base font-bold leading-7 text-slate-700">
+                              {bullet}
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
+                    </section>
+                  ))}
+                </div>
+              </div>
+            </article>
+
+            <aside className="space-y-6 lg:sticky lg:top-28 lg:h-fit">
+              <div className="rounded-[1.6rem] bg-white p-6 shadow-xl shadow-slate-900/8">
+                <h2 className="text-2xl font-black text-blue-950">שירותים קשורים</h2>
+                <div className="mt-5 grid gap-3">
+                  {relatedServices.map((service) => (
+                    <Link
+                      key={service.slug}
+                      href={`/${service.slug}`}
+                      className="group flex items-center justify-between gap-4 rounded-2xl bg-slate-50 px-5 py-4 text-base font-black text-blue-950 transition hover:bg-red-600 hover:text-white"
+                    >
+                      <span>{service.shortTitle}</span>
+                      <ArrowLeft className="h-5 w-5 transition group-hover:-translate-x-1" aria-hidden="true" />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="rounded-[1.6rem] bg-blue-950 p-6 text-white shadow-2xl shadow-blue-950/20">
+                <p className="text-base font-black text-red-300">תקלה פעילה?</p>
+                <h2 className="mt-2 text-3xl font-black">זמינים 24/7</h2>
+                <p className="mt-4 text-base leading-7 text-blue-100">
+                  שלחו תמונה או סרטון, ונכוון אתכם לפי סוג התקלה והאזור.
+                </p>
+                <a
+                  href={phoneHref}
+                  className="mt-6 inline-flex w-full min-h-14 items-center justify-center gap-2 rounded-full bg-red-600 px-5 py-3 text-base font-black text-white transition hover:bg-red-700"
+                >
+                  <Phone className="h-5 w-5" aria-hidden="true" />
+                  {phoneLabel}
+                </a>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <CTASection
+          title="רוצים להבין מה נכון לתקלה שלכם?"
+          text="חייגו או שלחו וואטסאפ עם תמונה קצרה. תקבלו הכוונה ברורה לפני שמתחילים עבודה."
+        />
+        <FAQ items={post.faqs} />
+        <RelatedArticles posts={relatedPosts} title="עוד מדריכים שיעזרו להבין את התקלה" />
+      </main>
+    </>
+  );
+}
