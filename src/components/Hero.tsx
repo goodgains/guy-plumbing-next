@@ -86,23 +86,23 @@ export function Hero({
       <div className="relative mx-auto flex min-h-[inherit] max-w-7xl items-center px-4 py-24 sm:px-6 lg:px-8">
         <div className="w-full">
           <div className="mx-auto min-w-0 max-w-5xl text-center lg:mx-0 lg:mr-0 lg:ml-auto lg:text-right">
-            <p className="glass-panel inline-flex items-center gap-3 rounded-lg px-5 py-3 text-base font-black text-white md:text-lg">
-              <Clock3 className="h-6 w-6 text-red-300" aria-hidden="true" />
+            <p className="glass-panel inline-flex max-w-full items-center justify-center gap-3 rounded-lg px-4 py-3 text-sm font-black leading-6 text-white sm:px-5 sm:text-base md:text-lg">
+              <Clock3 className="h-6 w-6 shrink-0 text-red-300" aria-hidden="true" />
               {eyebrow}
             </p>
 
-            <h1 className="mx-auto mt-9 max-w-4xl break-words text-5xl font-black leading-[1.02] text-white [overflow-wrap:anywhere] [text-wrap:balance] sm:text-6xl md:text-7xl lg:mx-0 xl:max-w-5xl xl:text-8xl">
+            <h1 className="mx-auto mt-9 max-w-4xl break-words text-4xl font-black leading-[1.06] text-white [overflow-wrap:anywhere] [text-wrap:balance] min-[390px]:text-5xl sm:text-6xl md:text-7xl lg:mx-0 xl:max-w-5xl xl:text-8xl">
               {title}
             </h1>
-            <p className="mx-auto mt-8 max-w-4xl break-words text-2xl leading-10 text-blue-50 [overflow-wrap:anywhere] md:text-3xl md:leading-[1.5] lg:mx-0">
+            <p className="mx-auto mt-8 max-w-4xl break-words text-xl leading-9 text-blue-50 [overflow-wrap:anywhere] sm:text-2xl sm:leading-10 md:text-3xl md:leading-[1.5] lg:mx-0">
               {subtitle}
             </p>
 
             <div className="mt-12 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
-              <PhoneButton label={primaryLabel} className="min-h-[76px] px-11 text-xl" />
+              <PhoneButton label={primaryLabel} className="min-h-[72px] w-full px-6 text-lg sm:w-auto sm:px-11 sm:text-xl" />
               <WhatsAppButton
                 label={secondaryLabel}
-                className="min-h-[76px] px-11 text-xl !bg-white/95 !text-blue-950 hover:!bg-white"
+                className="min-h-[72px] w-full px-6 text-lg !bg-white/95 !text-blue-950 hover:!bg-white sm:w-auto sm:px-11 sm:text-xl"
               />
             </div>
 

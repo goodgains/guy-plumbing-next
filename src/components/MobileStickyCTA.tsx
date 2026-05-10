@@ -7,17 +7,17 @@ export function MobileStickyCTA() {
       <div className="grid grid-cols-2 gap-3">
         <a
           href={phoneHref}
-          className="inline-flex min-h-16 min-w-0 items-center justify-center gap-2 rounded-md bg-red-600 px-3 text-base font-black text-white shadow-lg"
+          className="inline-flex min-h-16 min-w-0 items-center justify-center gap-2 rounded-md bg-red-600 px-2 text-sm font-black text-white shadow-lg min-[390px]:text-base"
         >
-          <Phone className="h-6 w-6" aria-hidden="true" />
-          <span>חייג עכשיו</span>
+          <Phone className="h-6 w-6 shrink-0" aria-hidden="true" />
+          <span className="truncate">חייג עכשיו</span>
         </a>
         <a
           href={whatsappHref}
-          className="inline-flex min-h-16 min-w-0 items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-base font-black text-white shadow-lg"
+          className="inline-flex min-h-16 min-w-0 items-center justify-center gap-2 rounded-md bg-emerald-500 px-2 text-sm font-black text-white shadow-lg min-[390px]:text-base"
         >
-          <MessageCircle className="h-6 w-6" aria-hidden="true" />
-          <span>וואטסאפ</span>
+          <MessageCircle className="h-6 w-6 shrink-0" aria-hidden="true" />
+          <span className="truncate">וואטסאפ</span>
         </a>
       </div>
     </div>

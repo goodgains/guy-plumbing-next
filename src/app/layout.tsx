@@ -61,7 +61,7 @@ export default function RootLayout({
       dir="rtl"
       className="h-full antialiased"
     >
-      <body className="flex min-h-full flex-col">
+      <body className="flex min-h-full flex-col overflow-x-hidden">
         <EmergencyBanner />
         <Header />
         <div className="flex flex-1 flex-col">{children}</div>
