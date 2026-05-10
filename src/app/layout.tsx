@@ -7,7 +7,7 @@ import { MobileStickyCTA } from "@/components/MobileStickyCTA";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import "./globals.css";
 
-const isPreviewDeployment = process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production";
+const allowIndexing = process.env.ALLOW_INDEXING === "true";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.baseUrl),
@@ -35,18 +35,18 @@ export const metadata: Metadata = {
       },
     ],
   },
-  robots: isPreviewDeployment
+  robots: allowIndexing
     ? {
+        index: true,
+        follow: true,
+      }
+    : {
         index: false,
         follow: false,
         googleBot: {
           index: false,
           follow: false,
         },
-      }
-    : {
-        index: true,
-        follow: true,
       },
 };
 
