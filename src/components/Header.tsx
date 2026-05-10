@@ -28,7 +28,7 @@ export function Header() {
           <span className="block min-w-0 leading-tight sm:flex sm:flex-1 sm:flex-col">
             <span className="hidden truncate text-lg font-black text-blue-950 sm:block">{business.name}</span>
             <span className="text-sm font-black text-blue-950 sm:hidden">גיא ביובית</span>
-            <span className="hidden truncate text-sm font-bold text-slate-500 sm:block">אינסטלציה וביובית 24/7</span>
+            <span className="hidden truncate text-sm font-bold text-slate-500 sm:block">אינסטלציה וביובית 24/6</span>
           </span>
         </Link>
 

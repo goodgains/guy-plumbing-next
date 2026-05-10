@@ -28,14 +28,14 @@ export function ServiceGrid({ compact = false, slugs }: ServiceGridProps) {
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
           <SectionHeading
             eyebrow="שירותים"
-            title="שירותי שטח עם נראות, ציוד ואחריות של חברה רצינית"
-            text="בחרו את סוג התקלה וקבלו טיפול ממוקד: ביובית, אינסטלציה, צילום קווים, איתור נזילות ושאיבות חירום."
+            title="שירותי שטח שמטפלים במקור התקלה, לא רק בסימפטום"
+            text="ביובית, אינסטלציה, צילום קווים, איתור נזילות ושאיבות חירום. כל שירות בנוי סביב אבחון ברור, ציוד מתאים ועבודה שמחזירה לכם שקט מהר."
             tone="light"
           />
           <div className="glass-panel hidden rounded-lg p-6 text-white lg:block">
-            <p className="text-4xl font-black">24/7</p>
+            <p className="text-4xl font-black">24/6</p>
             <p className="mt-2 text-lg font-bold leading-8 text-blue-100">
-              שירות חירום עם תיאום מהיר, אבחון ברור וציוד שמתאים למה שקורה בשטח.
+              שירות חירום עם תיאום מהיר, אבחון ברור וציוד שמתאים למה שקורה בשטח, בלי ניפוח ובלי הבטחות ריקות.
             </p>
           </div>
         </div>

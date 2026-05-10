@@ -1,6 +1,6 @@
 ﻿import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, CheckCircle2, PhoneCall, Truck, Wrench } from "lucide-react";
+import { ArrowLeft, CheckCircle2, ClipboardCheck, Gauge, PhoneCall, Search, ShieldCheck, Truck, Wrench } from "lucide-react";
 import { business } from "@/data/business";
 import { BeforeAfter } from "./BeforeAfter";
 import { CityGrid } from "./CityGrid";
@@ -15,9 +15,9 @@ import { TrustBadges } from "./TrustBadges";
 
 const homeFaq = [
   {
-    question: "האם השירות זמין 24/7?",
+    question: "האם השירות זמין 24/6?",
     answer:
-      "כן. לתקלות חירום כמו הצפות, סתימות קשות ונזילות פעילות ניתן לקבל מענה 24/7 לפי זמינות צוותים באזור.",
+      "כן. לתקלות חירום כמו הצפות, סתימות קשות ונזילות פעילות ניתן לקבל מענה 24/6 לפי זמינות צוותים באזור.",
   },
   {
     question: "באילו אזורים אתם עובדים?",
@@ -38,21 +38,48 @@ const homeFaq = [
 export { homeFaq };
 
 const reasons = [
-  "מענה לתקלות דחופות בדירות, עסקים וחניונים.",
-  "בדיקה מסודרת לפני שמתחילים לפתוח קיר, ריצוף או קו ביוב.",
-  "אינסטלטור, ביובית, מצלמה ואיתור נזילות תחת קורת גג אחת.",
-  "הסבר ברור לדיירים, ועד בית או בעל עסק לפני ביצוע העבודה.",
-  "היכרות עם תשתיות ישנות, שורשים, שומנים וקווי ניקוז עמוסים.",
-  "משאירים מקום מסודר ומוודאים זרימה לפני שעוזבים.",
+  "מקצועיות אמיתית בשטח: אבחון לפני פעולה, לא ניחושים ולא תיקונים מיותרים.",
+  "הגעה מהירה עם ציוד שמתאים לתקלה, מהדירה ועד קו הביוב הראשי.",
+  "ביובית, מצלמת קווים, ציוד איתור וכלי פתיחה תחת אחריות אחת.",
+  "הסבר ברור לדיירים, ועד בית או בעל עסק לפני שמתחילים לעבוד.",
+  "ניסיון עם תשתיות ישנות, שורשים, שומנים, הצפות וקווי ניקוז עמוסים.",
+  "מחירים הוגנים, עבודה מסודרת ובדיקה שהבעיה באמת נפתרה.",
+];
+
+const processSteps = [
+  {
+    number: "01",
+    title: "שיחה קצרה שמכוונת נכון",
+    text: "מבינים אם מדובר בסתימה, הצפה, נזילה או קו ביוב, ושואלים את הפרטים שעוזרים להגיע מוכנים.",
+    icon: PhoneCall,
+  },
+  {
+    number: "02",
+    title: "אבחון בשטח לפני עבודה",
+    text: "בודקים נקודות ניקוז, קווי מים, סימני רטיבות וגישה לביובית לפני שמחליטים על פעולה.",
+    icon: Search,
+  },
+  {
+    number: "03",
+    title: "טיפול עם ציוד מתאים",
+    text: "משתמשים בביובית, מצלמה, ציוד פתיחה או איתור לפי מה שהתקלה באמת דורשת.",
+    icon: Gauge,
+  },
+  {
+    number: "04",
+    title: "בדיקה והסבר בסיום",
+    text: "מוודאים זרימה, מסבירים מה בוצע ונותנים המלצה פשוטה כדי לצמצם חזרה של התקלה.",
+    icon: ClipboardCheck,
+  },
 ];
 
 export function HomeSections() {
   return (
     <>
       <Hero
-        eyebrow="זמינים 24/7 לשירות חירום"
-        title="אינסטלטור וביובית 24/7"
-        subtitle="שירות שטח מהיר לבתים, עסקים ובניינים: פתיחת סתימות, שאיבות ביוב, איתור נזילות וצילום קווי ביוב עם ציוד מתאים כבר מההגעה."
+        eyebrow="זמינים 24/6 לשירות חירום"
+        title="גיא האינסטלטור ושירותי ביובית"
+        subtitle="שירות שטח מקצועי, מהיר ואמין לבעיות אינסטלציה וביוב: פתיחת סתימות, שאיבות, איתור נזילות וצילום קווי ביוב עם ציוד אמיתי שמגיע מוכן לעבודה."
         image="/images/field/sewer-jetting-van.jpeg"
         imageAlt="ביובית מקצועית לשירות אינסטלציה וביוב"
         primaryLabel="חייג עכשיו"
@@ -78,7 +105,7 @@ export function HomeSections() {
             <SectionHeading
               eyebrow="למה לבחור בנו"
               title="שירות מקומי שמרגיש יציב, ברור ומקצועי מהרגע הראשון"
-              text="בתקלות מים וביוב צריך להגיע מהר, אבל לא לעבוד על עיוור. קודם מבינים איפה התקלה, מסבירים מה רואים בשטח, מטפלים בצורה ממוקדת ובודקים שהקו או הצנרת חזרו לעבוד."
+              text="בתקלות מים וביוב צריך להגיע מהר, אבל גם לעבוד חכם. קודם מבינים את מקור הבעיה, מסבירים מה רואים בשטח, מטפלים בצורה ממוקדת ובודקים שהקו או הצנרת חזרו לעבוד כמו שצריך."
               tone="light"
             />
             <div className="mt-12 flex flex-col gap-4 sm:flex-row">
@@ -152,7 +179,7 @@ export function HomeSections() {
               </p>
             </div>
             <div className="space-y-4 border-t border-white/15 pt-7">
-              {["פתיחת סתימות", "איתור נזילות", "שירות חירום 24/7"].map((item) => (
+              {["פתיחת סתימות", "איתור נזילות", "שירות חירום 24/6"].map((item) => (
                 <p key={item} className="flex items-center gap-3 text-xl font-black text-white">
                   <CheckCircle2 className="h-6 w-6 text-emerald-600" aria-hidden="true" />
                   {item}
@@ -166,6 +193,55 @@ export function HomeSections() {
               לעמוד אינסטלטור
               <ArrowLeft className="h-6 w-6" aria-hidden="true" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden bg-[#061226] py-24 text-white md:py-32">
+        <div className="absolute inset-0 soft-grid opacity-25" aria-hidden="true" />
+        <Image
+          src="/images/field/sewer-jetting-van.jpeg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover object-[center_42%] opacity-[0.18] brightness-[0.65] contrast-[1.12]"
+          aria-hidden="true"
+        />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,#061226,rgba(6,18,38,0.88)_42%,#061226)]" aria-hidden="true" />
+        <div className="relative mx-auto max-w-7xl px-4">
+          <div className="grid gap-12 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
+            <SectionHeading
+              eyebrow="איך אנחנו עובדים"
+              title="תהליך ברור, רגוע ומקצועי גם כשהתקלה דחופה"
+              text="המטרה היא לפתור מהר, אבל בלי לחץ מיותר ובלי עבודה לא מדויקת. כל שלב בנוי כדי להבין, לטפל ולוודא שהבעיה באמת מאחוריכם."
+              tone="light"
+            />
+            <div className="hidden items-center gap-3 rounded-lg border border-white/15 bg-white/[0.08] p-5 text-blue-100 backdrop-blur md:flex">
+              <ShieldCheck className="h-9 w-9 shrink-0 text-red-300" aria-hidden="true" />
+              <p className="text-lg font-bold leading-8">
+                עבודה שקופה: אבחון, הצעת פעולה, טיפול ובדיקה בסיום.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {processSteps.map((step) => {
+              const Icon = step.icon;
+
+              return (
+                <article key={step.number} className="group relative overflow-hidden rounded-lg border border-white/12 bg-white/[0.07] p-6 backdrop-blur transition hover:-translate-y-1 hover:bg-white/[0.1] md:p-7">
+                  <div className="absolute -left-10 -top-10 h-28 w-28 rounded-full bg-red-500/12 blur-2xl transition group-hover:bg-red-500/20" aria-hidden="true" />
+                  <div className="relative flex items-center justify-between gap-4">
+                    <span className="text-4xl font-black text-red-300">{step.number}</span>
+                    <span className="flex h-14 w-14 items-center justify-center rounded-lg bg-white text-blue-950 shadow-2xl shadow-blue-950/20">
+                      <Icon className="h-7 w-7" aria-hidden="true" />
+                    </span>
+                  </div>
+                  <h3 className="relative mt-8 text-2xl font-black text-white">{step.title}</h3>
+                  <p className="relative mt-4 text-lg leading-8 text-blue-100">{step.text}</p>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>

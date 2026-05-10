@@ -12,14 +12,14 @@ const allowIndexing = process.env.ALLOW_INDEXING === "true";
 export const metadata: Metadata = {
   metadataBase: new URL(business.baseUrl),
   title: {
-    default: "אינסטלטור וביובית 24/7 | גיא אינסטלציה וביובית",
+    default: "גיא האינסטלטור ושירותי ביובית 24/6 | גיא אינסטלציה וביובית",
     template: "%s | גיא אינסטלציה וביובית",
   },
   description:
-    "שירות אינסטלטור וביובית 24/7 לפתיחת סתימות, שאיבות ביוב, איתור נזילות, צילום קווי ביוב ושאיבת הצפות.",
+    "שירות אינסטלטור וביובית 24/6 לפתיחת סתימות, שאיבות ביוב, איתור נזילות, צילום קווי ביוב ושאיבת הצפות.",
   applicationName: business.name,
   openGraph: {
-    title: "אינסטלטור וביובית 24/7",
+    title: "גיא האינסטלטור ושירותי ביובית 24/6",
     description:
       "שירות מהיר, מקצועי ואמין לפתיחת סתימות, שאיבות ביוב, איתור נזילות וצילום קווי ביוב.",
     url: business.baseUrl,

@@ -1,36 +1,46 @@
-import { BadgeCheck, Clock3, ShieldCheck, Sparkles } from "lucide-react";
+import Image from "next/image";
+import { BadgeCheck, Clock3, Gauge, ShieldCheck } from "lucide-react";
 
 const badges = [
   {
-    stat: "24/7",
-    title: "זמינות חירום",
-    text: "מענה לתקלות דחופות, הצפות וסתימות קשות.",
+    stat: "24/6",
+    title: "מענה לתקלות דחופות",
+    text: "כשמים עולים, ריח ביוב מתפשט או קו נסתם, מקבלים הכוונה מהירה וברורה.",
     icon: Clock3,
   },
   {
     stat: "מהיר",
-    title: "הגעה לשטח",
-    text: "תיאום לפי אזור, דחיפות וסוג התקלה.",
+    title: "הגעה ממוקדת",
+    text: "מתאמים לפי עיר, סוג נכס ודחיפות כדי להגיע עם הכלים הנכונים.",
     icon: BadgeCheck,
   },
   {
-    stat: "שנים",
-    title: "ניסיון מקצועי",
-    text: "עבודה עם דירות, עסקים, ועדי בתים ותשתיות ביוב.",
-    icon: ShieldCheck,
+    stat: "ציוד",
+    title: "ביובית ואיתור מתקדם",
+    text: "ציוד שטיפה, שאיבה, צילום קווים ואיתור נזילות לפי צורך אמיתי.",
+    icon: Gauge,
   },
   {
-    stat: "נקי",
-    title: "אחריות ושקיפות",
-    text: "הסבר ברור, טיפול מסודר וסיום נקי ככל האפשר.",
-    icon: Sparkles,
+    stat: "אמין",
+    title: "שקיפות ומחיר הוגן",
+    text: "הסבר לפני עבודה, טיפול מסודר ובדיקה שהתקלה נפתרה.",
+    icon: ShieldCheck,
   },
 ];
 
 export function TrustBadges() {
   return (
-    <section className="relative z-10 -mt-24 bg-[#061226] px-4 pb-16">
-      <div className="glass-panel mx-auto grid max-w-7xl gap-1 rounded-lg p-3 text-white md:grid-cols-4">
+    <section className="relative z-10 -mt-24 overflow-hidden bg-[#061226] px-4 pb-16">
+      <Image
+        src="/images/field/sewer-jetting-van.jpeg"
+        alt=""
+        fill
+        sizes="100vw"
+        className="object-cover object-[center_42%] opacity-20 blur-[1px]"
+        aria-hidden="true"
+      />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,38,0.76),#061226)]" aria-hidden="true" />
+      <div className="glass-panel relative mx-auto grid max-w-7xl gap-1 rounded-lg p-3 text-white md:grid-cols-4">
         {badges.map((badge) => {
           const Icon = badge.icon;
 

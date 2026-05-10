@@ -6,7 +6,7 @@ import { cities } from "@/data/cities";
 import { mainServices } from "@/data/services";
 
 const footerTrust = [
-  { label: "שירות חירום", value: "24/7", icon: Clock3 },
+  { label: "שירות חירום", value: "24/6", icon: Clock3 },
   { label: "ביובית וציוד שטח", value: "מוכן", icon: Truck },
   { label: "עבודה מסודרת", value: "שקופה", icon: ShieldCheck },
 ];
@@ -33,7 +33,7 @@ export function Footer() {
               {business.name}
             </h2>
             <p className="mt-6 max-w-3xl text-xl leading-9 text-blue-100">
-              שירותי אינסטלציה וביובית 24/7 לבית, לעסק ולבניינים משותפים באזורי המרכז, השפלה והדרום. עבודה נקייה, אבחון ברור וציוד שטח מקצועי.
+              שירותי אינסטלציה וביובית 24/6 לבית, לעסק ולבניינים משותפים באזורי המרכז, השפלה והדרום. עבודה נקייה, אבחון ברור וציוד שטח מקצועי.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <a

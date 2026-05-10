@@ -7,7 +7,7 @@ export function EmergencyBanner() {
       <div className="mx-auto flex w-full max-w-7xl items-center justify-center gap-3 px-4 py-2.5 text-center text-sm font-black sm:justify-between sm:py-3 sm:text-right sm:text-base">
         <div className="inline-flex min-w-0 max-w-full items-center justify-center gap-2">
           <Clock3 className="h-5 w-5 shrink-0" aria-hidden="true" />
-          <span className="min-w-0 leading-6">זמינים 24/7 לתקלות חירום, הצפות, סתימות ונזילות</span>
+          <span className="min-w-0 leading-6">זמינים 24/6 לתקלות חירום, הצפות, סתימות ונזילות</span>
         </div>
         <div className="hidden sm:block">
           <PhoneButton

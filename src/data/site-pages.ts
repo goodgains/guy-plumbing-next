@@ -34,7 +34,7 @@ function serviceToPage(service: Service): SitePage {
     title: service.title,
     seoTitle: service.seoTitle,
     description: service.description,
-    eyebrow: "שירות מקצועי 24/7",
+    eyebrow: "שירות מקצועי 24/6",
     heroTitle: service.heroTitle,
     heroSubtitle: service.heroSubtitle,
     image: service.image,
@@ -74,11 +74,11 @@ function serviceToPage(service: Service): SitePage {
 function plumberCityPage(city: City): SitePage {
   return {
     slug: city.plumberSlug,
-    title: `אינסטלטור ${city.phrase} 24/7`,
-    seoTitle: `אינסטלטור ${city.phrase} 24/7 | פתיחת סתימות, נזילות ושירות חירום`,
-    description: `מחפשים אינסטלטור ${city.phrase}? שירות מהיר 24/7 לפתיחת סתימות, איתור נזילות, תיקוני צנרת ושירות חירום. חייגו עכשיו לקבלת שירות.`,
+    title: `אינסטלטור ${city.phrase} 24/6`,
+    seoTitle: `אינסטלטור ${city.phrase} 24/6 | פתיחת סתימות, נזילות ושירות חירום`,
+    description: `מחפשים אינסטלטור ${city.phrase}? שירות מהיר 24/6 לפתיחת סתימות, איתור נזילות, תיקוני צנרת ושירות חירום. חייגו עכשיו לקבלת שירות.`,
     eyebrow: `שירות אינסטלציה ${city.phrase}`,
-    heroTitle: `אינסטלטור ${city.phrase} 24/7`,
+    heroTitle: `אינסטלטור ${city.phrase} 24/6`,
     heroSubtitle: `${city.plumbingNeed} זמינים למענה מהיר, עבודה נקייה והסבר ברור לפני ביצוע.`,
     image: "/images/field/yard-leak-repair-worksite.jpeg",
     imageAlt: `אינסטלטור מקצועי ${city.phrase}`,
@@ -111,7 +111,7 @@ function plumberCityPage(city: City): SitePage {
       city.plumberFaq,
       {
         question: `האם יש אינסטלטור חירום ${city.phrase}?`,
-        answer: `כן. במקרי חירום ${city.phrase}, כמו הצפה, נזילה פעילה או סתימה קשה, ניתן לקבל מענה 24/7 לפי זמינות צוותים באזור.`,
+        answer: `כן. במקרי חירום ${city.phrase}, כמו הצפה, נזילה פעילה או סתימה קשה, ניתן לקבל מענה 24/6 לפי זמינות צוותים באזור.`,
       },
       {
         question: `אילו עבודות אינסטלציה מבצעים ${city.phrase}?`,
@@ -133,11 +133,11 @@ function plumberCityPage(city: City): SitePage {
 function sewerCityPage(city: City): SitePage {
   return {
     slug: city.sewerSlug,
-    title: `ביובית ${city.phrase} 24/7`,
-    seoTitle: `ביובית ${city.phrase} 24/7 | שאיבות ביוב, פתיחת סתימות וצילום קווים`,
-    description: `מחפשים ביובית ${city.phrase}? שירות מהיר 24/7 לשאיבות ביוב, פתיחת סתימות קשות, צילום קווי ביוב ושאיבת הצפות. חייגו עכשיו לקבלת שירות.`,
+    title: `ביובית ${city.phrase} 24/6`,
+    seoTitle: `ביובית ${city.phrase} 24/6 | שאיבות ביוב, פתיחת סתימות וצילום קווים`,
+    description: `מחפשים ביובית ${city.phrase}? שירות מהיר 24/6 לשאיבות ביוב, פתיחת סתימות קשות, צילום קווי ביוב ושאיבת הצפות. חייגו עכשיו לקבלת שירות.`,
     eyebrow: `שירות ביובית ${city.phrase}`,
-    heroTitle: `ביובית ${city.phrase} 24/7`,
+    heroTitle: `ביובית ${city.phrase} 24/6`,
     heroSubtitle: `${city.sewerNeed} שירות מהיר לשאיבה, שטיפה בלחץ, פתיחת סתימות וצילום קווי ביוב.`,
     image: "/images/field/sewer-jetting-van.jpeg",
     imageAlt: `ביובית מקצועית ${city.phrase}`,
@@ -171,7 +171,7 @@ function sewerCityPage(city: City): SitePage {
       city.sewerFaq,
       {
         question: `כמה מהר ניתן להזמין ביובית ${city.phrase}?`,
-        answer: `במקרי חירום ${city.phrase}, כמו הצפה או קו ביוב חסום, ניתן לקבל מענה מהיר 24/7 לפי זמינות צוותים וגישה למשאית.`,
+        answer: `במקרי חירום ${city.phrase}, כמו הצפה או קו ביוב חסום, ניתן לקבל מענה מהיר 24/6 לפי זמינות צוותים וגישה למשאית.`,
       },
       {
         question: `אילו שירותי ביובית זמינים ${city.phrase}?`,
@@ -291,7 +291,7 @@ const aboutPage: SitePage = {
     {
       question: "האם ניתן לקבל שירות חירום?",
       answer:
-        "כן. במקרי חירום כמו נזילה פעילה, סתימה קשה או הצפה ניתן לקבל מענה 24/7 לפי זמינות צוותים באזור.",
+        "כן. במקרי חירום כמו נזילה פעילה, סתימה קשה או הצפה ניתן לקבל מענה 24/6 לפי זמינות צוותים באזור.",
     },
   ],
   relatedServiceSlugs: ["אינסטלטור", "ביובית", "איתור-נזילות", "פתיחת-סתימות"],
@@ -304,7 +304,7 @@ const contactPage: SitePage = {
   title: "צור קשר",
   seoTitle: `צור קשר | ${business.name}`,
   description:
-    "צרו קשר עם גיא אינסטלציה וביובית לשירות אינסטלטור, ביובית, פתיחת סתימות, איתור נזילות ושאיבות חירום 24/7.",
+    "צרו קשר עם גיא אינסטלציה וביובית לשירות אינסטלטור, ביובית, פתיחת סתימות, איתור נזילות ושאיבות חירום 24/6.",
   eyebrow: "מענה מהיר",
   heroTitle: "צריכים שירות אינסטלציה או ביובית?",
   heroSubtitle:
@@ -341,7 +341,7 @@ const contactPage: SitePage = {
         "כן. תמונה או סרטון קצר יכולים לעזור להבין אם מדובר בסתימה, נזילה, הצפה או צורך בביובית.",
     },
     {
-      question: "האם מקבלים שירות 24/7?",
+      question: "האם מקבלים שירות 24/6?",
       answer:
         "כן. במקרי חירום ניתן לקבל מענה גם בשעות לא שגרתיות, בהתאם לזמינות באזור.",
     },
@@ -353,8 +353,8 @@ const contactPage: SitePage = {
 
 const emergencyPlumberPage: SitePage = {
   slug: "אינסטלטור-חירום",
-  title: "אינסטלטור חירום 24/7",
-  seoTitle: "אינסטלטור חירום 24/7 | פתיחת סתימות, נזילות והצפות",
+  title: "אינסטלטור חירום 24/6",
+  seoTitle: "אינסטלטור חירום 24/6 | פתיחת סתימות, נזילות והצפות",
   description:
     "אינסטלטור חירום זמין לטיפול מהיר בסתימות קשות, נזילות פעילות, הצפות ותקלות אינסטלציה דחופות בבית ובעסק.",
   eyebrow: "שירות חירום אמיתי",

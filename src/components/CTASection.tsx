@@ -19,25 +19,25 @@ export function CTASection({
       <div className="relative mx-auto max-w-7xl">
         <div className="relative overflow-hidden rounded-lg premium-shadow">
           <Image
-            src="/images/field/active-pipe-burst.jpeg"
+            src="/images/field/sewer-jetting-van.jpeg"
             alt=""
             fill
             sizes="100vw"
-            className="object-cover opacity-45"
+            className="object-cover object-[center_42%] opacity-50 brightness-[0.72] contrast-[1.12]"
             aria-hidden="true"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(4,13,31,0.98),rgba(4,13,31,0.86)_50%,rgba(4,13,31,0.52))]" aria-hidden="true" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_30%,rgba(255,255,255,0.12),transparent_28%),linear-gradient(90deg,rgba(4,13,31,0.98),rgba(4,13,31,0.88)_50%,rgba(4,13,31,0.58))]" aria-hidden="true" />
           <div className="relative grid gap-12 p-8 md:p-12 lg:grid-cols-[1fr_390px] lg:items-center">
             <div className="max-w-5xl">
               <p className="glass-panel inline-flex items-center gap-3 rounded-lg px-5 py-3 text-lg font-black text-white">
                 <Clock3 className="h-6 w-6 text-red-300" aria-hidden="true" />
-                שירות חירום 24/7
+                שירות חירום 24/6
               </p>
               <h2 className="mt-7 text-5xl font-black leading-[1.02] md:text-7xl">
                 {title}
               </h2>
               <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">{text}</p>
-              <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+              <div className="mt-10 hidden flex-col gap-4 sm:flex sm:flex-row">
                 <PhoneButton label="חייג עכשיו לשירות מהיר" className="min-h-[72px] w-full px-6 text-lg sm:w-auto sm:px-10 sm:text-xl" />
                 <WhatsAppButton className="min-h-[72px] w-full px-6 text-lg !bg-white/95 !text-blue-950 hover:!bg-white sm:w-auto sm:px-10 sm:text-xl" />
               </div>

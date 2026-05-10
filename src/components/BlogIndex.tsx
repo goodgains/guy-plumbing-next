@@ -50,7 +50,7 @@ export function BlogIndex() {
               {[
                 { icon: BookOpenCheck, label: "מדריכים מקצועיים", value: `${blogPosts.length}` },
                 { icon: ShieldCheck, label: "בדיקה לפני עבודה", value: "מסודר" },
-                { icon: Clock3, label: "זמינות חירום", value: "24/7" },
+                { icon: Clock3, label: "זמינות חירום", value: "24/6" },
               ].map((item) => {
                 const Icon = item.icon;
 

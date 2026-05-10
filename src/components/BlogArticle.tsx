@@ -179,7 +179,7 @@ export function BlogArticle({ post }: { post: BlogPost }) {
 
               <div className="rounded-[1.6rem] bg-blue-950 p-6 text-white shadow-2xl shadow-blue-950/20">
                 <p className="text-base font-black text-red-300">תקלה פעילה?</p>
-                <h2 className="mt-2 text-3xl font-black">זמינים 24/7</h2>
+                <h2 className="mt-2 text-3xl font-black">זמינים 24/6</h2>
                 <p className="mt-4 text-base leading-7 text-blue-100">
                   שלחו תמונה או סרטון, ונכוון אתכם לפי סוג התקלה והאזור.
                 </p>
