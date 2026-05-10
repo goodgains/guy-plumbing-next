@@ -98,7 +98,7 @@ export function Hero({
               {subtitle}
             </p>
 
-            <div className="mt-12 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
+            <div className="mt-12 hidden justify-center gap-4 sm:flex sm:flex-row lg:justify-start">
               <PhoneButton label={primaryLabel} className="min-h-[72px] w-full px-6 text-lg sm:w-auto sm:px-11 sm:text-xl" />
               <WhatsAppButton
                 label={secondaryLabel}
@@ -106,7 +106,7 @@ export function Hero({
               />
             </div>
 
-            <div className="mx-auto mt-12 grid max-w-4xl gap-3 sm:grid-cols-2 lg:mx-0 xl:grid-cols-4">
+            <div className="mx-auto mt-12 grid max-w-4xl gap-3 pb-24 sm:grid-cols-2 sm:pb-0 lg:mx-0 xl:grid-cols-4">
               {highlights.map((item) => {
                 const Icon = item.icon;
 
