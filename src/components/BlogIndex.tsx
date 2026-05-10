@@ -31,8 +31,7 @@ export function BlogIndex() {
               ידע מקצועי קצר, ברור ושימושי לפני שמזמינים שירות.
             </h1>
             <p className="mt-7 max-w-3xl text-2xl leading-10 text-blue-100">
-              מאמרי הבלוג הישנים עברו ניקוי, קיצור ועריכה מחדש כדי לשמור על הערך המקצועי וה-SEO,
-              אבל להרגיש כמו אתר מודרני ולא כמו ארכיון WordPress.
+              מדריכים על סתימות, ריחות ביוב, נזילות, דודי שמש, לחץ מים ותקלות שחוזרות שוב ושוב. כתיבה פשוטה שעוזרת להבין מה אפשר לבדוק לבד ומתי כדאי לקרוא לאיש מקצוע.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               {categories.slice(0, 7).map((category) => (
@@ -49,8 +48,8 @@ export function BlogIndex() {
           <div className="glass-panel rounded-[2rem] p-6">
             <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
               {[
-                { icon: BookOpenCheck, label: "מאמרים משוכתבים", value: `${blogPosts.length}` },
-                { icon: ShieldCheck, label: "SEO ישן נשמר", value: "301" },
+                { icon: BookOpenCheck, label: "מדריכים מקצועיים", value: `${blogPosts.length}` },
+                { icon: ShieldCheck, label: "בדיקה לפני עבודה", value: "מסודר" },
                 { icon: Clock3, label: "זמינות חירום", value: "24/7" },
               ].map((item) => {
                 const Icon = item.icon;

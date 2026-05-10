@@ -38,16 +38,16 @@ export function CTASection({
               </h2>
               <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">{text}</p>
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-                <PhoneButton label="חייג עכשיו לשירות מהיר" className="min-h-[72px] px-10 text-xl" />
-                <WhatsAppButton className="min-h-[72px] px-10 text-xl !bg-white/95 !text-blue-950 hover:!bg-white" />
+                <PhoneButton label="חייג עכשיו לשירות מהיר" className="min-h-[72px] w-full px-6 text-lg sm:w-auto sm:px-10 sm:text-xl" />
+                <WhatsAppButton className="min-h-[72px] w-full px-6 text-lg !bg-white/95 !text-blue-950 hover:!bg-white sm:w-auto sm:px-10 sm:text-xl" />
               </div>
             </div>
 
             <div className="glass-panel rounded-lg p-5">
               {[
-                { title: "תיאום מהיר", text: "מבינים את הדחיפות ומכוונים את הציוד הנכון.", icon: Clock3 },
-                { title: "ביובית וציוד שטח", text: "שאיבות, שטיפה בלחץ וצילום קווים לפי צורך.", icon: Truck },
-                { title: "שירות מסודר", text: "הסבר לפני עבודה ובדיקת זרימה בסיום.", icon: ShieldCheck },
+                { title: "תיאום מהיר", text: "שואלים את השאלות הנכונות כבר בשיחה כדי לא להגיע בלי הציוד המתאים.", icon: Clock3 },
+                { title: "ביובית וציוד שטח", text: "שאיבות, שטיפה בלחץ, צילום קווים ואיתור נזילות לפי מה שמתגלה בשטח.", icon: Truck },
+                { title: "שירות מסודר", text: "מסבירים מה עושים, מטפלים בתקלה ובודקים זרימה או נזילה לפני סיום.", icon: ShieldCheck },
               ].map((item) => {
                 const Icon = item.icon;
 

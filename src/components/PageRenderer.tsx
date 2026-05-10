@@ -1,4 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
+import Link from "next/link";
 import { getBlogPostsForServices } from "@/data/blog-posts";
 import type { SitePage } from "@/data/site-pages";
 import { getRelatedServices } from "@/data/site-pages";
@@ -73,13 +74,13 @@ export function PageRenderer({ page }: { page: SitePage }) {
               <h2 className="text-2xl font-black text-white">שירותים קשורים</h2>
               <div className="mt-6 grid gap-3">
                 {relatedServices.map((service) => (
-                  <a
+                  <Link
                     key={service.slug}
                     href={`/${service.slug}`}
                     className="rounded-lg bg-white/95 px-5 py-4 text-base font-black text-blue-950 shadow-sm transition hover:bg-red-600 hover:text-white"
                   >
                     {service.shortTitle}
-                  </a>
+                  </Link>
                 ))}
               </div>
               <div className="mt-8 rounded-lg bg-red-600 p-6 text-white shadow-2xl shadow-red-950/20">
