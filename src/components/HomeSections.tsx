@@ -22,9 +22,10 @@ import {
   UserRound,
   Wrench,
 } from "lucide-react";
-import { phoneHref, whatsappHref } from "@/data/business";
+import { phoneHref, phoneLabel, whatsappHref } from "@/data/business";
 
 const vanImage = "/images/field/sewer-jetting-van.jpeg";
+const heroImage = "/images/hero/emergency-van-rain.png";
 
 const homeFaq = [
   {
@@ -46,8 +47,6 @@ const homeFaq = [
 ];
 
 export { homeFaq };
-
-const heroChecks = ["הגעה מהירה", "ציוד מתקדם", "מקצועיות ללא פשרות"];
 
 const trustItems = [
   { title: "שירות 24/6", text: "זמינים 24 שעות ביממה 6 ימים בשבוע", icon: Clock3 },
@@ -130,11 +129,11 @@ function ButtonRow() {
     <div className="mt-8 hidden flex-row-reverse gap-5 sm:flex">
       <a href={phoneHref} className="inline-flex min-h-16 items-center justify-center gap-3 rounded-md bg-red-600 px-9 text-xl font-black text-white shadow-2xl shadow-red-950/30 transition hover:bg-red-700">
         <Phone className="h-6 w-6" aria-hidden="true" />
-        חייג עכשיו
+        {phoneLabel}
       </a>
-      <a href={whatsappHref} className="inline-flex min-h-16 items-center justify-center gap-3 rounded-md bg-emerald-500 px-9 text-xl font-black text-white shadow-2xl shadow-emerald-950/25 transition hover:bg-emerald-600">
+      <a href={whatsappHref} className="inline-flex min-h-16 items-center justify-center gap-3 rounded-md border border-white/25 bg-white/[0.08] px-9 text-xl font-black text-[#f2eadf] shadow-2xl shadow-black/25 backdrop-blur transition hover:bg-white/[0.14]">
         <MessageCircle className="h-6 w-6" aria-hidden="true" />
-        שלח וואטסאפ
+        שליחת הודעה
       </a>
     </div>
   );
@@ -143,48 +142,34 @@ function ButtonRow() {
 function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-[#020914] text-white">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_74%_18%,rgba(255,255,255,0.14),transparent_18%),radial-gradient(circle_at_46%_56%,rgba(227,6,19,0.18),transparent_28%)]" aria-hidden="true" />
-      <div className="absolute inset-y-0 right-0 hidden w-[58%] lg:block" aria-hidden="true">
-        <Image
-          src={vanImage}
-          alt=""
-          fill
-          priority
-          sizes="58vw"
-          className="object-contain object-center opacity-95 brightness-[0.58] contrast-[1.22] saturate-[1.06]"
-        />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,#020914_0%,rgba(2,9,20,0.84)_17%,rgba(2,9,20,0.24)_56%,rgba(2,9,20,0.68)_100%)]" />
-      </div>
-      <div className="absolute inset-0 lg:hidden" aria-hidden="true">
-        <Image
-          src={vanImage}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[center_38%] opacity-70 brightness-[0.48] contrast-[1.16] saturate-[1.08]"
-        />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.55),rgba(2,9,20,0.82)_48%,#020914_100%)]" />
-      </div>
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.05),rgba(2,9,20,0.78)_88%,#020914_100%)]" aria-hidden="true" />
-      <div className="absolute inset-0 soft-grid opacity-20" aria-hidden="true" />
+      <Image
+        src={heroImage}
+        alt="רכב שירות אינסטלציה וביובית בגשם"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-[61%_50%] brightness-[0.7] contrast-[1.16] saturate-[1.08] md:object-center"
+      />
+      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,5,12,0.96)_0%,rgba(2,5,12,0.9)_25%,rgba(2,5,12,0.48)_52%,rgba(2,5,12,0.16)_72%,rgba(2,5,12,0.5)_100%)]" aria-hidden="true" />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.25)_0%,rgba(2,9,20,0.18)_42%,rgba(2,9,20,0.86)_100%)]" aria-hidden="true" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_11%,rgba(255,255,255,0.18),transparent_18%),radial-gradient(circle_at_31%_56%,rgba(227,6,19,0.18),transparent_28%)]" aria-hidden="true" />
 
-      <div dir="ltr" className="relative mx-auto grid min-h-[430px] max-w-7xl items-center px-4 pb-5 pt-10 lg:min-h-[500px] lg:grid-cols-[1.05fr_0.95fr]">
-        <div dir="rtl" className="mx-auto w-full max-w-[700px] text-center sm:text-right lg:mx-0">
-          <h1 className="max-w-full text-[2.2rem] font-black leading-[1.12] text-white min-[390px]:text-[2.4rem] sm:text-6xl lg:text-[3.6rem] xl:text-[4.05rem]">
-            גיא האינסטלטור
-            <span className="mt-2 block lg:whitespace-nowrap">
-              <span className="block sm:inline">ושירותי ביובית</span>{" "}
-              <span className="mt-1 block text-red-600 sm:mt-0 sm:inline">24/6</span>
-            </span>
-          </h1>
-          <p className="mx-auto mt-6 max-w-[20rem] text-lg leading-8 text-blue-100 sm:mx-0 sm:max-w-2xl sm:text-xl sm:leading-9">
-            שירות מקצועי, מהיר ואמין לכל בעיות האינסטלציה והביוב.
+      <div dir="ltr" className="relative mx-auto grid min-h-[590px] max-w-7xl items-center px-4 pb-8 pt-16 sm:px-6 lg:min-h-[635px] lg:grid-cols-[0.58fr_0.42fr] lg:pt-12">
+        <div dir="rtl" className="mx-auto w-full max-w-[620px] text-center lg:mx-0 lg:text-right">
+          <p className="text-xl font-black tracking-normal text-[#e9e1d6] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)] sm:text-2xl">
+            שירותי חירום <span className="text-red-500">24/6</span>
           </p>
-          <div className="mt-7 hidden flex-wrap gap-8 text-base font-black text-blue-100 sm:flex">
-            {heroChecks.map((item) => (
-              <span key={item} className="inline-flex items-center gap-2">
-                <CheckCircle2 className="h-5 w-5 text-red-500" aria-hidden="true" />
+          <h1 className="mx-auto mt-8 max-w-[22rem] text-[2.45rem] font-black leading-[1.02] text-[#eee7dc] drop-shadow-[0_7px_24px_rgba(0,0,0,0.72)] min-[390px]:text-[2.55rem] sm:max-w-none sm:text-7xl lg:mx-0 lg:text-[4.9rem] xl:text-[5.35rem]">
+            גיא האינסטלטור
+            <span className="mt-2 block">ושירותי ביובית</span>
+          </h1>
+          <p className="mx-auto mt-8 max-w-[19rem] text-lg font-bold leading-8 text-[#e6ded2] drop-shadow-[0_4px_18px_rgba(0,0,0,0.65)] sm:max-w-[560px] sm:text-3xl sm:leading-[1.45] lg:mx-0">
+            פתרונות אינסטלציה, ביובית ושאיבות 24/6 במרכז, בשפלה ובדרום.
+          </p>
+          <div className="mx-auto mt-10 grid max-w-[22rem] grid-cols-2 border-y border-white/14 py-5 text-center text-[#e9e1d6] sm:max-w-[540px] sm:grid-cols-4 lg:mx-0">
+            {["פריסה רחבה", "זמינות 24/6", "שירות מקצועי", "מחירים הוגנים"].map((item) => (
+              <span key={item} className="border-l border-white/14 px-3 text-base font-black leading-6 last:border-l-0">
+                <CheckCircle2 className="mx-auto mb-3 h-7 w-7 text-red-500" aria-hidden="true" />
                 {item}
               </span>
             ))}
