@@ -62,17 +62,16 @@ export function Hero({
         fill
         priority
         sizes="100vw"
-        className="scale-[1.06] object-cover object-[58%_36%] opacity-100 brightness-[0.68] contrast-[1.24] saturate-[1.12] sm:object-[58%_40%] lg:object-[64%_44%]"
+        className="scale-[1.07] object-cover object-[58%_36%] opacity-100 brightness-[0.56] contrast-[1.32] saturate-[1.16] sm:object-[58%_40%] lg:object-[64%_44%]"
       />
-      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,5,12,0.98)_0%,rgba(2,5,12,0.9)_26%,rgba(2,5,12,0.58)_53%,rgba(2,5,12,0.84)_100%)]" aria-hidden="true" />
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.42)_0%,rgba(2,9,20,0.18)_34%,rgba(2,9,20,0.96)_100%)]" aria-hidden="true" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_22%,rgba(255,255,255,0.14),transparent_18%),radial-gradient(circle_at_32%_50%,rgba(227,6,19,0.22),transparent_30%),radial-gradient(circle_at_86%_64%,rgba(14,165,233,0.12),transparent_25%)]" aria-hidden="true" />
+      <div className="absolute inset-0 inner-hero-atmosphere" aria-hidden="true" />
+      <div className="absolute inset-0 inner-hero-glow" aria-hidden="true" />
       <div className="absolute inset-0 bg-[linear-gradient(118deg,transparent_0%,transparent_32%,rgba(227,6,19,0.18)_55%,transparent_78%)]" aria-hidden="true" />
       <div className="absolute inset-0 soft-grid opacity-25 mix-blend-screen" aria-hidden="true" />
       <div className="absolute inset-0 cinematic-grain opacity-20 mix-blend-overlay" aria-hidden="true" />
-      <div className="absolute inset-0 cinematic-vignette" aria-hidden="true" />
-      <div className="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-[#061226] via-[#061226]/82 to-transparent" aria-hidden="true" />
-      <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#020914] via-[#020914]/55 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-0 inner-hero-vignette" aria-hidden="true" />
+      <div className="absolute inset-x-0 bottom-0 h-[24rem] inner-hero-bottom-fade" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-0 h-48 inner-hero-top-fade" aria-hidden="true" />
       <div className="absolute left-0 top-0 hidden h-full w-2/5 bg-gradient-to-r from-[#020914] via-[#020914]/78 to-transparent lg:block" aria-hidden="true" />
       <div className="glass-panel absolute left-8 top-1/3 hidden w-72 rounded-lg p-5 text-right xl:block">
         <p className="text-sm font-black text-red-200">ציוד שטח מוכן</p>

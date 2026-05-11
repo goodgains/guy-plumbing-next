@@ -59,17 +59,17 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
             alt=""
             fill
             sizes="100vw"
-            className="scale-[1.04] object-cover object-[58%_42%] opacity-100 brightness-[0.52] contrast-[1.25] saturate-[1.08]"
+            className="scale-[1.06] object-cover object-[58%_42%] opacity-100 brightness-[0.52] contrast-[1.32] saturate-[1.12]"
             priority
             aria-hidden="true"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,5,12,0.98)_0%,rgba(2,5,12,0.86)_36%,rgba(2,5,12,0.58)_68%,rgba(2,5,12,0.92)_100%)]" aria-hidden="true" />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.48),rgba(2,9,20,0.16)_38%,rgba(2,9,20,0.98)_100%)]" aria-hidden="true" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_22%_18%,rgba(239,68,68,0.28),transparent_30%),radial-gradient(circle_at_78%_24%,rgba(255,255,255,0.12),transparent_17%),radial-gradient(circle_at_84%_72%,rgba(14,165,233,0.11),transparent_26%)]" aria-hidden="true" />
+          <div className="absolute inset-0 inner-hero-atmosphere" aria-hidden="true" />
+          <div className="absolute inset-0 inner-hero-glow" aria-hidden="true" />
           <div className="absolute inset-0 soft-grid opacity-20 mix-blend-screen" aria-hidden="true" />
           <div className="absolute inset-0 cinematic-grain opacity-20 mix-blend-overlay" aria-hidden="true" />
-          <div className="absolute inset-0 cinematic-vignette" aria-hidden="true" />
-          <div className="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-[#061226] via-[#061226]/80 to-transparent" aria-hidden="true" />
+          <div className="absolute inset-0 inner-hero-vignette" aria-hidden="true" />
+          <div className="absolute inset-x-0 bottom-0 h-[24rem] inner-hero-bottom-fade" aria-hidden="true" />
+          <div className="absolute inset-x-0 top-0 h-44 inner-hero-top-fade" aria-hidden="true" />
 
           <div className="relative mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1fr_390px] lg:items-end">
             <div>

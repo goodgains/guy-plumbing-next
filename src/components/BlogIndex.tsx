@@ -17,18 +17,17 @@ export function BlogIndex() {
           alt=""
           fill
           sizes="100vw"
-          className="scale-[1.04] object-cover object-[60%_48%] opacity-100 brightness-[0.58] contrast-[1.22] saturate-[1.12]"
+          className="scale-[1.06] object-cover object-[60%_48%] opacity-100 brightness-[0.54] contrast-[1.3] saturate-[1.15]"
           priority
           aria-hidden="true"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,5,12,0.98)_0%,rgba(2,5,12,0.9)_30%,rgba(2,5,12,0.52)_58%,rgba(2,5,12,0.86)_100%)]" aria-hidden="true" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.42),rgba(2,9,20,0.14)_38%,rgba(2,9,20,0.96)_100%)]" aria-hidden="true" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(239,68,68,0.28),transparent_32%),radial-gradient(circle_at_76%_18%,rgba(255,255,255,0.14),transparent_18%),radial-gradient(circle_at_78%_70%,rgba(14,165,233,0.1),transparent_26%)]" aria-hidden="true" />
+        <div className="absolute inset-0 inner-hero-atmosphere" aria-hidden="true" />
+        <div className="absolute inset-0 inner-hero-glow" aria-hidden="true" />
         <div className="absolute inset-0 soft-grid opacity-24 mix-blend-screen" aria-hidden="true" />
         <div className="absolute inset-0 cinematic-grain opacity-20 mix-blend-overlay" aria-hidden="true" />
-        <div className="absolute inset-0 cinematic-vignette" aria-hidden="true" />
-        <div className="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-[#061226] via-[#061226]/80 to-transparent" aria-hidden="true" />
-        <div className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-[#020914] via-[#020914]/50 to-transparent" aria-hidden="true" />
+        <div className="absolute inset-0 inner-hero-vignette" aria-hidden="true" />
+        <div className="absolute inset-x-0 bottom-0 h-[24rem] inner-hero-bottom-fade" aria-hidden="true" />
+        <div className="absolute inset-x-0 top-0 h-44 inner-hero-top-fade" aria-hidden="true" />
 
         <div className="relative mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1fr_0.72fr] lg:items-end">
           <div>

@@ -24,14 +24,17 @@ export function GlossaryIndex() {
           alt=""
           fill
           sizes="100vw"
-          className="object-cover opacity-90 brightness-[0.42] contrast-[1.18] saturate-[1.05]"
+          className="scale-[1.04] object-cover opacity-95 brightness-[0.48] contrast-[1.28] saturate-[1.1]"
           priority
           aria-hidden="true"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,5,12,0.98)_0%,rgba(2,5,12,0.82)_46%,rgba(2,5,12,0.96)_100%)]" aria-hidden="true" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_24%_18%,rgba(239,68,68,0.28),transparent_30%),radial-gradient(circle_at_82%_18%,rgba(56,189,248,0.12),transparent_24%)]" aria-hidden="true" />
+        <div className="absolute inset-0 inner-hero-atmosphere" aria-hidden="true" />
+        <div className="absolute inset-0 inner-hero-glow" aria-hidden="true" />
+        <div className="absolute inset-0 soft-grid opacity-22 mix-blend-screen" aria-hidden="true" />
         <div className="absolute inset-0 cinematic-grain opacity-25 mix-blend-overlay" aria-hidden="true" />
-        <div className="absolute inset-0 cinematic-vignette" aria-hidden="true" />
+        <div className="absolute inset-0 inner-hero-vignette" aria-hidden="true" />
+        <div className="absolute inset-x-0 bottom-0 h-[24rem] inner-hero-bottom-fade" aria-hidden="true" />
+        <div className="absolute inset-x-0 top-0 h-44 inner-hero-top-fade" aria-hidden="true" />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1fr_420px] lg:items-end">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-red-400/30 bg-red-600/15 px-5 py-2 text-sm font-black text-red-100 backdrop-blur">
