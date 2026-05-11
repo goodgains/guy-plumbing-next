@@ -2,72 +2,159 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowLeft,
+  BadgeDollarSign,
+  Camera,
   CheckCircle2,
+  CircleDollarSign,
+  CirclePlus,
   Clock3,
+  Droplets,
+  Gauge,
+  Headphones,
+  MapPin,
+  MessageCircle,
+  Phone,
+  Search,
+  ShieldCheck,
   Star,
+  Toilet,
+  Truck,
+  UserRound,
+  Wrench,
 } from "lucide-react";
-import { business } from "@/data/business";
-import { PhoneButton } from "./PhoneButton";
-import { WhatsAppButton } from "./WhatsAppButton";
+import { phoneHref, whatsappHref } from "@/data/business";
 
 const vanImage = "/images/field/sewer-jetting-van.jpeg";
 
 const homeFaq = [
   {
-    question: "האם השירות זמין 24/6?",
-    answer:
-      "כן. לתקלות חירום כמו הצפות, סתימות קשות ונזילות פעילות ניתן לקבל מענה 24/6 לפי זמינות צוותים באזור.",
+    question: "כמה זמן לוקח להגיע?",
+    answer: "בדרך כלל מתאמים הגעה מהירה לפי אזור וסוג התקלה. בתקלות דחופות מקבלים עדיפות.",
   },
   {
-    question: "באילו אזורים אתם עובדים?",
-    answer: `השירות ניתן באזורי ${business.serviceAreas.join(", ")}.`,
+    question: "האם השירות זמין בשבת וחג?",
+    answer: "השירות פעיל 24/6. במקרים דחופים נשמח לקבל פרטים בוואטסאפ ולכוון לפי זמינות צוותים.",
   },
   {
-    question: "איך יודעים אם צריך ביובית?",
-    answer:
-      "אם הסתימה בקו ראשי, יש הצפה, בור מלא או מים שעולים מנקודות ניקוז, לרוב צריך ביובית לשאיבה או שטיפה בלחץ.",
+    question: "כמה עולה פתיחת סתימה?",
+    answer: "המחיר תלוי במיקום הסתימה, בגישה ובציוד הנדרש. מקבלים הסבר לפני תחילת העבודה.",
   },
   {
-    question: "האם אפשר לשלוח וואטסאפ לפני הגעה?",
-    answer:
-      "כן. מומלץ לשלוח תיאור קצר, עיר, תמונה או סרטון. זה עוזר להבין את הדחיפות ולהגיע עם הציוד הנכון.",
+    question: "האם יש אחריות על העבודה?",
+    answer: "כן, בהתאם לסוג העבודה ולמצב התשתית בשטח. מסבירים מראש מה כולל הטיפול.",
   },
 ];
 
 export { homeFaq };
 
-const heroPoints = ["הגעה מהירה", "ציוד מתקדם", "עבודה נקייה ושקופה"];
+const heroChecks = ["הגעה מהירה", "ציוד מתקדם", "מקצועיות ללא פשרות"];
+
+const trustItems = [
+  { title: "שירות 24/6", text: "זמינים 24 שעות ביממה 6 ימים בשבוע", icon: Clock3 },
+  { title: "הגעה מהירה", text: "זמן הגעה קצר ושירות בפריסה רחבה", icon: Truck },
+  { title: "מקצועיות ואמינות", text: "עבודה עם ציוד מתקדם וצוות מוסמך", icon: ShieldCheck },
+  { title: "מחירים הוגנים", text: "שקיפות מלאה ללא הפתעות", icon: BadgeDollarSign },
+];
 
 const services = [
   {
-    title: "ביובית ושאיבות",
-    text: "הצפות, בורות, קווי ביוב סתומים ושטיפה בלחץ כשהתקלה דורשת כוח אמיתי בשטח.",
+    title: "איתור נזילות",
+    text: "איתור נזילות מים בטכנולוגיה מתקדמת ללא הרס.",
+    href: "/איתור-נזילות",
+    image: "/images/field/exposed-pipes-concrete.jpeg",
+    icon: Wrench,
+  },
+  {
+    title: "שאיבת קווים",
+    text: "שטיפת קווי ביוב בלחץ מים גבוה לניקוי יסודי.",
+    href: "/שאיבות-ביוב",
+    image: "/images/field/open-sewer-manhole.jpeg",
+    icon: Droplets,
+  },
+  {
+    title: "תיקוני אינסטלציה",
+    text: "תיקונים והחלפת ציוד, ברזים, אסלות, ניאגרות ועוד.",
+    href: "/אינסטלטור",
+    image: "/images/field/tracer-gas-garden.jpeg",
+    icon: Wrench,
+  },
+  {
+    title: "צילום קווי ביוב",
+    text: "צילום קווי ביוב לאיתור בעיות ושורשים בעזרת מצלמות מתקדמות.",
+    href: "/צילום-קווי-ביוב",
+    image: "/images/field/pipe-camera-field-kit.jpeg",
+    icon: Camera,
+  },
+  {
+    title: "שירותי ביובית",
+    text: "שאיבת בורות, הצפות, פינוי ביוב וציוד מתקדם.",
     href: "/ביובית",
     image: vanImage,
+    icon: Truck,
   },
   {
     title: "פתיחת סתימות",
-    text: "כיור, אסלה, מקלחת או קו ראשי. טיפול ממוקד שמחזיר זרימה בלי להפוך את הבית.",
+    text: "פתיחת סתימות מכל סוג בכיור, באמבטיה, ברצפה ובקווי ניקוז.",
     href: "/פתיחת-סתימות",
-    image: "/images/field/open-sewer-manhole.jpeg",
-  },
-  {
-    title: "איתור נזילות וצילום קווים",
-    text: "איתור מקור התקלה לפני שבירה מיותרת: מצלמות, בדיקות לחץ ואבחון מדויק.",
-    href: "/איתור-נזילות",
-    image: "/images/field/pipe-camera-field-kit.jpeg",
+    image: "/images/blog/toilet-clog.jpg",
+    icon: Toilet,
   },
 ];
 
-const process = [
-  ["01", "מבינים את התקלה", "שיחה קצרה, תמונה בוואטסאפ אם צריך, והבנה מה באמת דחוף."],
-  ["02", "מגיעים עם הציוד הנכון", "ביובית, מצלמה, איתור נזילות או ציוד פתיחה לפי מה שקורה בשטח."],
-  ["03", "פותרים ומוודאים", "בודקים זרימה, מסבירים מה בוצע ומשאירים את המקום מסודר ככל האפשר."],
+const reasons = [
+  { title: "מחירים הוגנים", text: "מחירים ברורים ותמורה מלאה לכסף ללא הפתעות מיותרות", icon: CircleDollarSign },
+  { title: "שירות 24/6", text: "זמינים 24 שעות ביממה 6 ימים בשבוע", icon: Clock3 },
+  { title: "הגעה מהירה", text: "זמינות גבוהה ופריסה רחבה לכל אזור בו אתה נמצא", icon: Truck },
+  { title: "שירות אישי", text: "יחס אישי, הקשבה מלאה ותוצאה ללא פשרות", icon: UserRound },
+  { title: "ציוד מתקדם", text: "ציוד טכנולוגי מתקדם לביצוע כל סוגי העבודות", icon: Gauge },
+  { title: "ניסיון ומקצועיות", text: "ניסיון של שנים וידע מקצועי ללקוחות מרוצים", icon: ShieldCheck },
 ];
 
-function HeroSection() {
+const steps = [
+  { n: "1", title: "פונים אלינו", text: "מחייגים עכשיו או שולחים וואטסאפ עם פרטי התקלה", icon: Phone },
+  { n: "2", title: "מאתרים את הבעיה", text: "מגיעים אליכם, מאתרים את הבעיה בדיוק", icon: Search },
+  { n: "3", title: "מבצעים פתרון", text: "מגיעים עם הציוד ומטפלים בבעיה מקצועית", icon: Truck },
+  { n: "4", title: "שקט ואתם מרוצים", text: "בדיקה סופית, שירות אדיב, מחירים הוגנים ושקט לזמן ארוך", icon: CheckCircle2 },
+];
+
+const cities = ["תל אביב", "חולון", "רמת גן", "ראשון לציון", "יהוד מונוסון", "רמת גן", "רחובות", "נס ציונה", "בת ים"];
+
+const reviews = [
+  { name: "אביב ב.", city: "חולון", text: "פתחו בעיה מורכבת שלא אחרים הצליחו לפתור." },
+  { name: "מיכל ל.", city: "פתח תקווה", text: "שירות מעולה, צוות אדיב ומחיר הוגן." },
+  { name: "יוסי מ.", city: "תל אביב", text: "הגיעו אליי בחצי שעה, מקצועיים ברמה גבוהה." },
+];
+
+function ButtonRow() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#020814] text-white">
+    <div className="mt-8 hidden flex-row-reverse gap-5 sm:flex">
+      <a href={phoneHref} className="inline-flex min-h-16 items-center justify-center gap-3 rounded-md bg-red-600 px-9 text-xl font-black text-white shadow-2xl shadow-red-950/30 transition hover:bg-red-700">
+        <Phone className="h-6 w-6" aria-hidden="true" />
+        חייג עכשיו
+      </a>
+      <a href={whatsappHref} className="inline-flex min-h-16 items-center justify-center gap-3 rounded-md bg-emerald-500 px-9 text-xl font-black text-white shadow-2xl shadow-emerald-950/25 transition hover:bg-emerald-600">
+        <MessageCircle className="h-6 w-6" aria-hidden="true" />
+        שלח וואטסאפ
+      </a>
+    </div>
+  );
+}
+
+function Hero() {
+  return (
+    <section className="relative isolate overflow-hidden bg-[#020914] text-white">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_74%_18%,rgba(255,255,255,0.14),transparent_18%),radial-gradient(circle_at_46%_56%,rgba(227,6,19,0.18),transparent_28%)]" aria-hidden="true" />
+      <div className="absolute inset-y-0 right-0 hidden w-[58%] lg:block" aria-hidden="true">
+        <Image
+          src={vanImage}
+          alt=""
+          fill
+          priority
+          sizes="58vw"
+          className="object-contain object-center opacity-95 brightness-[0.58] contrast-[1.22] saturate-[1.06]"
+        />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,#020914_0%,rgba(2,9,20,0.84)_17%,rgba(2,9,20,0.24)_56%,rgba(2,9,20,0.68)_100%)]" />
+      </div>
       <div className="absolute inset-0 lg:hidden" aria-hidden="true">
         <Image
           src={vanImage}
@@ -75,230 +162,254 @@ function HeroSection() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_34%] brightness-[0.62] contrast-[1.14] saturate-[1.08]"
+          className="object-cover object-[center_38%] opacity-70 brightness-[0.48] contrast-[1.16] saturate-[1.08]"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,8,20,0.62),rgba(2,8,20,0.72)_45%,#020814_100%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_55%_42%,rgba(227,6,19,0.18),transparent_38%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.55),rgba(2,9,20,0.82)_48%,#020914_100%)]" />
       </div>
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_72%_26%,rgba(227,6,19,0.16),transparent_32%),radial-gradient(circle_at_20%_70%,rgba(14,165,233,0.12),transparent_34%)]" aria-hidden="true" />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.05),rgba(2,9,20,0.78)_88%,#020914_100%)]" aria-hidden="true" />
       <div className="absolute inset-0 soft-grid opacity-20" aria-hidden="true" />
 
-      <div className="relative mx-auto grid min-h-[780px] max-w-7xl items-center gap-10 px-4 pb-36 pt-20 sm:px-6 lg:min-h-[820px] lg:grid-cols-[0.92fr_1.08fr] lg:px-8 lg:py-24">
-        <div className="relative z-10 mx-auto max-w-[22rem] text-center sm:max-w-3xl lg:mx-0 lg:text-right">
-          <p className="inline-flex items-center gap-3 rounded-lg border border-white/15 bg-white/10 px-5 py-3 text-base font-black text-white backdrop-blur-xl">
-            <Clock3 className="h-6 w-6 text-red-300" aria-hidden="true" />
-            זמינים 24/6 לשירות חירום
-          </p>
-
-          <h1 className="mt-8 text-[2.75rem] font-black leading-[1.08] text-white min-[390px]:text-[3rem] sm:text-6xl md:text-7xl xl:text-[6.4rem]">
+      <div dir="ltr" className="relative mx-auto grid min-h-[430px] max-w-7xl items-center px-4 pb-5 pt-10 lg:min-h-[500px] lg:grid-cols-[1.05fr_0.95fr]">
+        <div dir="rtl" className="mx-auto w-full max-w-[700px] text-center sm:text-right lg:mx-0">
+          <h1 className="max-w-full text-[2.2rem] font-black leading-[1.12] text-white min-[390px]:text-[2.4rem] sm:text-6xl lg:text-[3.6rem] xl:text-[4.05rem]">
             גיא האינסטלטור
-            <span className="block text-red-500">ושירותי ביובית</span>
-            <span className="block text-red-500">24/6</span>
+            <span className="mt-2 block lg:whitespace-nowrap">
+              <span className="block sm:inline">ושירותי ביובית</span>{" "}
+              <span className="mt-1 block text-red-600 sm:mt-0 sm:inline">24/6</span>
+            </span>
           </h1>
-
-          <p className="mx-auto mt-8 max-w-[21rem] text-lg font-bold leading-8 text-blue-50 sm:max-w-2xl sm:text-2xl sm:leading-10 lg:mx-0">
-            שירות שטח מהיר, מדויק ואמין לבעיות אינסטלציה וביוב. מגיעים עם ציוד אמיתי, אבחון ברור ופתרון שמחזיר את המקום לשגרה.
+          <p className="mx-auto mt-6 max-w-[20rem] text-lg leading-8 text-blue-100 sm:mx-0 sm:max-w-2xl sm:text-xl sm:leading-9">
+            שירות מקצועי, מהיר ואמין לכל בעיות האינסטלציה והביוב.
           </p>
-
-          <div className="mt-8 hidden flex-wrap justify-center gap-4 sm:flex lg:justify-start">
-            {heroPoints.map((point) => (
-              <span key={point} className="inline-flex items-center gap-2 text-base font-black text-blue-100">
-                <CheckCircle2 className="h-5 w-5 text-red-400" aria-hidden="true" />
-                {point}
+          <div className="mt-7 hidden flex-wrap gap-8 text-base font-black text-blue-100 sm:flex">
+            {heroChecks.map((item) => (
+              <span key={item} className="inline-flex items-center gap-2">
+                <CheckCircle2 className="h-5 w-5 text-red-500" aria-hidden="true" />
+                {item}
               </span>
             ))}
           </div>
-
-          <div className="mt-10 hidden gap-4 sm:flex">
-            <PhoneButton label="חייג עכשיו" className="min-h-[76px] px-11 text-xl" />
-            <WhatsAppButton label="שלח וואטסאפ" className="min-h-[76px] px-11 text-xl" />
-          </div>
+          <ButtonRow />
         </div>
-
-        <div className="relative hidden min-h-[520px] lg:block lg:min-h-[690px]">
-          <div className="absolute inset-0 -left-10 rounded-[2rem] bg-red-600/10 blur-3xl" aria-hidden="true" />
-          <div className="relative h-full min-h-[520px] overflow-hidden rounded-lg border border-white/12 bg-white/[0.04] shadow-2xl shadow-black/40 lg:min-h-[690px]">
-            <Image
-              src={vanImage}
-              alt="רכב שירות אינסטלציה וביובית עם ציוד מקצועי"
-              fill
-              priority
-              sizes="(min-width: 1024px) 54vw, 100vw"
-              className="object-cover object-[center_38%] brightness-[0.86] contrast-[1.14] saturate-[1.08]"
-            />
-            <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_30%,rgba(2,8,20,0.72)),linear-gradient(90deg,rgba(2,8,20,0.04),rgba(2,8,20,0.32))]" aria-hidden="true" />
-            <div className="absolute bottom-0 right-0 max-w-xl p-7 md:p-10">
-              <p className="text-base font-black text-red-200">ציוד שטח מוכן</p>
-              <p className="mt-3 text-3xl font-black leading-tight text-white md:text-5xl">
-                ביובית, שטיפה בלחץ, מצלמות ואיתור נזילות.
-              </p>
-            </div>
-          </div>
-        </div>
+        <div aria-hidden="true" />
       </div>
-    </section>
-  );
-}
 
-function ServicesSection() {
-  return (
-    <section className="relative overflow-hidden bg-[#020814] px-4 py-24 text-white md:py-32">
-      <div className="relative mx-auto max-w-7xl">
-        <div className="max-w-4xl">
-          <p className="text-base font-black text-red-300">מה אנחנו פותרים</p>
-          <h2 className="mt-4 text-4xl font-black leading-tight sm:text-5xl md:text-7xl">
-            שלושה תחומים. פתרון אחד ברור.
-          </h2>
-        </div>
+      <div className="mx-auto max-w-7xl px-4">
+        <div className="grid overflow-hidden rounded-md border border-white/14 bg-white/[0.04] shadow-2xl shadow-black/25 backdrop-blur md:grid-cols-4">
+          {trustItems.map((item) => {
+            const Icon = item.icon;
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-3">
-          {services.map((service) => (
-            <Link key={service.title} href={service.href} className="group relative block min-h-[520px] overflow-hidden rounded-lg border border-white/10 bg-white/[0.04]">
-              <Image
-                src={service.image}
-                alt=""
-                fill
-                sizes="(min-width: 1024px) 33vw, 100vw"
-                className="object-cover brightness-[0.78] contrast-[1.08] transition duration-700 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,8,20,0.06),rgba(2,8,20,0.9))]" aria-hidden="true" />
-              <div className="relative flex min-h-[520px] flex-col justify-end p-8">
-                <h3 className="text-4xl font-black leading-tight text-white">{service.title}</h3>
-                <p className="mt-5 text-xl font-bold leading-9 text-blue-100">{service.text}</p>
-                <span className="mt-8 inline-flex items-center gap-2 text-lg font-black text-red-200">
-                  לפרטים
-                  <ArrowLeft className="h-5 w-5 transition group-hover:-translate-x-1" aria-hidden="true" />
-                </span>
+            return (
+              <div key={item.title} className="flex flex-col items-center gap-3 border-b border-white/10 p-6 text-center last:border-b-0 md:flex-row md:items-start md:gap-4 md:border-b-0 md:border-l md:text-right md:last:border-l-0">
+                <Icon className="h-10 w-10 shrink-0 text-red-500" aria-hidden="true" />
+                <div>
+                  <h3 className="text-xl font-black text-white">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-blue-100">{item.text}</p>
+                </div>
               </div>
-            </Link>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
   );
 }
 
-function StorySection() {
+function Services() {
   return (
-    <section className="relative overflow-hidden bg-[#071226] px-4 py-24 text-white md:py-36">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_22%_30%,rgba(227,6,19,0.14),transparent_34%)]" aria-hidden="true" />
-      <div className="relative mx-auto grid max-w-7xl gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-        <div className="relative min-h-[660px] overflow-hidden rounded-lg border border-white/10 bg-white/[0.04] shadow-2xl shadow-black/30">
-          <Image
-            src="/images/field/tracer-gas-garden.jpeg"
-            alt="איתור נזילות עם ציוד מקצועי בשטח"
-            fill
-            sizes="(min-width: 1024px) 52vw, 100vw"
-            className="object-cover object-center brightness-[0.86] contrast-[1.08]"
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_35%,rgba(7,18,38,0.9))]" aria-hidden="true" />
-        </div>
+    <section className="bg-[#020914] px-4 pt-5 text-white">
+      <div className="mx-auto max-w-7xl">
+        <h2 className="text-center text-3xl font-black">השירותים שלנו</h2>
+        <div className="mt-4 grid gap-4 md:grid-cols-3 lg:grid-cols-6">
+          {services.map((service) => {
+            const Icon = service.icon;
 
+            return (
+              <Link key={service.title} href={service.href} className="group relative min-h-[255px] overflow-hidden rounded-md border border-white/14 bg-white/[0.04] text-center shadow-xl shadow-black/20">
+                <Image src={service.image} alt="" fill sizes="(min-width: 1024px) 16vw, 50vw" className="object-cover brightness-[0.54] contrast-[1.08] transition duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.18),rgba(2,9,20,0.86))]" aria-hidden="true" />
+                <div className="relative flex min-h-[255px] flex-col items-center justify-end p-4">
+                  <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-red-600 text-white">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <h3 className="text-xl font-black text-white">{service.title}</h3>
+                  <p className="mt-3 text-sm leading-6 text-blue-100">{service.text}</p>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+        <div className="mt-4 flex justify-center">
+          <Link href="/אינסטלטור" className="inline-flex min-h-10 items-center gap-2 rounded-md border border-white/20 bg-white/[0.04] px-8 text-base font-black text-white">
+            לכל השירותים שלנו
+            <ArrowLeft className="h-4 w-4 text-red-500" aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function WhyUs() {
+  return (
+    <section className="bg-[#020914] px-4 py-5 text-white">
+      <div className="mx-auto max-w-7xl border-y border-white/10 py-5">
+        <h2 className="text-center text-3xl font-black">למה לבחור בנו?</h2>
+        <div className="mt-6 grid gap-6 md:grid-cols-3 lg:grid-cols-6">
+          {reasons.map((reason) => {
+            const Icon = reason.icon;
+
+            return (
+              <div key={reason.title} className="text-center">
+                <Icon className="mx-auto h-12 w-12 text-red-600" aria-hidden="true" />
+                <h3 className="mt-4 text-xl font-black">{reason.title}</h3>
+                <p className="mx-auto mt-2 max-w-[150px] text-sm leading-6 text-blue-100">{reason.text}</p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Process() {
+  return (
+    <section className="bg-[#020914] px-4 pb-5 text-white">
+      <div className="mx-auto max-w-7xl">
+        <h2 className="text-center text-3xl font-black">איך אנחנו עובדים?</h2>
+        <div className="relative mt-5 grid gap-5 md:grid-cols-4">
+          <div className="absolute left-10 right-10 top-8 hidden border-t border-dashed border-red-500/50 md:block" aria-hidden="true" />
+          {steps.map((step) => {
+            const Icon = step.icon;
+
+            return (
+              <div key={step.n} className="relative rounded-md border border-white/10 bg-white/[0.04] p-5 text-right shadow-xl shadow-black/15">
+                <span className="absolute -top-3 right-5 flex h-7 w-7 items-center justify-center rounded-full bg-red-600 text-sm font-black text-white">{step.n}</span>
+                <Icon className="mr-auto h-8 w-8 text-white/80" aria-hidden="true" />
+                <h3 className="mt-4 text-lg font-black text-white">{step.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-blue-100">{step.text}</p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Areas() {
+  return (
+    <section className="bg-[#020914] px-4 pb-5 text-white">
+      <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-[1fr_0.95fr_0.75fr]">
         <div>
-          <p className="text-base font-black text-red-300">ההבדל בשטח</p>
-          <h2 className="mt-4 text-4xl font-black leading-tight sm:text-5xl md:text-7xl">
-            לא מגיעים לנחש. מגיעים לפתור.
+          <h2 className="mb-3 text-center text-2xl font-black">אזורי שירות</h2>
+          <div className="grid grid-cols-3 gap-3">
+            {cities.map((city, index) => (
+              <Link key={`${city}-${index}`} href={`/אינסטלטור-ב${city.replaceAll(" ", "-")}`} className="flex min-h-12 items-center justify-center gap-2 rounded-md border border-white/10 bg-white/[0.04] text-sm font-black text-blue-50">
+                <MapPin className="h-4 w-4 text-red-500" aria-hidden="true" />
+                {city}
+              </Link>
+            ))}
+          </div>
+          <Link href="/צור-קשר" className="mt-3 flex min-h-12 items-center justify-center gap-2 rounded-md border border-white/10 bg-white/[0.04] text-base font-black">
+            לכל אזורי השירות
+            <ArrowLeft className="h-4 w-4 text-red-500" aria-hidden="true" />
+          </Link>
+        </div>
+
+        <div className="relative min-h-[220px] overflow-hidden rounded-md border border-white/10 bg-[#d7e0da]">
+          <div className="absolute inset-0 opacity-70 [background-image:linear-gradient(30deg,rgba(30,64,175,.18)_1px,transparent_1px),linear-gradient(110deg,rgba(15,118,110,.14)_1px,transparent_1px)] [background-size:42px_42px]" aria-hidden="true" />
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="relative h-52 w-52 rounded-full border border-red-500/50 bg-red-500/10">
+              <div className="absolute inset-8 rounded-full border border-red-500/60 bg-red-500/10" />
+              <div className="absolute inset-16 rounded-full border border-red-500/80 bg-red-500/15" />
+              <MapPin className="absolute left-1/2 top-1/2 h-9 w-9 -translate-x-1/2 -translate-y-1/2 text-red-600" aria-hidden="true" />
+            </div>
+          </div>
+        </div>
+
+        <div className="rounded-md border border-white/10 bg-white/[0.04] p-7 text-center">
+          <h2 className="text-3xl font-black">שירות בפריסה רחבה</h2>
+          <p className="mt-4 text-xl leading-9 text-blue-100">אנחנו מגיעים מהר לכל מקום באזור המרכז והסביבה.</p>
+          <a href={phoneHref} className="mt-6 inline-flex min-h-14 items-center justify-center gap-2 rounded-md bg-red-600 px-8 text-lg font-black text-white">
+            חייג עכשיו
+            <Phone className="h-5 w-5" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ReviewsFaq() {
+  return (
+    <section className="bg-[#020914] px-4 pb-5 text-white">
+      <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-[1.05fr_0.95fr]">
+        <div className="rounded-md border border-white/10 bg-white/[0.04] p-5">
+          <h2 className="text-center text-2xl font-black">לקוחות מספרים</h2>
+          <div className="mt-4 grid gap-4 md:grid-cols-3">
+            {reviews.map((review) => (
+              <article key={review.name} className="rounded-md bg-white/[0.06] p-5 text-center">
+                <div className="flex justify-center gap-1 text-red-500">
+                  {Array.from({ length: 5 }).map((_, index) => (
+                    <Star key={index} className="h-4 w-4 fill-current" aria-hidden="true" />
+                  ))}
+                </div>
+                <p className="mt-3 text-sm leading-6 text-blue-50">“{review.text}”</p>
+                <p className="mt-4 font-black">{review.name}</p>
+                <p className="text-sm text-blue-200">{review.city}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        <div className="rounded-md border border-white/10 bg-white/[0.04] p-5">
+          <h2 className="text-center text-2xl font-black">שאלות נפוצות</h2>
+          <div className="mt-4 space-y-3">
+            {homeFaq.map((item) => (
+              <details key={item.question} className="group rounded-md border border-white/12 bg-white/[0.03] px-4 py-3">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-base font-bold">
+                  {item.question}
+                  <CirclePlus className="h-5 w-5 shrink-0 text-white/80" aria-hidden="true" />
+                </summary>
+                <p className="mt-3 text-sm leading-6 text-blue-100">{item.answer}</p>
+              </details>
+            ))}
+          </div>
+          <Link href="/צור-קשר" className="mx-auto mt-3 flex min-h-10 w-fit items-center justify-center rounded-md border border-white/15 px-10 font-black">
+            לכל השאלות
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function FinalCTA() {
+  return (
+    <section className="bg-[#020914] px-4 pb-8 text-white">
+      <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-[0.25fr_0.45fr_0.3fr] lg:items-center">
+        <div className="rounded-md border border-white/10 bg-white/[0.04] p-6 text-center">
+          <Headphones className="mx-auto h-14 w-14 text-red-500" aria-hidden="true" />
+          <p className="mt-3 text-lg font-black">חייג עכשיו 24/6</p>
+          <p className="mt-2 text-sm leading-6 text-blue-100">איש מקצוע מהיר לכל שאלה ובקשה</p>
+        </div>
+
+        <div className="text-center">
+          <h2 className="text-4xl font-black leading-tight">
+            סתימה? הצפה? בעיית אינסטלציה?
+            <span className="block">אנחנו כאן בשבילך <span className="text-red-500">24/6</span></span>
           </h2>
-          <p className="mt-8 max-w-2xl text-xl font-bold leading-9 text-blue-100 sm:text-2xl sm:leading-10">
-            בתקלות מים וביוב, לחץ ומהירות לא מספיקים. צריך להבין את מקור הבעיה, לעבוד עם ציוד מתאים, להסביר ברור ולבדוק שהתקלה באמת נפתרה.
-          </p>
-
-          <div className="mt-12 space-y-8">
-            {[
-              ["מקצועיות אמיתית", "אבחון לפני פעולה, בלי שבירה מיותרת ובלי פתרונות זמניים."],
-              ["ציוד מתקדם", "ביובית, מצלמת קווים, איתור נזילות וציוד פתיחה מקצועי."],
-              ["שקיפות מלאה", "הסבר ברור לפני העבודה ומחיר הוגן בהתאם למצב בשטח."],
-            ].map(([title, text]) => (
-              <div key={title} className="border-t border-white/12 pt-6">
-                <h3 className="text-2xl font-black text-white">{title}</h3>
-                <p className="mt-2 max-w-xl text-lg leading-8 text-blue-100">{text}</p>
-              </div>
-            ))}
+          <div className="mt-5 flex justify-center gap-4">
+            <a href={whatsappHref} className="inline-flex min-h-14 items-center justify-center gap-2 rounded-md bg-emerald-500 px-10 text-lg font-black text-white">שלח וואטסאפ</a>
+            <a href={phoneHref} className="inline-flex min-h-14 items-center justify-center gap-2 rounded-md bg-red-600 px-10 text-lg font-black text-white">חייג עכשיו</a>
           </div>
         </div>
-      </div>
-    </section>
-  );
-}
 
-function ProcessSection() {
-  return (
-    <section className="relative overflow-hidden bg-[#020814] px-4 py-24 text-white md:py-32">
-      <Image
-        src={vanImage}
-        alt=""
-        fill
-        sizes="100vw"
-        className="object-cover object-[center_42%] opacity-[0.12] brightness-[0.62] contrast-[1.12]"
-        aria-hidden="true"
-      />
-      <div className="absolute inset-0 bg-[#020814]/80" aria-hidden="true" />
-
-      <div className="relative mx-auto max-w-7xl">
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
-          <div>
-            <p className="text-base font-black text-red-300">איך זה עובד</p>
-            <h2 className="mt-4 text-4xl font-black leading-tight sm:text-5xl md:text-6xl">
-              קצר. ברור. בלי עומס.
-            </h2>
-          </div>
-          <p className="max-w-3xl text-xl font-bold leading-9 text-blue-100">
-            כל התהליך בנוי כדי להחזיר שליטה מהר: להבין את התקלה, להגיע עם ציוד נכון, ולוודא שהפתרון עובד.
-          </p>
-        </div>
-
-        <div className="mt-16 grid gap-10 lg:grid-cols-3">
-          {process.map(([number, title, text]) => (
-            <div key={number} className="border-t border-white/14 pt-8">
-              <span className="text-5xl font-black text-red-400">{number}</span>
-              <h3 className="mt-8 text-3xl font-black text-white">{title}</h3>
-              <p className="mt-4 max-w-sm text-lg font-bold leading-8 text-blue-100">{text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function FinalSection() {
-  return (
-    <section className="relative overflow-hidden bg-[#020814] px-4 py-24 text-white md:py-36">
-      <div className="relative mx-auto grid max-w-7xl overflow-hidden rounded-lg border border-white/12 bg-[#071226] shadow-2xl shadow-black/35 lg:grid-cols-[1fr_1fr]">
-        <div className="relative min-h-[520px]">
-          <Image
-            src={vanImage}
-            alt="רכב שירות ביובית ואינסטלציה"
-            fill
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover object-[center_42%] brightness-[0.78] contrast-[1.12]"
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_35%,rgba(2,8,20,0.74))]" aria-hidden="true" />
-        </div>
-
-        <div className="relative flex min-h-[520px] flex-col justify-center p-8 text-right md:p-12 lg:p-16">
-          <div className="mb-8 flex gap-1 text-red-400" aria-label="5 כוכבים">
-            {Array.from({ length: 5 }).map((_, index) => (
-              <Star key={index} className="h-5 w-5 fill-current" aria-hidden="true" />
-            ))}
-          </div>
-          <blockquote className="text-3xl font-black leading-tight text-white md:text-5xl">
-            “הגיעו מהר, הסבירו מה הבעיה, טיפלו מסודר והשאירו אותנו רגועים.”
-          </blockquote>
-          <p className="mt-6 text-lg font-bold text-blue-200">לקוח שירות חירום, אזור המרכז</p>
-
-          <div className="mt-12 border-t border-white/12 pt-10">
-            <h2 className="text-4xl font-black leading-tight text-white md:text-6xl">
-              צריך לפתור את זה עכשיו?
-            </h2>
-            <p className="mt-6 max-w-xl text-xl font-bold leading-9 text-blue-100">
-              שלחו וואטסאפ או התקשרו. נבין את הדחיפות ונכוון אתכם לפתרון הנכון.
-            </p>
-            <div className="mt-10 hidden gap-4 sm:flex">
-              <PhoneButton label="חייג עכשיו" className="min-h-[74px] px-10 text-xl" />
-              <WhatsAppButton label="שלח וואטסאפ" className="min-h-[74px] px-10 text-xl" />
-            </div>
-          </div>
+        <div className="relative min-h-[150px] overflow-hidden rounded-md border border-white/10">
+          <Image src={vanImage} alt="" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover object-[center_42%] brightness-[0.66] contrast-[1.12]" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,9,20,0.2),rgba(2,9,20,0.82))]" aria-hidden="true" />
         </div>
       </div>
     </section>
@@ -308,11 +419,13 @@ function FinalSection() {
 export function HomeSections() {
   return (
     <>
-      <HeroSection />
-      <ServicesSection />
-      <StorySection />
-      <ProcessSection />
-      <FinalSection />
+      <Hero />
+      <Services />
+      <WhyUs />
+      <Process />
+      <Areas />
+      <ReviewsFaq />
+      <FinalCTA />
     </>
   );
 }
