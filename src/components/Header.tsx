@@ -8,6 +8,7 @@ const navItems = [
   { href: "/פתיחת-סתימות", label: "פתיחת סתימות" },
   { href: "/צור-קשר", label: "אזורי שירות" },
   { href: "/blog", label: "גלריה" },
+  { href: "/glossary", label: "מילון" },
   { href: "/צור-קשר", label: "צור קשר" },
 ];
 

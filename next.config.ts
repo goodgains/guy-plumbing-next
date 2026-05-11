@@ -1,13 +1,19 @@
 import type { NextConfig } from "next";
 import { legacyBlogRedirects } from "./src/data/legacy-blog-redirects";
 import { legacyRedirects } from "./src/data/legacy-redirects";
+import { glossaryEntries } from "./src/data/glossary";
 import { sitePages } from "./src/data/site-pages";
 
+function sourceVariants(route: string) {
+  return [route, encodeURI(route)];
+}
+
 const preservedLegacySources = new Set(
-  sitePages.flatMap((page) => {
-    const source = `/${page.slug}`;
-    return [source, encodeURI(source)];
-  }),
+  [
+    ...sitePages.map((page) => `/${page.slug}`),
+    "/glossary",
+    ...glossaryEntries.map((entry) => `/glossary/${entry.slug}`),
+  ].flatMap(sourceVariants),
 );
 
 const manualSeoRedirects = [
@@ -29,7 +35,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       ...manualSeoRedirects,
-      ...legacyBlogRedirects.filter((redirect) => !manualSeoSources.has(redirect.source)),
+      ...legacyBlogRedirects.filter(
+        (redirect) => !preservedLegacySources.has(redirect.source) && !manualSeoSources.has(redirect.source),
+      ),
       ...legacyRedirects.filter(
         (redirect) => !preservedLegacySources.has(redirect.source) && !manualSeoSources.has(redirect.source),
       ),

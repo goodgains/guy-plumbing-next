@@ -88,6 +88,12 @@ export function Footer() {
                 >
                   מדריכים מקצועיים
                 </Link>
+                <Link
+                  className="rounded-lg bg-white/10 px-4 py-3 text-sm font-bold text-blue-100 transition hover:bg-white hover:text-blue-950"
+                  href="/glossary"
+                >
+                  מילון אינסטלציה
+                </Link>
                 {mainServices.map((service) => (
                   <Link
                     key={service.slug}
