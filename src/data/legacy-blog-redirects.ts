@@ -8,7 +8,8 @@ type LegacyRedirect = {
 
 function sourceVariants(path: string) {
   const normalized = path.startsWith("/") ? path : `/${path}`;
-  return Array.from(new Set([normalized, encodeURI(normalized)]));
+  const withTrailingSlash = normalized.endsWith("/") ? normalized : `${normalized}/`;
+  return Array.from(new Set([normalized, withTrailingSlash, encodeURI(normalized), encodeURI(withTrailingSlash)]));
 }
 
 function redirect(path: string, destination: string): LegacyRedirect[] {
