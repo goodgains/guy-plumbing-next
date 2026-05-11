@@ -168,10 +168,10 @@ function Hero() {
 
       <div dir="ltr" className="relative mx-auto grid min-h-[590px] max-w-7xl items-center px-4 pb-8 pt-16 sm:px-6 lg:min-h-[635px] lg:grid-cols-[0.58fr_0.42fr] lg:pt-12">
         <div dir="rtl" className="mx-auto w-full max-w-[620px] text-center lg:mx-0 lg:text-right">
-          <p className="text-xl font-black tracking-normal text-[#e9e1d6] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)] sm:text-2xl">
-            שירותי חירום <span className="text-red-500">24/6</span>
+          <p className="mx-auto text-center text-lg font-normal tracking-normal text-[#d9cfbf] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)] sm:text-xl lg:max-w-[620px] lg:translate-x-20">
+            שירותי חירום <span className="font-medium text-red-500">24/6</span>
           </p>
-          <h1 className="mx-auto mt-8 max-w-[22rem] text-[2.45rem] font-black leading-[1.02] text-[#eee7dc] drop-shadow-[0_7px_24px_rgba(0,0,0,0.72)] min-[390px]:text-[2.55rem] sm:max-w-none sm:text-7xl lg:mx-0 lg:text-[4.9rem] xl:text-[5.35rem]">
+          <h1 className="mx-auto mt-8 max-w-[22rem] text-[2.45rem] font-black leading-[1.02] text-[#ded4c4] drop-shadow-[0_7px_24px_rgba(0,0,0,0.78)] min-[390px]:text-[2.55rem] sm:max-w-none sm:text-7xl lg:mx-0 lg:text-[4.9rem] xl:text-[5.35rem]">
             גיא האינסטלטור
             <span className="mt-2 block">ושירותי ביובית</span>
           </h1>
