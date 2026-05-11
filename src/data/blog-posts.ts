@@ -38,7 +38,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-01-03",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/blog/clog-opening-plunger.jpg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     imageAlt: "ציוד לפתיחת סתימות וניקוי קווי ביוב",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור", "ביובית"],
     takeaways: [
@@ -89,7 +89,7 @@ export const blogPosts: BlogPost[] = [
     date: "2019-12-27",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/sink-clog-opening.jpg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     imageAlt: "אינסטלטור מטפל בסתימה בכיור",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור"],
     takeaways: [
@@ -140,7 +140,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-02-04",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/toilet-clog.jpg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     imageAlt: "טיפול מקצועי בסתימה בשירותים",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור", "שאיבת-הצפות"],
     takeaways: [
@@ -190,7 +190,7 @@ export const blogPosts: BlogPost[] = [
     date: "2017-09-19",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/blog/complex-sewer-clogs.jpg",
+    image: "/images/cinematic/open-sewer-manhole-cinematic.png",
     imageAlt: "ביובית לטיפול בסתימות ביוב מורכבות",
     relatedServiceSlugs: ["ביובית", "פתיחת-סתימות", "צילום-קווי-ביוב"],
     takeaways: [
@@ -240,7 +240,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-07-28",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/blog/sewer-truck-pumping.jpg",
+    image: "/images/cinematic/sewer-van-rain-close.png",
     imageAlt: "משאית ביובית לשאיבת ביוב ופתיחת סתימות",
     relatedServiceSlugs: ["ביובית", "שאיבות-ביוב", "שאיבת-הצפות"],
     takeaways: [
@@ -291,7 +291,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-10-13",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/bathroom-sewer-map.png",
+    image: "/images/cinematic/pipe-camera-monitor-clear-cinematic.png",
     imageAlt: "בדיקת ריח ביוב וניקוז בחדר רחצה",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור", "ביובית"],
     takeaways: [
@@ -393,7 +393,7 @@ export const blogPosts: BlogPost[] = [
     date: "2019-12-29",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/blog/water-leak-detection.jpg",
+    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
     imageAlt: "איתור נזילות מים עם ציוד מתקדם",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -444,7 +444,7 @@ export const blogPosts: BlogPost[] = [
     date: "2021-03-08",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/yard-water-leak-detection.jpeg",
+    image: "/images/cinematic/tracer-gas-yard-cinematic.png",
     imageAlt: "איתור נזילה בחצר ובגינה",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -495,7 +495,7 @@ export const blogPosts: BlogPost[] = [
     date: "2019-12-02",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/blog/thermal-leak-detection.jpg",
+    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
     imageAlt: "מצלמה תרמית לאיתור נזילות",
     relatedServiceSlugs: ["איתור-נזילות"],
     takeaways: [
@@ -545,7 +545,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-04-17",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/pipe-pressure-test.png",
+    image: "/images/cinematic/active-pipe-burst-cinematic.png",
     imageAlt: "בדיקת לחץ מים בצנרת",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -595,7 +595,7 @@ export const blogPosts: BlogPost[] = [
     date: "2017-07-10",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/burst-pipe-detection.jpg",
+    image: "/images/cinematic/active-pipe-burst-cinematic.png",
     imageAlt: "איתור פיצוץ בצנרת מים",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -645,7 +645,7 @@ export const blogPosts: BlogPost[] = [
     date: "2021-04-09",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/spinning-water-meter.jpg",
+    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
     imageAlt: "בדיקת שעון מים לאיתור נזילה",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -695,7 +695,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-03-24",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/acoustic-leak-detector.png",
+    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
     imageAlt: "מכשיר אקוסטי לאיתור נזילות",
     relatedServiceSlugs: ["איתור-נזילות"],
     takeaways: [
@@ -745,7 +745,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-04-01",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/moisture-meter.jpg",
+    image: "/images/cinematic/tracer-gas-yard-cinematic.png",
     imageAlt: "מד לחות לבדיקת רטיבות בקיר",
     relatedServiceSlugs: ["איתור-נזילות"],
     takeaways: [
@@ -795,7 +795,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-03-31",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/pressure-balloon-leak-detection.jpg",
+    image: "/images/cinematic/underground-leak-cinematic.png",
     imageAlt: "בדיקת קו צנרת באמצעות ציוד מקצועי",
     relatedServiceSlugs: ["איתור-נזילות", "צילום-קווי-ביוב"],
     takeaways: [
@@ -845,7 +845,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-03-19",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/sewer-camera-leak-detection.jpg",
+    image: "/images/cinematic/pipe-camera-field-cinematic.png",
     imageAlt: "צילום קווי ביוב עם מצלמה מקצועית",
     relatedServiceSlugs: ["צילום-קווי-ביוב", "איתור-נזילות", "ביובית"],
     takeaways: [
@@ -895,7 +895,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-08-31",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/blog/water-pipe-installation.jpg",
+    image: "/images/cinematic/underground-pipe-repair-cinematic.png",
     imageAlt: "התקנת צנרת מים מקצועית",
     relatedServiceSlugs: ["אינסטלטור", "איתור-נזילות"],
     takeaways: [
@@ -945,7 +945,7 @@ export const blogPosts: BlogPost[] = [
     date: "2021-05-06",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/geberit-piping.jpg",
+    image: "/images/cinematic/underground-pipe-repair-cinematic.png",
     imageAlt: "עבודת צנרת מקצועית",
     relatedServiceSlugs: ["אינסטלטור", "איתור-נזילות"],
     takeaways: [
@@ -995,7 +995,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-08-28",
     updated: "2026-05-10",
     readingTime: "3 דקות",
-    image: "/images/blog/faucet-installation.jpg",
+    image: "/images/cinematic/exposed-pipes-cinematic.png",
     imageAlt: "התקנת ברזים מקצועית",
     relatedServiceSlugs: ["אינסטלטור"],
     takeaways: [
@@ -1045,7 +1045,7 @@ export const blogPosts: BlogPost[] = [
     date: "2019-12-19",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/toilet-cistern-float.jpg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     imageAlt: "תיקון ניאגרה ואסלה",
     relatedServiceSlugs: ["אינסטלטור", "פתיחת-סתימות", "איתור-נזילות"],
     takeaways: [
@@ -1345,7 +1345,7 @@ export const blogPosts: BlogPost[] = [
     date: "2020-03-25",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/water-infrastructure-mapping.jpg",
+    image: "/images/cinematic/pipe-camera-field-cinematic.png",
     imageAlt: "מיפוי תשתיות מים וצנרת",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [

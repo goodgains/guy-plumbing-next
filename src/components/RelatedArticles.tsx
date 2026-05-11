@@ -15,11 +15,12 @@ export function RelatedArticles({
   }
 
   return (
-    <section className="relative bg-white py-20 md:py-28">
+    <section className="cinematic-section relative overflow-hidden py-20 text-white md:py-28">
+      <div className="absolute inset-0 soft-grid opacity-20" aria-hidden="true" />
       <div className="mx-auto max-w-7xl px-4">
         <div className="max-w-3xl">
-          <p className="text-base font-black text-red-600">{eyebrow}</p>
-          <h2 className="mt-3 text-4xl font-black leading-[1.08] text-blue-950 md:text-5xl">
+          <p className="text-base font-black text-red-300">{eyebrow}</p>
+          <h2 className="mt-3 text-4xl font-black leading-[1.08] text-white md:text-5xl">
             {title}
           </h2>
         </div>

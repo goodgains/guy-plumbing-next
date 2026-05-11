@@ -21,15 +21,16 @@ const proofCards = [
 
 export function BeforeAfter() {
   return (
-    <section className="relative overflow-hidden bg-[#eef3f8] py-28 md:py-40">
-      <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white to-transparent" aria-hidden="true" />
+    <section className="cinematic-section relative overflow-hidden py-28 text-white md:py-40">
+      <div className="absolute inset-0 soft-grid opacity-20" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#061226] to-transparent" aria-hidden="true" />
       <div className="relative mx-auto max-w-7xl px-4">
         <div className="grid gap-12 lg:grid-cols-[1.12fr_0.88fr] lg:items-center">
           <div className="relative min-h-[700px]">
             <figure className="absolute right-0 top-0 w-[78%] overflow-hidden rounded-lg premium-shadow">
               <div className="relative aspect-[4/5]">
                 <Image
-                  src="/images/field/active-underground-leak.jpeg"
+                  src="/images/cinematic/underground-leak-cinematic.png"
                   alt="משאית ביובית לפני טיפול בתקלה"
                   fill
                   sizes="(min-width: 1024px) 48vw, 90vw"
@@ -48,7 +49,7 @@ export function BeforeAfter() {
             <figure className="absolute bottom-0 left-0 w-[62%] overflow-hidden rounded-lg premium-shadow">
               <div className="relative aspect-[4/3]">
                 <Image
-                  src="/images/field/pipe-repair-excavation.jpeg"
+                  src="/images/cinematic/yard-excavation-cinematic.png"
                   alt="צילום קווי ביוב לאבחון התקלה"
                   fill
                   sizes="(min-width: 1024px) 34vw, 70vw"
@@ -72,11 +73,11 @@ export function BeforeAfter() {
           </div>
 
           <div className="lg:-mr-10">
-            <p className="text-lg font-black text-red-600">לפני ואחרי</p>
-            <h2 className="mt-4 text-5xl font-black leading-[1.04] text-blue-950 md:text-6xl">
+            <p className="text-lg font-black text-red-300">לפני ואחרי</p>
+            <h2 className="mt-4 text-5xl font-black leading-[1.04] text-white md:text-6xl">
               טיפול שנראה טוב כי הוא מתחיל נכון
             </h2>
-            <p className="mt-7 text-2xl leading-10 text-slate-600">
+            <p className="mt-7 text-2xl leading-10 text-blue-100">
               בתקלות ביוב ואינסטלציה, ההבדל בין תיקון זמני לפתרון אמיתי הוא אבחון מסודר, ציוד מתאים ובדיקה בסיום.
             </p>
 
@@ -87,15 +88,15 @@ export function BeforeAfter() {
                 return (
                   <div
                     key={item.title}
-                    className={`rounded-lg bg-white/90 p-6 shadow-xl shadow-slate-300/35 backdrop-blur ${index === 1 ? "lg:-mr-10" : ""}`}
+                    className={`dark-card rounded-lg p-6 ${index === 1 ? "lg:-mr-10" : ""}`}
                   >
                     <div className="flex items-start gap-4">
-                      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-blue-950 text-white">
+                      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-red-600 text-white">
                         <Icon className="h-7 w-7" aria-hidden="true" />
                       </span>
                       <div>
-                        <h3 className="text-2xl font-black text-blue-950">{item.title}</h3>
-                        <p className="mt-2 text-lg leading-8 text-slate-600">{item.text}</p>
+                        <h3 className="text-2xl font-black text-white">{item.title}</h3>
+                        <p className="mt-2 text-lg leading-8 text-blue-100">{item.text}</p>
                       </div>
                     </div>
                   </div>

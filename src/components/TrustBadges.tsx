@@ -32,7 +32,7 @@ export function TrustBadges() {
   return (
     <section className="relative z-10 -mt-24 overflow-hidden bg-[#061226] px-4 pb-16">
       <Image
-        src="/images/field/sewer-jetting-van.jpeg"
+        src="/images/cinematic/sewer-van-rain-wide.png"
         alt=""
         fill
         sizes="100vw"

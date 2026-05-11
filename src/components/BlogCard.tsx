@@ -8,8 +8,8 @@ export function BlogCard({ post, featured = false }: { post: BlogPost; featured?
     <article
       className={
         featured
-          ? "group grid overflow-hidden rounded-[2rem] bg-white shadow-2xl shadow-slate-900/12 md:grid-cols-[1.1fr_0.9fr]"
-          : "group overflow-hidden rounded-[1.5rem] bg-white shadow-xl shadow-slate-900/8 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-slate-900/14"
+          ? "group dark-card grid overflow-hidden rounded-lg md:grid-cols-[1.1fr_0.9fr]"
+          : "group dark-card overflow-hidden rounded-lg transition duration-300 hover:-translate-y-1"
       }
     >
       <Link
@@ -25,13 +25,13 @@ export function BlogCard({ post, featured = false }: { post: BlogPost; featured?
           className="object-cover transition duration-700 group-hover:scale-105"
         />
         <span className="absolute inset-0 bg-gradient-to-t from-blue-950/70 via-blue-950/10 to-transparent" />
-        <span className="absolute right-5 top-5 rounded-full bg-white/90 px-4 py-2 text-sm font-black text-blue-950 shadow-lg backdrop-blur">
+        <span className="absolute right-5 top-5 rounded-lg bg-red-600 px-4 py-2 text-sm font-black text-white shadow-lg shadow-red-950/30 backdrop-blur">
           {post.category}
         </span>
       </Link>
 
       <div className={featured ? "flex flex-col justify-center p-8 md:p-10" : "p-6 md:p-7"}>
-        <div className="flex flex-wrap items-center gap-3 text-sm font-bold text-slate-500">
+        <div className="flex flex-wrap items-center gap-3 text-sm font-bold text-blue-200">
           <span>{new Date(post.updated).toLocaleDateString("he-IL")}</span>
           <span className="h-1 w-1 rounded-full bg-red-500" />
           <span className="inline-flex items-center gap-1">
@@ -42,20 +42,20 @@ export function BlogCard({ post, featured = false }: { post: BlogPost; featured?
         <h2
           className={
             featured
-              ? "mt-5 text-4xl font-black leading-[1.08] text-blue-950 md:text-5xl"
-              : "mt-4 text-2xl font-black leading-tight text-blue-950 md:text-3xl"
+              ? "mt-5 text-4xl font-black leading-[1.08] text-white md:text-5xl"
+              : "mt-4 text-2xl font-black leading-tight text-white md:text-3xl"
           }
         >
-          <Link href={`/blog/${post.slug}`} className="transition hover:text-red-600">
+          <Link href={`/blog/${post.slug}`} className="transition hover:text-red-300">
             {post.title}
           </Link>
         </h2>
-        <p className={featured ? "mt-5 text-xl leading-9 text-slate-600" : "mt-4 text-lg leading-8 text-slate-600"}>
+        <p className={featured ? "mt-5 text-xl leading-9 text-blue-100" : "mt-4 text-lg leading-8 text-blue-100"}>
           {post.excerpt}
         </p>
         <Link
           href={`/blog/${post.slug}`}
-          className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-blue-950 px-6 py-3 text-base font-black text-white shadow-xl shadow-blue-950/18 transition hover:-translate-y-0.5 hover:bg-red-600"
+          className="mt-7 inline-flex w-fit items-center gap-2 rounded-lg bg-red-600 px-6 py-3 text-base font-black text-white shadow-xl shadow-red-950/25 transition hover:-translate-y-0.5 hover:bg-red-700"
         >
           לקריאת המדריך
           <ArrowLeft className="h-5 w-5" aria-hidden="true" />

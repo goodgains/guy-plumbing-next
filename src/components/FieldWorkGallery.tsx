@@ -3,17 +3,17 @@ import { Camera, Droplets, ShieldCheck, Truck } from "lucide-react";
 
 const galleryItems = [
   {
-    image: "/images/field/pipe-camera-field-kit.jpeg",
+    image: "/images/cinematic/pipe-camera-field-cinematic.png",
     alt: "ערכת צילום קווי ביוב בשטח",
     title: "צילום קווי ביוב",
   },
   {
-    image: "/images/field/tracer-gas-detector.jpeg",
+    image: "/images/cinematic/tracer-gas-yard-cinematic.png",
     alt: "גלאי גז לאיתור נזילות מים",
     title: "איתור נזילות",
   },
   {
-    image: "/images/field/active-pipe-burst.jpeg",
+    image: "/images/cinematic/active-pipe-burst-cinematic.png",
     alt: "פיצוץ צנרת פעיל לפני תיקון",
     title: "פיצוצי צנרת",
   },
@@ -63,7 +63,7 @@ export function FieldWorkGallery() {
           <figure className="absolute inset-x-0 top-0 overflow-hidden rounded-lg premium-shadow lg:left-10 lg:right-auto lg:w-[78%]">
             <div className="relative aspect-[4/5]">
               <Image
-                src="/images/field/sewer-jetting-van.jpeg"
+                src="/images/cinematic/sewer-van-rain-close.png"
                 alt="משאית ביובית מקצועית"
                 fill
                 sizes="(min-width: 1024px) 48vw, 100vw"

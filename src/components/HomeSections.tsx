@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { phoneHref, phoneLabel, whatsappHref } from "@/data/business";
 
-const vanImage = "/images/field/sewer-jetting-van.jpeg";
+const vanImage = "/images/cinematic/sewer-van-rain-close.png";
 const heroImage = "/images/hero/emergency-van-rain.png";
 
 const homeFaq = [
@@ -60,28 +60,28 @@ const services = [
     title: "איתור נזילות",
     text: "איתור נזילות מים בטכנולוגיה מתקדמת ללא הרס.",
     href: "/איתור-נזילות",
-    image: "/images/field/exposed-pipes-concrete.jpeg",
+    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
     icon: Wrench,
   },
   {
     title: "שאיבת קווים",
     text: "שטיפת קווי ביוב בלחץ מים גבוה לניקוי יסודי.",
     href: "/שאיבות-ביוב",
-    image: "/images/field/open-sewer-manhole.jpeg",
+    image: "/images/cinematic/open-sewer-manhole-cinematic.png",
     icon: Droplets,
   },
   {
     title: "תיקוני אינסטלציה",
     text: "תיקונים והחלפת ציוד, ברזים, אסלות, ניאגרות ועוד.",
     href: "/אינסטלטור",
-    image: "/images/field/tracer-gas-garden.jpeg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     icon: Wrench,
   },
   {
     title: "צילום קווי ביוב",
     text: "צילום קווי ביוב לאיתור בעיות ושורשים בעזרת מצלמות מתקדמות.",
     href: "/צילום-קווי-ביוב",
-    image: "/images/field/pipe-camera-field-kit.jpeg",
+    image: "/images/cinematic/pipe-camera-field-cinematic.png",
     icon: Camera,
   },
   {
@@ -95,7 +95,7 @@ const services = [
     title: "פתיחת סתימות",
     text: "פתיחת סתימות מכל סוג בכיור, באמבטיה, ברצפה ובקווי ניקוז.",
     href: "/פתיחת-סתימות",
-    image: "/images/blog/toilet-clog.jpg",
+    image: "/images/cinematic/active-pipe-burst-cinematic.png",
     icon: Toilet,
   },
 ];

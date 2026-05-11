@@ -4,18 +4,18 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export default function NotFound() {
   return (
-    <main className="bg-slate-50 py-20">
+    <main className="cinematic-section min-h-[70vh] py-20 text-white">
       <div className="mx-auto max-w-3xl px-4 text-center">
-        <p className="text-sm font-black text-red-600">404</p>
-        <h1 className="mt-3 text-4xl font-black text-blue-950">העמוד לא נמצא</h1>
-        <p className="mt-4 text-lg leading-8 text-slate-600">
+        <p className="text-sm font-black text-red-300">404</p>
+        <h1 className="mt-3 text-4xl font-black text-white">העמוד לא נמצא</h1>
+        <p className="mt-4 text-lg leading-8 text-blue-100">
           ייתכן שהקישור השתנה במסגרת המעבר מהאתר הישן. אפשר לחזור לעמוד הבית או
           ליצור קשר לשירות מהיר.
         </p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
           <Link
             href="/"
-            className="inline-flex min-h-11 items-center justify-center rounded-md bg-blue-950 px-5 py-3 text-sm font-bold text-white hover:bg-blue-900"
+            className="inline-flex min-h-11 items-center justify-center rounded-md bg-white/10 px-5 py-3 text-sm font-bold text-white hover:bg-white/15"
           >
             חזרה לעמוד הבית
           </Link>

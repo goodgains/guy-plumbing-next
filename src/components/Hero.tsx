@@ -92,7 +92,7 @@ export function Hero({
               {eyebrow}
             </p>
 
-            <h1 className="mx-auto mt-9 max-w-4xl break-words text-4xl font-black leading-[1.07] text-white [text-wrap:balance] min-[390px]:text-[3rem] sm:text-6xl md:text-7xl lg:mx-0 xl:max-w-[900px] xl:text-[5.6rem]">
+            <h1 className="mx-auto mt-9 max-w-full break-words text-[2.35rem] font-black leading-[1.08] text-white [text-wrap:balance] min-[390px]:text-[2.45rem] sm:text-5xl md:text-6xl lg:mx-0 lg:text-7xl xl:max-w-[900px] xl:text-[5.6rem]">
               {title}
             </h1>
             <p className="mx-auto mt-8 max-w-3xl break-words text-lg leading-8 text-blue-50 sm:text-2xl sm:leading-10 md:text-3xl md:leading-[1.5] lg:mx-0">

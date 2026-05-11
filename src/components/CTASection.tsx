@@ -19,7 +19,7 @@ export function CTASection({
       <div className="relative mx-auto max-w-7xl">
         <div className="relative overflow-hidden rounded-lg premium-shadow">
           <Image
-            src="/images/field/sewer-jetting-van.jpeg"
+            src="/images/cinematic/sewer-van-rain-close.png"
             alt=""
             fill
             sizes="100vw"

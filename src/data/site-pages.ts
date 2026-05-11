@@ -80,7 +80,7 @@ function plumberCityPage(city: City): SitePage {
     eyebrow: `שירות אינסטלציה ${city.phrase}`,
     heroTitle: `אינסטלטור ${city.phrase} 24/6`,
     heroSubtitle: `${city.plumbingNeed} זמינים למענה מהיר, עבודה נקייה והסבר ברור לפני ביצוע.`,
-    image: "/images/field/yard-leak-repair-worksite.jpeg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     imageAlt: `אינסטלטור מקצועי ${city.phrase}`,
     type: "city",
     cityName: city.name,
@@ -139,7 +139,7 @@ function sewerCityPage(city: City): SitePage {
     eyebrow: `שירות ביובית ${city.phrase}`,
     heroTitle: `ביובית ${city.phrase} 24/6`,
     heroSubtitle: `${city.sewerNeed} שירות מהיר לשאיבה, שטיפה בלחץ, פתיחת סתימות וצילום קווי ביוב.`,
-    image: "/images/field/sewer-jetting-van.jpeg",
+    image: "/images/cinematic/sewer-van-rain-close.png",
     imageAlt: `ביובית מקצועית ${city.phrase}`,
     type: "city",
     cityName: city.name,
@@ -204,7 +204,7 @@ function leakCityPage(city: City): SitePage | null {
     eyebrow: `איתור נזילות מים ${city.phrase}`,
     heroTitle: `מאתר נזילות מים ${city.phrase}`,
     heroSubtitle: `${city.leakNeed} בודקים את מקור הרטיבות לפני שבירה ומסבירים את אפשרויות התיקון.`,
-    image: "/images/field/tracer-gas-garden.jpeg",
+    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
     imageAlt: `מאתר נזילות מים ${city.phrase}`,
     type: "city",
     cityName: city.name,
@@ -262,7 +262,7 @@ const aboutPage: SitePage = {
   heroTitle: `אודות ${business.name}`,
   heroSubtitle:
     "עסק שירות מקומי שמאמין באבחון נכון, עבודה נקייה, זמינות גבוהה והסבר ברור לפני כל טיפול.",
-  image: "/images/field/yard-leak-repair-worksite.jpeg",
+  image: "/images/cinematic/technician-clog-emergency.png",
   imageAlt: "גיא אינסטלציה וביובית בעבודת שטח",
   type: "about",
   sections: [
@@ -309,7 +309,7 @@ const contactPage: SitePage = {
   heroTitle: "צריכים שירות אינסטלציה או ביובית?",
   heroSubtitle:
     "חייגו או שלחו וואטסאפ עם תיאור קצר של התקלה, מיקום ותמונה אם יש. נחזור עם הכוונה מהירה.",
-  image: "/images/field/sewer-jetting-van.jpeg",
+  image: "/images/cinematic/sewer-van-rain-close.png",
   imageAlt: "שירות ביובית ואינסטלציה",
   type: "contact",
   sections: [
@@ -361,7 +361,7 @@ const emergencyPlumberPage: SitePage = {
   heroTitle: "אינסטלטור חירום כשאי אפשר לחכות",
   heroSubtitle:
     "מים פעילים, הצפה, ריח ביוב או סתימה שלא משתחררת דורשים מענה מהיר, אבחון ברור וטיפול שמחזיר שליטה לבית או לעסק.",
-  image: "/images/field/yard-leak-repair-worksite.jpeg",
+  image: "/images/cinematic/active-pipe-burst-cinematic.png",
   imageAlt: "אינסטלטור חירום מטפל בתקלה דחופה",
   type: "service",
   serviceName: "אינסטלטור חירום",

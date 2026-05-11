@@ -41,7 +41,7 @@ export const services: Service[] = [
     heroTitle: "אינסטלטור זמין 24/6",
     heroSubtitle:
       "מגיעים מהר, מאבחנים נכון ומטפלים בתקלה בצורה נקייה ומסודרת.",
-    image: "/images/field/yard-leak-repair-worksite.jpeg",
+    image: "/images/cinematic/technician-clog-emergency.png",
     imageAlt: "אינסטלטור מקצועי בעבודת צנרת",
     icon: "wrench",
     highlights: ["שירות חירום", "עבודה נקייה", "אבחון מדויק", "שקיפות במחיר"],
@@ -92,7 +92,7 @@ export const services: Service[] = [
     heroTitle: "ביובית מקצועית לכל תקלה",
     heroSubtitle:
       "פתרון מהיר לסתימות עמוקות, הצפות, בורות ביוב וקווי ניקוז שדורשים ציוד כבד.",
-    image: "/images/field/sewer-jetting-van.jpeg",
+    image: "/images/cinematic/sewer-van-rain-close.png",
     imageAlt: "משאית ביובית עם ציוד שאיבה ושטיפה",
     icon: "truck",
     highlights: ["משאית ביובית", "שטיפה בלחץ", "שאיבות חירום", "צילום קווים"],
@@ -143,7 +143,7 @@ export const services: Service[] = [
     heroTitle: "פתיחת סתימות במהירות ובזהירות",
     heroSubtitle:
       "מטפלים בסתימות בכיור, באסלה, במקלחת ובקווי הביוב בלי ניחושים ובלי לכלוך מיותר.",
-    image: "/images/field/open-sewer-manhole.jpeg",
+    image: "/images/cinematic/open-sewer-manhole-cinematic.png",
     imageAlt: "ציוד פתיחת סתימות ושאיבת ביוב",
     icon: "droplets",
     highlights: ["כיורים", "אסלות", "מקלחות", "קווי ביוב"],
@@ -194,7 +194,7 @@ export const services: Service[] = [
     heroTitle: "איתור נזילות בלי לשבור סתם",
     heroSubtitle:
       "בודקים את מקור הרטיבות, מאתרים את מוקד התקלה ומסבירים את הפתרון לפני פתיחת הקיר או הרצפה.",
-    image: "/images/field/tracer-gas-garden.jpeg",
+    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
     imageAlt: "איתור נזילות מים בעזרת ציוד מקצועי",
     icon: "search",
     highlights: ["מצלמה תרמית", "בדיקת לחץ", "איתור רטיבות", "דוח לפי צורך"],
@@ -245,7 +245,7 @@ export const services: Service[] = [
     heroTitle: "צילום קווי ביוב לאבחון מדויק",
     heroSubtitle:
       "כשרוצים להבין מה באמת קורה בתוך הקו, מצלמה ייעודית חוסכת ניחושים ותיקונים מיותרים.",
-    image: "/images/field/pipe-camera-field-kit.jpeg",
+    image: "/images/cinematic/pipe-camera-field-cinematic.png",
     imageAlt: "צילום ומיפוי קווי ביוב",
     icon: "camera",
     highlights: ["מצלמת ביוב", "איתור שברים", "שורשים בקו", "מיפוי תשתיות"],
@@ -296,7 +296,7 @@ export const services: Service[] = [
     heroTitle: "שאיבות ביוב נקיות ומסודרות",
     heroSubtitle:
       "שירות שאיבה מהיר לבורות ביוב, בורות שומן, מאגרים והצפות, עם פינוי מסודר וטיפול נקי בשטח.",
-    image: "/images/field/open-sewer-manhole.jpeg",
+    image: "/images/cinematic/open-sewer-manhole-cinematic.png",
     imageAlt: "שאיבת ביוב בעזרת ביובית",
     icon: "waves",
     highlights: ["בורות ביוב", "בורות שומן", "מאגרי מים", "תחזוקה שוטפת"],
@@ -347,7 +347,7 @@ export const services: Service[] = [
     heroTitle: "שאיבת הצפות בשירות חירום",
     heroSubtitle:
       "כאשר מים או ביוב מציפים את השטח, מגיעים במהירות לשאיבה, ניקוז והחזרת המקום לשימוש.",
-    image: "/images/field/active-underground-leak.jpeg",
+    image: "/images/cinematic/underground-leak-cinematic.png",
     imageAlt: "ביובית לשאיבת הצפות",
     icon: "siren",
     highlights: ["חירום 24/6", "חניונים", "מקלטים", "עסקים ובתים"],
@@ -391,7 +391,7 @@ export const services: Service[] = [
     heroTitle: "שירות חירום עכשיו",
     heroSubtitle:
       "נזילה, סתימה או הצפה באמצע הלילה? מקבלים מענה מהיר והכוונה עד להגעת איש מקצוע.",
-    image: "/images/field/active-pipe-burst.jpeg",
+    image: "/images/cinematic/active-pipe-burst-cinematic.png",
     imageAlt: "אינסטלטור חירום זמין 24/6",
     icon: "shield",
     highlights: ["24/6", "מענה מהיר", "הכוונה בטלפון", "טיפול מיידי"],

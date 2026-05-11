@@ -67,7 +67,7 @@ export function BlogArticle({ post }: { post: BlogPost }) {
                 </span>
               </div>
 
-              <h1 className="mt-7 max-w-5xl text-5xl font-black leading-[1.02] tracking-normal md:text-7xl">
+              <h1 className="mt-7 max-w-5xl break-words text-4xl font-black leading-[1.07] tracking-normal [text-wrap:balance] sm:text-5xl md:text-7xl md:leading-[1.02]">
                 {post.title}
               </h1>
               <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">
@@ -108,9 +108,9 @@ export function BlogArticle({ post }: { post: BlogPost }) {
           </div>
         </section>
 
-        <section className="bg-[#eef3f8] py-20 md:py-28">
+        <section className="cinematic-section py-20 text-white md:py-28">
           <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[minmax(0,1fr)_360px]">
-            <article className="overflow-hidden rounded-[2rem] bg-white shadow-2xl shadow-slate-900/10">
+            <article className="dark-card overflow-hidden rounded-lg">
               <div className="relative aspect-[1.75] overflow-hidden">
                 <Image
                   src={post.image}
@@ -122,11 +122,11 @@ export function BlogArticle({ post }: { post: BlogPost }) {
               </div>
 
               <div className="p-7 md:p-12">
-                <p className="text-2xl leading-10 text-slate-700 md:text-3xl md:leading-[1.55]">
+                <p className="text-2xl leading-10 text-blue-100 md:text-3xl md:leading-[1.55]">
                   {post.description}
                 </p>
 
-                <div className="mt-10 rounded-[1.5rem] bg-blue-950 p-7 text-white shadow-2xl shadow-blue-950/20">
+                <div className="mt-10 rounded-lg border border-white/10 bg-white/[0.08] p-7 text-white shadow-2xl shadow-black/20">
                   <h2 className="text-3xl font-black">מה חשוב לקחת מהמאמר</h2>
                   <ul className="mt-6 grid gap-4">
                     {post.takeaways.map((item) => (
@@ -140,15 +140,15 @@ export function BlogArticle({ post }: { post: BlogPost }) {
 
                 <div className="mt-12 space-y-12">
                   {post.sections.map((section) => (
-                    <section key={section.title} className="border-t border-slate-200 pt-10 first:border-t-0 first:pt-0">
-                      <h2 className="text-4xl font-black leading-[1.1] text-blue-950 md:text-5xl">
+                    <section key={section.title} className="border-t border-white/10 pt-10 first:border-t-0 first:pt-0">
+                      <h2 className="text-4xl font-black leading-[1.1] text-white md:text-5xl">
                         {section.title}
                       </h2>
-                      <p className="mt-5 text-xl leading-9 text-slate-700">{section.body}</p>
+                      <p className="mt-5 text-xl leading-9 text-blue-100">{section.body}</p>
                       {section.bullets ? (
                         <ul className="mt-7 grid gap-4 sm:grid-cols-3">
                           {section.bullets.map((bullet) => (
-                            <li key={bullet} className="rounded-2xl bg-slate-50 p-5 text-base font-bold leading-7 text-slate-700">
+                            <li key={bullet} className="rounded-lg border border-white/10 bg-white/[0.06] p-5 text-base font-bold leading-7 text-blue-50">
                               {bullet}
                             </li>
                           ))}
@@ -161,14 +161,14 @@ export function BlogArticle({ post }: { post: BlogPost }) {
             </article>
 
             <aside className="space-y-6 lg:sticky lg:top-28 lg:h-fit">
-              <div className="rounded-[1.6rem] bg-white p-6 shadow-xl shadow-slate-900/8">
-                <h2 className="text-2xl font-black text-blue-950">שירותים קשורים</h2>
+              <div className="dark-card rounded-lg p-6">
+                <h2 className="text-2xl font-black text-white">שירותים קשורים</h2>
                 <div className="mt-5 grid gap-3">
                   {relatedServices.map((service) => (
                     <Link
                       key={service.slug}
                       href={`/${service.slug}`}
-                      className="group flex items-center justify-between gap-4 rounded-2xl bg-slate-50 px-5 py-4 text-base font-black text-blue-950 transition hover:bg-red-600 hover:text-white"
+                      className="group flex items-center justify-between gap-4 rounded-lg border border-white/10 bg-white/[0.07] px-5 py-4 text-base font-black text-blue-50 transition hover:bg-red-600 hover:text-white"
                     >
                       <span>{service.shortTitle}</span>
                       <ArrowLeft className="h-5 w-5 transition group-hover:-translate-x-1" aria-hidden="true" />
@@ -177,15 +177,15 @@ export function BlogArticle({ post }: { post: BlogPost }) {
                 </div>
               </div>
 
-              <div className="rounded-[1.6rem] bg-blue-950 p-6 text-white shadow-2xl shadow-blue-950/20">
-                <p className="text-base font-black text-red-300">תקלה פעילה?</p>
+              <div className="rounded-lg bg-red-600 p-6 text-white shadow-2xl shadow-red-950/30">
+                <p className="text-base font-black text-red-100">תקלה פעילה?</p>
                 <h2 className="mt-2 text-3xl font-black">זמינים 24/6</h2>
-                <p className="mt-4 text-base leading-7 text-blue-100">
+                <p className="mt-4 text-base leading-7 text-red-50">
                   שלחו תמונה או סרטון, ונכוון אתכם לפי סוג התקלה והאזור.
                 </p>
                 <a
                   href={phoneHref}
-                  className="mt-6 inline-flex w-full min-h-14 items-center justify-center gap-2 rounded-full bg-red-600 px-5 py-3 text-base font-black text-white transition hover:bg-red-700"
+                  className="mt-6 inline-flex w-full min-h-14 items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-base font-black text-blue-950 transition hover:bg-blue-50"
                 >
                   <Phone className="h-5 w-5" aria-hidden="true" />
                   {phoneLabel}

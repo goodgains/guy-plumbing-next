@@ -13,7 +13,7 @@ export function BlogIndex() {
     <main>
       <section className="relative isolate overflow-hidden bg-[#061226] py-24 text-white md:py-32">
         <Image
-          src="/images/field/sewer-jetting-van.jpeg"
+          src="/images/cinematic/sewer-van-rain-wide.png"
           alt=""
           fill
           sizes="100vw"
@@ -27,7 +27,7 @@ export function BlogIndex() {
         <div className="relative mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1fr_0.72fr] lg:items-end">
           <div>
             <p className="text-lg font-black text-red-300">מדריכי אינסטלציה וביובית</p>
-            <h1 className="mt-5 max-w-4xl text-6xl font-black leading-[0.98] tracking-normal md:text-7xl">
+            <h1 className="mt-5 max-w-4xl break-words text-4xl font-black leading-[1.06] tracking-normal [text-wrap:balance] sm:text-5xl md:text-7xl md:leading-[0.98]">
               ידע מקצועי קצר, ברור ושימושי לפני שמזמינים שירות.
             </h1>
             <p className="mt-7 max-w-3xl text-2xl leading-10 text-blue-100">
@@ -67,13 +67,13 @@ export function BlogIndex() {
         </div>
       </section>
 
-      <section className="bg-[#eef3f8] py-20 md:py-28">
+      <section className="cinematic-section py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-4">
           <BlogCard post={featured} featured />
         </div>
       </section>
 
-      <section className="bg-white py-20 md:py-28">
+      <section className="cinematic-section py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-4">
           <div className="grid gap-7 lg:grid-cols-3">
             {posts.map((post) => (
@@ -85,7 +85,15 @@ export function BlogIndex() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-blue-950 py-20 text-white md:py-28">
+      <section className="relative overflow-hidden bg-[#061226] py-20 text-white md:py-28">
+        <Image
+          src="/images/cinematic/sewer-van-rain-close.png"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover opacity-20"
+          aria-hidden="true"
+        />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_10%,rgba(239,68,68,0.25),transparent_32%)]" aria-hidden="true" />
         <div className="relative mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div className="inline-flex h-24 w-24 items-center justify-center rounded-[1.6rem] bg-red-600 shadow-2xl shadow-red-950/30">

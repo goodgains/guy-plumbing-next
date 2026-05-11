@@ -19,7 +19,7 @@ export function Reviews() {
   return (
     <section className="relative overflow-hidden bg-[#061226] py-24 text-white md:py-36">
       <div className="absolute inset-0 soft-grid opacity-30" aria-hidden="true" />
-      <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-[#eef3f8]/10 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-[#061226] to-transparent" aria-hidden="true" />
       <div className="relative mx-auto max-w-7xl px-4">
         <div className="max-w-5xl">
           <p className="text-lg font-black text-red-300">לקוחות מספרים</p>

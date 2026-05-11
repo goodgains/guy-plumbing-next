@@ -9,7 +9,7 @@ export const metadata = buildMetadata({
   description:
     "גיא האינסטלטור ושירותי ביובית מספקים שירות 24/6 לפתיחת סתימות, שאיבות ביוב, איתור נזילות, צילום קווי ביוב ושאיבת הצפות.",
   path: "/",
-  image: "/images/field/sewer-jetting-van.jpeg",
+  image: "/images/cinematic/sewer-van-rain-wide.png",
 });
 
 export default function Home() {

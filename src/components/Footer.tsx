@@ -15,7 +15,7 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden bg-[#061226] pb-24 text-white md:pb-0">
       <Image
-        src="/images/field/sewer-jetting-van.jpeg"
+        src="/images/cinematic/sewer-van-rain-wide.png"
         alt=""
         fill
         sizes="100vw"
