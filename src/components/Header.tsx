@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, Wrench } from "lucide-react";
 import { business } from "@/data/business";
 
@@ -13,6 +16,8 @@ const navItems = [
 ];
 
 export function Header() {
+  const pathname = decodeURIComponent(usePathname() || "/");
+
   return (
     <header className="sticky top-0 z-40 w-full border-b border-white/10 bg-[#020914]/95 text-white shadow-2xl shadow-black/30 backdrop-blur-xl">
       <div dir="ltr" className="mx-auto flex min-h-[72px] max-w-7xl items-center justify-between px-4">
@@ -35,17 +40,23 @@ export function Header() {
         </details>
 
         <nav dir="rtl" className="hidden items-center gap-6 lg:flex" aria-label="ניווט ראשי">
-          {navItems.map((item) => (
-            <Link
-              key={`${item.href}-${item.label}`}
-              href={item.href}
-              className={`relative py-2 text-[15px] font-black text-blue-50 transition hover:text-white ${
-                item.href === "/" ? "text-white after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-red-500" : ""
-              }`}
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) => {
+            const isActive = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+
+            return (
+              <Link
+                key={`${item.href}-${item.label}`}
+                href={item.href}
+                className={`relative py-2 text-[15px] font-black transition hover:text-white ${
+                  isActive
+                    ? "text-white after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-red-500"
+                    : "text-blue-50"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
 
         <Link href="/" dir="rtl" className="flex min-w-0 max-w-[48px] items-center gap-3 text-right sm:max-w-none" aria-label={business.name}>

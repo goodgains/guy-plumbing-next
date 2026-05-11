@@ -1,13 +1,22 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
+  BadgeDollarSign,
+  CheckCircle2,
   Clock3,
-  Droplets,
-  Gauge,
+  MessageCircle,
+  Phone,
+  ShieldCheck,
   Truck,
+  UserRound,
   Wrench,
 } from "lucide-react";
-import { PhoneButton } from "./PhoneButton";
-import { WhatsAppButton } from "./WhatsAppButton";
+import { phoneHref, phoneLabel, whatsappHref } from "@/data/business";
+
+type BreadcrumbItem = {
+  name: string;
+  href: string;
+};
 
 type HeroProps = {
   eyebrow: string;
@@ -18,135 +27,188 @@ type HeroProps = {
   primaryLabel?: string;
   secondaryLabel?: string;
   compact?: boolean;
+  breadcrumbs?: BreadcrumbItem[];
 };
 
-const highlights = [
+const globalHeroImage = "/images/hero/emergency-van-rain.png";
+
+const sideSignals = [
+  { label: "שירות מקצועי, עד הגעתנו", icon: ShieldCheck },
+  { label: "הגעה מהירה וזמן קצר", icon: Clock3 },
+  { label: "אינסטלטורים מנוסים ומסודרים", icon: UserRound },
+  { label: "פתרונות מתקדמים לצנרת וביוב", icon: Wrench },
+  { label: "שקיפות מלאה ללא הפתעות", icon: BadgeDollarSign },
+];
+
+const quickHighlights = [
   { label: "ביובית מוכנה לשטח", icon: Truck },
-  { label: "פתיחת סתימות קשות", icon: Droplets },
-  { label: "איתור וצילום קווים", icon: Wrench },
+  { label: "פתיחת סתימות קשות", icon: Wrench },
+  { label: "איתור וצילום קווים", icon: CheckCircle2 },
   { label: "שירות חירום 24/6", icon: Clock3 },
 ];
 
-const trustStats = [
-  ["24/6", "מענה לתקלות דחופות"],
-  ["מהיר", "תיאום לפי אזור וסוג תקלה"],
-  ["ציוד", "ביובית, מצלמה וכלי איתור"],
-  ["שקוף", "הסבר ברור לפני עבודה"],
-];
-
-const responseSteps = [
-  ["01", "מבינים את התקלה", "שואלים נכון, מזהים דחיפות ומכוונים לציוד המתאים."],
-  ["02", "מגיעים מוכנים", "ביובית, מצלמה, ציוד פתיחה או איתור לפי מה שקורה בשטח."],
-  ["03", "מסיימים מסודר", "בודקים זרימה, מסבירים מה בוצע ומשאירים הנחיות ברורות."],
+const trustItems = [
+  {
+    title: "שירות 24/6",
+    text: "זמינים 24 שעות ביממה, 6 ימים בשבוע",
+    icon: Clock3,
+  },
+  {
+    title: "הגעה מהירה",
+    text: "זמן הגעה קצר ושירות בפריסה רחבה",
+    icon: Truck,
+  },
+  {
+    title: "מקצועיות ואמינות",
+    text: "עבודה עם ציוד מתקדם וצוות מנוסה",
+    icon: ShieldCheck,
+  },
+  {
+    title: "מחירים הוגנים",
+    text: "שקיפות מלאה לפני תחילת העבודה",
+    icon: BadgeDollarSign,
+  },
 ];
 
 export function Hero({
   eyebrow,
   title,
   subtitle,
-  image,
   imageAlt,
-  primaryLabel = "חייג עכשיו",
-  secondaryLabel = "שלח וואטסאפ",
+  primaryLabel = phoneLabel,
+  secondaryLabel = "שליחת הודעה",
   compact = false,
+  breadcrumbs = [],
 }: HeroProps) {
   return (
     <section
       className={`relative isolate overflow-hidden bg-[#020914] text-white ${
-        compact ? "min-h-[740px]" : "min-h-[820px] sm:min-h-[900px] lg:min-h-[980px]"
+        compact ? "min-h-[720px] lg:min-h-[790px]" : "min-h-[760px] lg:min-h-[860px]"
       }`}
     >
       <Image
-        src={image}
+        src={globalHeroImage}
         alt={imageAlt}
         fill
         priority
         sizes="100vw"
-        className="scale-[1.07] object-cover object-[58%_36%] opacity-100 brightness-[0.56] contrast-[1.32] saturate-[1.16] sm:object-[58%_40%] lg:object-[64%_44%]"
+        className="scale-[1.03] object-cover object-[50%_50%] brightness-[0.66] contrast-[1.18] saturate-[1.08] sm:object-[48%_50%] lg:object-[38%_48%]"
       />
-      <div className="absolute inset-0 inner-hero-atmosphere" aria-hidden="true" />
-      <div className="absolute inset-0 inner-hero-glow" aria-hidden="true" />
-      <div className="absolute inset-0 bg-[linear-gradient(118deg,transparent_0%,transparent_32%,rgba(227,6,19,0.18)_55%,transparent_78%)]" aria-hidden="true" />
-      <div className="absolute inset-0 soft-grid opacity-25 mix-blend-screen" aria-hidden="true" />
-      <div className="absolute inset-0 cinematic-grain opacity-20 mix-blend-overlay" aria-hidden="true" />
-      <div className="absolute inset-0 inner-hero-vignette" aria-hidden="true" />
-      <div className="absolute inset-x-0 bottom-0 h-[24rem] inner-hero-bottom-fade" aria-hidden="true" />
-      <div className="absolute inset-x-0 top-0 h-48 inner-hero-top-fade" aria-hidden="true" />
-      <div className="absolute left-0 top-0 hidden h-full w-2/5 bg-gradient-to-r from-[#020914] via-[#020914]/78 to-transparent lg:block" aria-hidden="true" />
-      <div className="glass-panel absolute left-8 top-1/3 hidden w-72 rounded-lg p-5 text-right xl:block">
-        <p className="text-sm font-black text-red-200">ציוד שטח מוכן</p>
-        <div className="mt-5 flex items-center gap-4">
-          <span className="flex h-14 w-14 items-center justify-center rounded-lg bg-white text-blue-950">
-            <Gauge className="h-7 w-7" aria-hidden="true" />
-          </span>
-          <div>
-            <p className="text-3xl font-black text-white">לחץ גבוה</p>
-            <p className="mt-1 text-base leading-7 text-blue-100">פתיחת קווים, שטיפה ושאיבה לפי מצב התקלה.</p>
+      <div
+        className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,7,16,0.28)_0%,rgba(2,7,16,0.38)_34%,rgba(2,7,16,0.76)_64%,rgba(2,7,16,0.96)_100%)]"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute inset-0 bg-[radial-gradient(circle_at_78%_42%,rgba(227,6,19,0.24),transparent_34%),radial-gradient(circle_at_48%_18%,rgba(96,165,250,0.14),transparent_30%),linear-gradient(180deg,rgba(2,9,20,0.66)_0%,transparent_26%,rgba(2,9,20,0.9)_100%)]"
+        aria-hidden="true"
+      />
+      <div className="absolute inset-0 soft-grid opacity-20 mix-blend-screen" aria-hidden="true" />
+      <div className="absolute inset-0 cinematic-grain opacity-22 mix-blend-overlay" aria-hidden="true" />
+      <div className="absolute inset-y-0 right-0 w-3/5 bg-gradient-to-l from-[#020914] via-[#020914]/72 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#020914] via-[#020914]/88 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#020914]/92 to-transparent" aria-hidden="true" />
+
+      <div dir="ltr" className="relative mx-auto grid min-h-[inherit] max-w-7xl items-center gap-10 px-4 pb-12 pt-16 sm:px-6 lg:grid-cols-[0.43fr_0.57fr] lg:px-8">
+        <aside className="glass-panel order-2 hidden max-w-sm rounded-lg p-6 text-right lg:order-1 lg:block">
+          <p className="flex items-center justify-end gap-3 text-lg font-black text-white">
+            שירות מקצועי, עד הגעתנו
+            <ShieldCheck className="h-6 w-6 text-red-300" aria-hidden="true" />
+          </p>
+          <div className="mt-6 divide-y divide-white/10">
+            {sideSignals.slice(1).map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <div key={item.label} className="flex items-center justify-between gap-5 py-4 text-blue-50">
+                  <Icon className="h-5 w-5 shrink-0 text-blue-100/90" aria-hidden="true" />
+                  <span className="text-base font-semibold leading-7">{item.label}</span>
+                </div>
+              );
+            })}
+          </div>
+        </aside>
+
+        <div dir="rtl" className="order-1 mx-auto w-full min-w-0 max-w-3xl text-center lg:order-2 lg:mx-0 lg:mr-auto lg:max-w-[760px] lg:text-right">
+          {breadcrumbs.length ? (
+            <nav aria-label="פירורי לחם" className="mb-10 text-sm font-black text-blue-100/90">
+              <ol className="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+                <li>
+                  <Link href="/" className="transition hover:text-white">
+                    בית
+                  </Link>
+                </li>
+                {breadcrumbs.map((item) => (
+                  <li key={`${item.href}-${item.name}`} className="flex items-center gap-2">
+                    <span className="text-white/35">/</span>
+                    <Link href={item.href} className="transition hover:text-white">
+                      {item.name}
+                    </Link>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : null}
+
+          <p className="inline-flex max-w-[21rem] flex-wrap items-center justify-center gap-3 rounded-lg border border-white/16 bg-white/[0.10] px-4 py-3 text-sm font-black leading-6 text-white shadow-2xl shadow-black/30 backdrop-blur-xl sm:max-w-full sm:px-5 sm:text-lg">
+            {eyebrow}
+            <Clock3 className="h-5 w-5 text-red-300" aria-hidden="true" />
+          </p>
+
+          <h1 className="hero-distressed-text mx-auto mt-8 max-w-[22rem] break-words text-[2.2rem] font-black leading-[1.06] [overflow-wrap:anywhere] [text-wrap:balance] min-[420px]:text-5xl sm:max-w-full sm:text-6xl md:text-7xl lg:mx-0 lg:max-w-[760px] xl:text-[5.6rem]">
+            {title}
+          </h1>
+
+          <p className="mx-auto mt-8 max-w-[18rem] break-words text-[15px] font-semibold leading-8 text-[#f4efe7] drop-shadow-[0_8px_24px_rgba(0,0,0,0.78)] [overflow-wrap:anywhere] sm:max-w-2xl sm:text-2xl sm:leading-10 lg:mx-0">
+            {subtitle}
+          </p>
+
+          <div className="mt-10 hidden justify-center gap-4 sm:flex lg:justify-start">
+            <a
+              href={phoneHref}
+              className="inline-flex min-h-[68px] items-center justify-center gap-3 rounded-lg bg-red-600 px-9 text-xl font-black text-white shadow-2xl shadow-red-950/40 transition hover:-translate-y-0.5 hover:bg-red-500"
+            >
+              <Phone className="h-6 w-6" aria-hidden="true" />
+              {primaryLabel}
+            </a>
+            <a
+              href={whatsappHref}
+              className="inline-flex min-h-[68px] items-center justify-center gap-3 rounded-lg border border-white/25 bg-white/[0.08] px-9 text-xl font-black text-white shadow-2xl shadow-black/30 backdrop-blur-xl transition hover:-translate-y-0.5 hover:bg-white hover:text-blue-950"
+            >
+              <MessageCircle className="h-6 w-6" aria-hidden="true" />
+              {secondaryLabel}
+            </a>
+          </div>
+
+          <div className="mt-10 hidden grid-cols-2 gap-3 md:grid xl:grid-cols-4">
+            {quickHighlights.map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <span key={item.label} className="glass-panel inline-flex min-h-16 items-center justify-center gap-3 rounded-lg px-4 py-3 text-base font-black text-blue-50">
+                  <Icon className="h-5 w-5 text-red-300" aria-hidden="true" />
+                  {item.label}
+                </span>
+              );
+            })}
           </div>
         </div>
       </div>
 
-      <div className="relative mx-auto flex min-h-[inherit] max-w-7xl items-start px-4 pb-36 pt-40 sm:items-center sm:px-6 sm:py-24 lg:px-8">
-        <div className="w-full">
-          <div className="mx-auto min-w-0 max-w-3xl text-center sm:max-w-4xl lg:mx-0 lg:mr-0 lg:ml-auto lg:max-w-[820px] lg:text-right xl:max-w-[900px]">
-            <p className="glass-panel inline-flex max-w-full items-center justify-center gap-3 rounded-lg px-4 py-3 text-sm font-black leading-6 text-white sm:px-5 sm:text-base md:text-lg">
-              <Clock3 className="h-6 w-6 shrink-0 text-red-300" aria-hidden="true" />
-              {eyebrow}
-            </p>
+      <div className="relative mx-auto hidden max-w-7xl px-4 pb-10 md:block lg:mt-4">
+        <div className="glass-panel grid overflow-hidden rounded-lg md:grid-cols-4">
+          {trustItems.map((item, index) => {
+            const Icon = item.icon;
 
-            <h1 className="hero-distressed-text mx-auto mt-9 max-w-full break-words text-[2.35rem] font-black leading-[1.08] [text-wrap:balance] min-[390px]:text-[2.45rem] sm:text-5xl md:text-6xl lg:mx-0 lg:text-7xl xl:max-w-[900px] xl:text-[5.6rem]">
-              {title}
-            </h1>
-            <p className="mx-auto mt-8 max-w-3xl break-words text-lg leading-8 text-[#e6ded2] drop-shadow-[0_6px_22px_rgba(0,0,0,0.72)] sm:text-2xl sm:leading-10 md:text-3xl md:leading-[1.5] lg:mx-0">
-              {subtitle}
-            </p>
-
-            <div className="mt-12 hidden justify-center gap-4 sm:flex sm:flex-row lg:justify-start">
-              <PhoneButton label={primaryLabel} className="min-h-[72px] w-full px-6 text-lg sm:w-auto sm:px-11 sm:text-xl" />
-              <WhatsAppButton
-                label={secondaryLabel}
-                className="min-h-[72px] w-full px-6 text-lg !bg-white/95 !text-blue-950 hover:!bg-white sm:w-auto sm:px-11 sm:text-xl"
-              />
-            </div>
-
-            <div className="mx-auto mt-12 hidden max-w-4xl gap-3 sm:grid sm:grid-cols-2 lg:mx-0 xl:grid-cols-4">
-              {highlights.map((item) => {
-                const Icon = item.icon;
-
-                return (
-                  <span
-                    key={item.label}
-                    className="glass-panel inline-flex min-h-16 items-center gap-3 rounded-lg px-4 py-3 text-base font-black text-blue-50"
-                  >
-                    <Icon className="h-6 w-6 text-red-300" aria-hidden="true" />
-                    {item.label}
-                  </span>
-                );
-              })}
-            </div>
-          </div>
-
-          <aside className="glass-panel mx-auto mt-16 hidden max-w-6xl rounded-lg p-4 text-right md:block lg:mr-12 lg:ml-0 lg:mt-20 lg:p-5">
-            <div className="grid gap-4 lg:grid-cols-[0.72fr_1.28fr] lg:items-stretch">
-              <div className="grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-2">
-                {trustStats.map(([value, label]) => (
-                  <div key={label} className="rounded-lg bg-white/10 p-4">
-                    <p className="text-3xl font-black text-white">{value}</p>
-                    <p className="mt-2 text-sm font-black leading-6 text-blue-100">{label}</p>
-                  </div>
-                ))}
+            return (
+              <div key={item.title} className={`flex items-center justify-center gap-5 p-6 text-right ${index ? "border-r border-white/10" : ""}`}>
+                <Icon className="h-9 w-9 shrink-0 text-red-500" aria-hidden="true" />
+                <div>
+                  <p className="text-xl font-black text-white">{item.title}</p>
+                  <p className="mt-2 text-sm font-semibold leading-6 text-blue-100">{item.text}</p>
+                </div>
               </div>
-              <div className="grid gap-3 md:grid-cols-3">
-                {responseSteps.map(([number, heading, text]) => (
-                  <div key={heading} className="rounded-lg bg-white/10 p-5">
-                    <span className="text-2xl font-black text-red-300">{number}</span>
-                    <h2 className="mt-4 text-xl font-black text-white">{heading}</h2>
-                    <p className="mt-2 text-base leading-7 text-blue-100">{text}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </aside>
+            );
+          })}
         </div>
       </div>
     </section>

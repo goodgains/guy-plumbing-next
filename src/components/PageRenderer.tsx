@@ -5,7 +5,6 @@ import { getBlogPostsForServices } from "@/data/blog-posts";
 import type { SitePage } from "@/data/site-pages";
 import { getRelatedServices } from "@/data/site-pages";
 import { breadcrumbSchema, faqSchema, localBusinessSchema, serviceSchema } from "@/lib/schema";
-import { Breadcrumbs } from "./Breadcrumbs";
 import { CityGrid } from "./CityGrid";
 import { CTASection } from "./CTASection";
 import { FAQ } from "./FAQ";
@@ -36,7 +35,6 @@ export function PageRenderer({ page }: { page: SitePage }) {
           ]),
         ]}
       />
-      <Breadcrumbs items={breadcrumbs} />
       <Hero
         compact
         eyebrow={page.eyebrow}
@@ -45,6 +43,7 @@ export function PageRenderer({ page }: { page: SitePage }) {
         image={page.image}
         imageAlt={page.imageAlt}
         primaryLabel="חייג עכשיו לשירות מהיר"
+        breadcrumbs={breadcrumbs}
       />
       <TrustBadges />
       <main>
