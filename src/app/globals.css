@@ -93,13 +93,13 @@ summary::-webkit-details-marker {
 
 .hero-distressed-text,
 .hero-distressed-text > span {
-  color: #ded4c4;
+  color: #f4f3ee;
   background-image:
     repeating-linear-gradient(1deg, transparent 0 11px, rgb(2 5 12 / 0.34) 11px 12px, transparent 12px 23px),
     repeating-linear-gradient(93deg, transparent 0 31px, rgb(3 6 12 / 0.28) 31px 33px, transparent 33px 62px),
     radial-gradient(circle at 22% 28%, rgb(255 255 255 / 0.16), transparent 18%),
     radial-gradient(circle at 72% 64%, rgb(0 0 0 / 0.24), transparent 20%),
-    linear-gradient(180deg, #f3eee4 0%, #ded4c4 45%, #baad9a 100%);
+    linear-gradient(180deg, #ffffff 0%, #f4f3ee 46%, #d7d5ce 100%);
   background-blend-mode: multiply, multiply, screen, multiply, normal;
   background-position:
     6px 2px,
