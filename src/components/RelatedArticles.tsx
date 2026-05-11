@@ -19,8 +19,8 @@ export function RelatedArticles({
       <div className="absolute inset-0 soft-grid opacity-20" aria-hidden="true" />
       <div className="mx-auto max-w-7xl px-4">
         <div className="max-w-3xl">
-          <p className="text-base font-black text-red-300">{eyebrow}</p>
-          <h2 className="mt-3 text-4xl font-black leading-[1.08] text-white md:text-5xl">
+          <p className="text-base font-black text-sky-300">{eyebrow}</p>
+          <h2 className="cool-heading mt-3 text-4xl font-black leading-[1.08] md:text-5xl">
             {title}
           </h2>
         </div>

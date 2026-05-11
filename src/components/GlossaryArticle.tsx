@@ -108,8 +108,8 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
             </div>
 
             <aside className="glass-panel rounded-[2rem] p-6">
-              <ShieldCheck className="h-9 w-9 text-red-300" aria-hidden="true" />
-              <p className="mt-5 text-3xl font-black">הסבר מעשי, לא טקסט ישן</p>
+              <ShieldCheck className="cool-icon h-9 w-9" aria-hidden="true" />
+              <p className="cool-heading mt-5 text-3xl font-black">הסבר מעשי, לא טקסט ישן</p>
               <p className="mt-4 text-lg leading-8 text-blue-100">{entry.summary}</p>
             </aside>
           </div>
@@ -130,21 +130,21 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
               </div>
 
               <div className="p-7 md:p-12">
-                <div className="rounded-lg border border-white/10 bg-white/[0.08] p-7 shadow-2xl shadow-black/20">
-                  <h2 className="text-3xl font-black">בקצרה</h2>
+                <div className="cool-panel rounded-lg p-7">
+                  <h2 className="cool-heading text-3xl font-black">בקצרה</h2>
                   <p className="mt-4 text-xl leading-9 text-blue-100">{entry.summary}</p>
                 </div>
 
                 <div className="mt-12 space-y-12">
                   {entry.sections.map((section) => (
-                    <section key={section.title} className="border-t border-white/10 pt-10 first:border-t-0 first:pt-0">
-                      <h2 className="text-4xl font-black leading-[1.1] text-white md:text-5xl">{section.title}</h2>
+                    <section key={section.title} className="cool-divider border-t pt-10 first:border-t-0 first:pt-0">
+                      <h2 className="cool-heading text-4xl font-black leading-[1.1] md:text-5xl">{section.title}</h2>
                       <p className="mt-5 text-xl leading-9 text-blue-100">{section.body}</p>
                       {section.bullets ? (
                         <ul className="mt-7 grid gap-4 sm:grid-cols-3">
                           {section.bullets.map((bullet) => (
-                            <li key={bullet} className="rounded-lg border border-white/10 bg-white/[0.06] p-5 text-base font-bold leading-7 text-blue-50">
-                              <CheckCircle2 className="mb-3 h-6 w-6 text-red-300" aria-hidden="true" />
+                            <li key={bullet} className="cool-bullet rounded-lg border p-5 text-base font-bold leading-7 text-blue-50">
+                              <CheckCircle2 className="cool-icon mb-3 h-6 w-6" aria-hidden="true" />
                               {bullet}
                             </li>
                           ))}
@@ -159,13 +159,13 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
             <aside className="space-y-6 lg:sticky lg:top-28 lg:h-fit">
               {relatedServices.length ? (
                 <div className="dark-card rounded-lg p-6">
-                  <h2 className="text-2xl font-black text-white">שירותים קשורים</h2>
+                  <h2 className="cool-subheading text-2xl font-black">שירותים קשורים</h2>
                   <div className="mt-5 grid gap-3">
                     {relatedServices.map((service) => (
                       <Link
                         key={service.slug}
                         href={`/${service.slug}`}
-                        className="group flex items-center justify-between gap-4 rounded-lg border border-white/10 bg-white/[0.07] px-5 py-4 text-base font-black text-blue-50 transition hover:bg-red-600 hover:text-white"
+                        className="group flex items-center justify-between gap-4 rounded-lg border border-sky-200/15 bg-white/[0.07] px-5 py-4 text-base font-black text-blue-50 transition hover:border-sky-300/35 hover:bg-sky-300/10 hover:text-white"
                       >
                         <span>{service.shortTitle}</span>
                         <ArrowLeft className="h-5 w-5 transition group-hover:-translate-x-1" aria-hidden="true" />
@@ -177,13 +177,13 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
 
               {relatedPosts.length ? (
                 <div className="dark-card rounded-lg p-6">
-                  <h2 className="text-2xl font-black text-white">מדריכים קשורים</h2>
+                  <h2 className="cool-subheading text-2xl font-black">מדריכים קשורים</h2>
                   <div className="mt-5 grid gap-3">
                     {relatedPosts.map((post) => (
                       <Link
                         key={post.slug}
                         href={`/blog/${post.slug}`}
-                        className="group rounded-lg border border-white/10 bg-white/[0.07] px-5 py-4 text-base font-black leading-7 text-blue-50 transition hover:border-red-400/40 hover:bg-white/[0.1]"
+                        className="group rounded-lg border border-sky-200/15 bg-white/[0.07] px-5 py-4 text-base font-black leading-7 text-blue-50 transition hover:border-sky-300/35 hover:bg-sky-300/10"
                       >
                         {post.title}
                       </Link>
@@ -216,18 +216,18 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
           <section className="relative overflow-hidden bg-[#020914] py-20 text-white md:py-28">
             <div className="absolute inset-0 soft-grid opacity-15" aria-hidden="true" />
             <div className="relative mx-auto max-w-7xl px-4">
-              <p className="text-base font-black text-red-300">עוד במילון</p>
-              <h2 className="mt-3 text-4xl font-black md:text-5xl">מונחים קשורים שכדאי להכיר</h2>
+              <p className="text-base font-black text-sky-300">עוד במילון</p>
+              <h2 className="cool-heading mt-3 text-4xl font-black md:text-5xl">מונחים קשורים שכדאי להכיר</h2>
               <div className="mt-10 grid gap-4 md:grid-cols-4">
                 {relatedTerms.map((term) => (
                   <Link
                     key={term.slug}
                     href={`/glossary/${term.slug}`}
-                    className="group rounded-lg border border-white/10 bg-white/[0.055] p-5 text-lg font-black text-blue-50 transition hover:border-red-400/40 hover:bg-white/[0.09]"
+                    className="group rounded-lg border border-sky-200/15 bg-white/[0.055] p-5 text-lg font-black text-blue-50 transition hover:border-sky-300/35 hover:bg-sky-300/10"
                   >
                     <span className="flex items-center justify-between gap-4">
                       {term.title}
-                      <ArrowLeft className="h-4 w-4 shrink-0 text-red-300 transition group-hover:-translate-x-1" aria-hidden="true" />
+                      <ArrowLeft className="cool-icon h-4 w-4 shrink-0 transition group-hover:-translate-x-1" aria-hidden="true" />
                     </span>
                   </Link>
                 ))}

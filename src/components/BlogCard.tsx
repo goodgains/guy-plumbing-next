@@ -42,11 +42,11 @@ export function BlogCard({ post, featured = false }: { post: BlogPost; featured?
         <h2
           className={
             featured
-              ? "mt-5 text-4xl font-black leading-[1.08] text-white md:text-5xl"
-              : "mt-4 text-2xl font-black leading-tight text-white md:text-3xl"
+              ? "cool-subheading mt-5 text-4xl font-black leading-[1.08] md:text-5xl"
+              : "cool-subheading mt-4 text-2xl font-black leading-tight md:text-3xl"
           }
         >
-          <Link href={`/blog/${post.slug}`} className="transition hover:text-red-300">
+          <Link href={`/blog/${post.slug}`} className="transition hover:text-sky-200">
             {post.title}
           </Link>
         </h2>

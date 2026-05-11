@@ -22,11 +22,11 @@ export function SectionHeading({
       }
     >
       {eyebrow ? (
-        <p className={`text-lg font-black tracking-normal ${tone === "light" ? "text-red-300" : "text-red-600"}`}>
+        <p className={`text-lg font-black tracking-normal ${tone === "light" ? "text-sky-300" : "text-red-600"}`}>
           {eyebrow}
         </p>
       ) : null}
-      <h2 className={`mt-4 text-5xl font-black leading-[1.04] md:text-6xl ${tone === "light" ? "text-white" : "text-blue-950"}`}>
+      <h2 className={`mt-4 text-5xl font-black leading-[1.04] md:text-6xl ${tone === "light" ? "cool-heading" : "text-blue-950"}`}>
         {title}
       </h2>
       {text ? (

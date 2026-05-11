@@ -15,10 +15,10 @@ export function FAQ({ items }: { items: FAQItem[] }) {
         />
         <div className="mt-14 space-y-4">
           {items.map((item) => (
-            <details key={item.question} className="group dark-card rounded-lg p-5 transition open:border-red-500/30 md:p-7">
+            <details key={item.question} className="group dark-card rounded-lg p-5 transition open:border-sky-300/30 md:p-7">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-xl font-black text-white">
                 <span>{item.question}</span>
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-3xl leading-none text-red-300 transition group-open:rotate-45 group-open:bg-red-600 group-open:text-white">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-3xl leading-none text-sky-300 transition group-open:rotate-45 group-open:bg-sky-400/20 group-open:text-white">
                   +
                 </span>
               </summary>
