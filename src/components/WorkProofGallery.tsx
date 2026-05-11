@@ -30,7 +30,7 @@ export function WorkProofGallery({ serviceSlugs }: WorkProofGalleryProps) {
       <div className="relative mx-auto grid max-w-7xl gap-14 px-4 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
         <div className="lg:order-2 lg:pr-8">
           <p className="text-lg font-black text-red-600">תמונות מהשטח</p>
-          <h2 className="mt-4 max-w-4xl text-5xl font-black leading-[1.04] text-white md:text-6xl">
+          <h2 className="cool-heading mt-4 max-w-4xl text-5xl font-black leading-[1.04] md:text-6xl">
             עבודה אמיתית, ציוד אמיתי ותיעוד שמרגישים כבר באתר
           </h2>
           <p className="mt-7 max-w-3xl text-2xl leading-10 text-blue-100">

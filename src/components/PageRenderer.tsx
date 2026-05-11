@@ -87,7 +87,7 @@ export function PageRenderer({ page }: { page: SitePage }) {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#061226] via-[#061226]/10 to-transparent" aria-hidden="true" />
               </div>
-              <h2 className="text-2xl font-black text-white">שירותים קשורים</h2>
+              <h2 className="cool-subheading text-2xl font-black">שירותים קשורים</h2>
               <div className="mt-6 grid gap-3">
                 {relatedServices.map((service) => (
                   <Link

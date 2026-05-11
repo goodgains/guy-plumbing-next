@@ -23,7 +23,7 @@ export function Reviews() {
       <div className="relative mx-auto max-w-7xl px-4">
         <div className="max-w-5xl">
           <p className="text-lg font-black text-red-300">לקוחות מספרים</p>
-          <h2 className="mt-4 text-5xl font-black leading-[1.04] text-white md:text-7xl">
+          <h2 className="cool-heading mt-4 text-5xl font-black leading-[1.04] md:text-7xl">
             שירות שאפשר לסמוך עליו בשעת לחץ
           </h2>
           <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">

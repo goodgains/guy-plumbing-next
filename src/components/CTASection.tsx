@@ -33,7 +33,7 @@ export function CTASection({
                 <Clock3 className="h-6 w-6 text-red-300" aria-hidden="true" />
                 שירות חירום 24/6
               </p>
-              <h2 className="mt-7 text-5xl font-black leading-[1.02] md:text-7xl">
+              <h2 className="cool-heading mt-7 text-5xl font-black leading-[1.02] md:text-7xl">
                 {title}
               </h2>
               <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">{text}</p>
@@ -57,7 +57,7 @@ export function CTASection({
                       <Icon className="h-7 w-7" aria-hidden="true" />
                     </span>
                     <div>
-                      <h3 className="text-2xl font-black text-white">{item.title}</h3>
+                      <h3 className="cool-subheading text-2xl font-black">{item.title}</h3>
                       <p className="mt-1 text-lg leading-8 text-blue-100">{item.text}</p>
                     </div>
                   </div>

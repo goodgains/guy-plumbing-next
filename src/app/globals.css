@@ -101,19 +101,27 @@ summary::-webkit-details-marker {
 }
 
 .cool-heading {
-  color: #dbeafe;
-  background-image: linear-gradient(135deg, #ffffff 0%, #bfdbfe 34%, #7dd3fc 67%, #a78bfa 100%);
-  background-size: 120% 120%;
+  color: #93c5fd;
+  background-image:
+    radial-gradient(circle at 18% 18%, rgb(255 255 255 / 0.95), transparent 18%),
+    linear-gradient(135deg, #f8fbff 0%, #dbeafe 18%, #93c5fd 42%, #7dd3fc 66%, #8b5cf6 100%);
+  background-size:
+    140% 140%,
+    100% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 34px rgb(96 165 250 / 0.18);
-  filter: drop-shadow(0 10px 26px rgb(14 165 233 / 0.12));
+  text-shadow: 0 0 34px rgb(96 165 250 / 0.28);
+  filter:
+    drop-shadow(0 12px 30px rgb(14 165 233 / 0.18))
+    drop-shadow(0 1px 0 rgb(255 255 255 / 0.12));
 }
 
 .cool-subheading {
-  color: #bfdbfe;
-  text-shadow: 0 0 24px rgb(125 211 252 / 0.12);
+  color: #93c5fd;
+  text-shadow:
+    0 0 24px rgb(125 211 252 / 0.18),
+    0 0 42px rgb(139 92 246 / 0.08);
 }
 
 .cool-panel {

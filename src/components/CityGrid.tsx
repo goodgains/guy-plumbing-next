@@ -17,7 +17,7 @@ export function CityGrid() {
         />
         <div className="relative space-y-10">
           <div>
-            <h3 className="flex items-center gap-3 text-2xl font-black text-white">
+            <h3 className="cool-subheading flex items-center gap-3 text-2xl font-black">
               <MapPin className="h-7 w-7 text-red-600" aria-hidden="true" />
               אינסטלטור לפי עיר
             </h3>
@@ -35,7 +35,7 @@ export function CityGrid() {
             </div>
           </div>
           <div className="border-t border-white/10 pt-10">
-            <h3 className="flex items-center gap-3 text-2xl font-black text-white">
+            <h3 className="cool-subheading flex items-center gap-3 text-2xl font-black">
               <MapPin className="h-7 w-7 text-red-600" aria-hidden="true" />
               ביובית לפי עיר
             </h3>
