@@ -171,7 +171,7 @@ function Hero() {
           <p className="mx-auto text-center text-lg font-normal tracking-normal text-[#d9cfbf] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)] sm:text-xl lg:max-w-[620px] lg:translate-x-20">
             שירותי חירום <span className="font-medium text-red-500">24/6</span>
           </p>
-          <h1 className="mx-auto mt-8 max-w-[22rem] text-[2.45rem] font-black leading-[1.02] text-[#ded4c4] drop-shadow-[0_7px_24px_rgba(0,0,0,0.78)] min-[390px]:text-[2.55rem] sm:max-w-none sm:text-7xl lg:mx-0 lg:text-[4.9rem] xl:text-[5.35rem]">
+          <h1 className="hero-distressed-text mx-auto mt-8 max-w-[22rem] text-[2.45rem] font-black leading-[1.02] min-[390px]:text-[2.55rem] sm:max-w-none sm:text-7xl lg:mx-0 lg:text-[4.9rem] xl:text-[5.35rem]">
             גיא האינסטלטור
             <span className="mt-2 block">ושירותי ביובית</span>
           </h1>
