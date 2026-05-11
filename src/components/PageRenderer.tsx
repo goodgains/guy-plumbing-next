@@ -6,6 +6,7 @@ import type { SitePage } from "@/data/site-pages";
 import { getRelatedServices } from "@/data/site-pages";
 import { breadcrumbSchema, faqSchema, localBusinessSchema, serviceSchema } from "@/lib/schema";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { CityGrid } from "./CityGrid";
 import { CTASection } from "./CTASection";
 import { FAQ } from "./FAQ";
 import { Hero } from "./Hero";
@@ -57,15 +58,15 @@ export function PageRenderer({ page }: { page: SitePage }) {
               {page.sections.map((section) => (
                 <section key={section.title} className="dark-card relative overflow-hidden rounded-lg p-8 md:p-10">
                   <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-l from-transparent via-red-500/70 to-transparent" aria-hidden="true" />
-                  <h2 className="max-w-4xl text-4xl font-black leading-[1.1] text-white md:text-5xl">
+                  <h2 className="cool-heading max-w-4xl text-4xl font-black leading-[1.1] md:text-5xl">
                     {section.title}
                   </h2>
                   <p className="mt-6 max-w-4xl text-xl leading-9 text-blue-100">{section.body}</p>
                   {section.bullets ? (
                     <ul className="mt-9 grid gap-x-10 gap-y-5 sm:grid-cols-2">
                       {section.bullets.map((item) => (
-                        <li key={item} className="rounded-lg border border-white/10 bg-white/[0.06] p-5 text-lg leading-8 text-blue-50 shadow-xl shadow-black/10">
-                          <CheckCircle2 className="mt-1 h-6 w-6 shrink-0 text-red-300" aria-hidden="true" />
+                        <li key={item} className="cool-bullet rounded-lg border p-5 text-lg leading-8 text-blue-50 shadow-xl shadow-black/10">
+                          <CheckCircle2 className="cool-icon mt-1 h-6 w-6 shrink-0" aria-hidden="true" />
                           <span className="mt-3 block">{item}</span>
                         </li>
                       ))}
@@ -109,6 +110,7 @@ export function PageRenderer({ page }: { page: SitePage }) {
           </div>
         </section>
         <WorkProofGallery serviceSlugs={workProofSlugs} />
+        {page.slug === "אזורי-שירות" ? <CityGrid /> : null}
         <CTASection title={page.ctaTitle} text={page.ctaText} />
         <ServiceGrid compact slugs={page.relatedServiceSlugs} />
         <RelatedArticles

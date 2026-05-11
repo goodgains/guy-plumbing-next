@@ -5,10 +5,10 @@ import { business } from "@/data/business";
 const navItems = [
   { href: "/", label: "דף הבית" },
   { href: "/אינסטלטור", label: "אינסטלציה" },
+  { href: "/ביובית", label: "ביובית" },
   { href: "/פתיחת-סתימות", label: "פתיחת סתימות" },
-  { href: "/צור-קשר", label: "אזורי שירות" },
-  { href: "/blog", label: "גלריה" },
-  { href: "/glossary", label: "מילון" },
+  { href: "/אזורי-שירות", label: "אזורי שירות" },
+  { href: "/blog", label: "בלוג" },
   { href: "/צור-קשר", label: "צור קשר" },
 ];
 
@@ -24,7 +24,7 @@ export function Header() {
           <div className="absolute left-0 top-14 w-72 rounded-lg border border-white/12 bg-[#071226]/95 p-3 shadow-2xl backdrop-blur-xl">
             {navItems.map((item) => (
               <Link
-                key={item.href}
+                key={`${item.href}-${item.label}`}
                 href={item.href}
                 className="block rounded-md px-4 py-3 text-base font-black text-blue-50 hover:bg-white/[0.08]"
               >
@@ -34,10 +34,10 @@ export function Header() {
           </div>
         </details>
 
-        <nav dir="rtl" className="hidden items-center gap-8 lg:flex" aria-label="ניווט ראשי">
+        <nav dir="rtl" className="hidden items-center gap-6 lg:flex" aria-label="ניווט ראשי">
           {navItems.map((item) => (
             <Link
-              key={item.href}
+              key={`${item.href}-${item.label}`}
               href={item.href}
               className={`relative py-2 text-[15px] font-black text-blue-50 transition hover:text-white ${
                 item.href === "/" ? "text-white after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-red-500" : ""
