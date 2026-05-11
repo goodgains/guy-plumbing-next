@@ -95,27 +95,23 @@ summary::-webkit-details-marker {
 .hero-distressed-text > span {
   color: #ded4c4;
   background-image:
-    repeating-linear-gradient(1deg, transparent 0 5px, rgb(2 5 12 / 0.82) 5px 8px, transparent 8px 14px),
-    repeating-linear-gradient(91deg, transparent 0 17px, rgb(3 6 12 / 0.7) 17px 22px, transparent 22px 36px),
-    repeating-linear-gradient(166deg, transparent 0 27px, rgb(0 0 0 / 0.52) 27px 31px, transparent 31px 55px),
-    radial-gradient(circle at 22% 28%, rgb(255 255 255 / 0.2), transparent 18%),
-    radial-gradient(circle at 72% 64%, rgb(0 0 0 / 0.44), transparent 20%),
+    repeating-linear-gradient(1deg, transparent 0 11px, rgb(2 5 12 / 0.34) 11px 12px, transparent 12px 23px),
+    repeating-linear-gradient(93deg, transparent 0 31px, rgb(3 6 12 / 0.28) 31px 33px, transparent 33px 62px),
+    radial-gradient(circle at 22% 28%, rgb(255 255 255 / 0.16), transparent 18%),
+    radial-gradient(circle at 72% 64%, rgb(0 0 0 / 0.24), transparent 20%),
     linear-gradient(180deg, #f3eee4 0%, #ded4c4 45%, #baad9a 100%);
-  background-blend-mode: multiply, multiply, multiply, screen, multiply, normal;
+  background-blend-mode: multiply, multiply, screen, multiply, normal;
   background-position:
     6px 2px,
-    11px 0,
-    0 5px,
+    13px 0,
     0 0,
     0 0,
     0 0;
-    background-size:
-      64px 22px,
-      112px 84px,
-      148px 92px,
-      100% 100%,
-      100% 100%,
-      100% 100%;
+  background-size:
+    86px 36px,
+    158px 110px,
+    100% 100%,
+    100% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
