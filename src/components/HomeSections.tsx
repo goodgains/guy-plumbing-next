@@ -142,14 +142,26 @@ function ButtonRow() {
 function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-[#020914] text-white">
-      <Image
-        src={heroImage}
-        alt="רכב שירות אינסטלציה וביובית בגשם"
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-[61%_50%] brightness-[0.7] contrast-[1.16] saturate-[1.08] md:object-center"
-      />
+      <div className="absolute inset-y-0 right-0 hidden w-[74vw] max-w-[1536px] lg:block" aria-hidden="true">
+        <Image
+          src={heroImage}
+          alt=""
+          fill
+          priority
+          sizes="74vw"
+          className="object-cover object-center brightness-[0.72] contrast-[1.16] saturate-[1.08]"
+        />
+      </div>
+      <div className="absolute inset-0 lg:hidden" aria-hidden="true">
+        <Image
+          src={heroImage}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[61%_50%] brightness-[0.7] contrast-[1.16] saturate-[1.08]"
+        />
+      </div>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,5,12,0.96)_0%,rgba(2,5,12,0.9)_25%,rgba(2,5,12,0.48)_52%,rgba(2,5,12,0.16)_72%,rgba(2,5,12,0.5)_100%)]" aria-hidden="true" />
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,9,20,0.25)_0%,rgba(2,9,20,0.18)_42%,rgba(2,9,20,0.86)_100%)]" aria-hidden="true" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_11%,rgba(255,255,255,0.18),transparent_18%),radial-gradient(circle_at_31%_56%,rgba(227,6,19,0.18),transparent_28%)]" aria-hidden="true" />
