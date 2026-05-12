@@ -8,6 +8,48 @@ export type WorkImage = {
 
 export const workImages: WorkImage[] = [
   {
+    src: "/images/cinematic/thermal-leak-living-room.png",
+    alt: "איתור נזילה סמויה בעזרת מצלמה תרמית בתוך בית",
+    eyebrow: "איתור תרמי",
+    title: "בדיקת רטיבות מדויקת לפני פתיחת קיר או רצפה",
+    services: ["איתור-נזילות", "אינסטלטור", "אינסטלטור-חירום"],
+  },
+  {
+    src: "/images/cinematic/pressure-gauge-shower.png",
+    alt: "בדיקת לחץ מים במקלחת עם מד לחץ מקצועי",
+    eyebrow: "בדיקת לחץ",
+    title: "בודקים לחץ מים ותוואי תקלה לפני שמחליפים חלקים",
+    services: ["איתור-נזילות", "אינסטלטור"],
+  },
+  {
+    src: "/images/cinematic/sink-plunger-close.png",
+    alt: "פתיחת סתימה בכיור בעזרת פומפה וציוד מתאים",
+    eyebrow: "פתיחת סתימות",
+    title: "פתיחה נקייה של סתימות בכיור, באמבטיה ובנקודות ניקוז",
+    services: ["פתיחת-סתימות", "אינסטלטור"],
+  },
+  {
+    src: "/images/cinematic/active-pipe-burst-close.png",
+    alt: "פיצוץ צנרת פעיל לפני איתור ותיקון",
+    eyebrow: "פיצוץ צנרת",
+    title: "תגובה מהירה כשיש מים פעילים ונזק שעלול להתפשט",
+    services: ["אינסטלטור-חירום", "איתור-נזילות", "שאיבת-הצפות", "אינסטלטור"],
+  },
+  {
+    src: "/images/cinematic/pipe-locator-road.png",
+    alt: "איתור תוואי צנרת ונזילה סמויה בשטח חיצוני",
+    eyebrow: "איתור תוואי",
+    title: "מאתרים קווים ונקודות תקלה בלי לפתוח שטח מיותר",
+    services: ["איתור-נזילות", "אינסטלטור"],
+  },
+  {
+    src: "/images/cinematic/technician-ladder-cinematic.png",
+    alt: "אינסטלטור מקצועי עם ציוד עבודה באתר",
+    eyebrow: "צוות מקצועי",
+    title: "עבודה מסודרת גם בתקלות מורכבות ובסביבת בניין",
+    services: ["אינסטלטור", "אינסטלטור-חירום", "איתור-נזילות"],
+  },
+  {
     src: "/images/cinematic/sewer-van-rain-close.png",
     alt: "רכב שירות עם ציוד שטיפה בלחץ וביובית",
     eyebrow: "ביובית ושטיפה בלחץ",

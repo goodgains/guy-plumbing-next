@@ -30,7 +30,7 @@ export function BeforeAfter() {
             <figure className="absolute right-0 top-0 w-[78%] overflow-hidden rounded-lg premium-shadow">
               <div className="relative aspect-[4/5]">
                 <Image
-                  src="/images/cinematic/underground-leak-cinematic.png"
+                  src="/images/cinematic/thermal-leak-camera-door.png"
                   alt="משאית ביובית לפני טיפול בתקלה"
                   fill
                   sizes="(min-width: 1024px) 48vw, 90vw"
@@ -49,7 +49,7 @@ export function BeforeAfter() {
             <figure className="absolute bottom-0 left-0 w-[62%] overflow-hidden rounded-lg premium-shadow">
               <div className="relative aspect-[4/3]">
                 <Image
-                  src="/images/cinematic/yard-excavation-cinematic.png"
+                  src="/images/cinematic/active-pipe-burst-close.png"
                   alt="צילום קווי ביוב לאבחון התקלה"
                   fill
                   sizes="(min-width: 1024px) 34vw, 70vw"

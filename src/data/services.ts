@@ -41,7 +41,7 @@ export const services: Service[] = [
     heroTitle: "גיא האינסטלטור זמין 24/6",
     heroSubtitle:
       "אינסטלטור זמין 24/6 עם ציוד מתקדם, אבחון מסודר ועבודה נקייה. מטפלים בסתימות, נזילות, לחץ מים נמוך ותקלות צנרת בלי ניחושים.",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/technician-level-wall.png",
     imageAlt: "אינסטלטור מקצועי בעבודת צנרת",
     icon: "wrench",
     highlights: ["גיא האינסטלטור", "אינסטלטור זמין 24/6", "ציוד מתקדם", "אבחון לפני שבירה"],
@@ -166,7 +166,7 @@ export const services: Service[] = [
     heroTitle: "פתיחת סתימות במהירות ובזהירות",
     heroSubtitle:
       "מטפלים בסתימות בכיור, באסלה, במקלחת ובקווי הביוב בלי ניחושים ובלי לכלוך מיותר.",
-    image: "/images/cinematic/open-sewer-manhole-cinematic.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     imageAlt: "ציוד פתיחת סתימות ושאיבת ביוב",
     icon: "droplets",
     highlights: ["כיורים", "אסלות", "מקלחות", "קווי ביוב"],
@@ -217,7 +217,7 @@ export const services: Service[] = [
     heroTitle: "איתור נזילות בלי לשבור סתם",
     heroSubtitle:
       "בודקים את מקור הרטיבות, מאתרים את מוקד התקלה ומסבירים את הפתרון לפני פתיחת הקיר או הרצפה.",
-    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
+    image: "/images/cinematic/thermal-leak-living-room.png",
     imageAlt: "איתור נזילות מים בעזרת ציוד מקצועי",
     icon: "search",
     highlights: ["מצלמה תרמית", "בדיקת לחץ", "איתור רטיבות", "דוח לפי צורך"],
@@ -370,7 +370,7 @@ export const services: Service[] = [
     heroTitle: "שאיבת הצפות בשירות חירום",
     heroSubtitle:
       "כאשר מים או ביוב מציפים את השטח, מגיעים במהירות לשאיבה, ניקוז והחזרת המקום לשימוש.",
-    image: "/images/cinematic/underground-leak-cinematic.png",
+    image: "/images/cinematic/active-pipe-burst-close.png",
     imageAlt: "ביובית לשאיבת הצפות",
     icon: "siren",
     highlights: ["חירום 24/6", "חניונים", "מקלטים", "עסקים ובתים"],
@@ -414,7 +414,7 @@ export const services: Service[] = [
     heroTitle: "שירות חירום עכשיו",
     heroSubtitle:
       "נזילה, סתימה או הצפה באמצע הלילה? מקבלים מענה מהיר והכוונה עד להגעת איש מקצוע.",
-    image: "/images/cinematic/active-pipe-burst-cinematic.png",
+    image: "/images/cinematic/active-pipe-burst-close.png",
     imageAlt: "אינסטלטור חירום זמין 24/6",
     icon: "shield",
     highlights: ["24/6", "מענה מהיר", "הכוונה בטלפון", "טיפול מיידי"],

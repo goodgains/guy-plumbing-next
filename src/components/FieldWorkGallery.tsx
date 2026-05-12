@@ -3,17 +3,17 @@ import { Camera, Droplets, ShieldCheck, Truck } from "lucide-react";
 
 const galleryItems = [
   {
-    image: "/images/cinematic/pipe-camera-field-cinematic.png",
-    alt: "ערכת צילום קווי ביוב בשטח",
-    title: "צילום קווי ביוב",
-  },
-  {
-    image: "/images/cinematic/tracer-gas-yard-cinematic.png",
-    alt: "גלאי גז לאיתור נזילות מים",
+    image: "/images/cinematic/thermal-leak-living-room.png",
+    alt: "איתור נזילות תרמי בתוך הבית",
     title: "איתור נזילות",
   },
   {
-    image: "/images/cinematic/active-pipe-burst-cinematic.png",
+    image: "/images/cinematic/sink-plunger-close.png",
+    alt: "פתיחת סתימה בכיור",
+    title: "פתיחת סתימות",
+  },
+  {
+    image: "/images/cinematic/active-pipe-burst-close.png",
     alt: "פיצוץ צנרת פעיל לפני תיקון",
     title: "פיצוצי צנרת",
   },

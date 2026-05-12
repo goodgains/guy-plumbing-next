@@ -43,7 +43,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2020-01-03",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     imageAlt: "ציוד לפתיחת סתימות וניקוי קווי ביוב",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור", "ביובית"],
     takeaways: [
@@ -94,7 +94,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2019-12-27",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     imageAlt: "אינסטלטור מטפל בסתימה בכיור",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור"],
     takeaways: [
@@ -145,7 +145,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2020-02-04",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     imageAlt: "טיפול מקצועי בסתימה בשירותים",
     relatedServiceSlugs: ["פתיחת-סתימות", "אינסטלטור", "שאיבת-הצפות"],
     takeaways: [
@@ -500,7 +500,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2019-12-02",
     updated: "2026-05-10",
     readingTime: "5 דקות",
-    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
+    image: "/images/cinematic/thermal-leak-living-room.png",
     imageAlt: "מצלמה תרמית לאיתור נזילות",
     relatedServiceSlugs: ["איתור-נזילות"],
     takeaways: [
@@ -550,7 +550,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2020-04-17",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/cinematic/active-pipe-burst-cinematic.png",
+    image: "/images/cinematic/pressure-gauge-shower.png",
     imageAlt: "בדיקת לחץ מים בצנרת",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -600,7 +600,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2017-07-10",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/cinematic/active-pipe-burst-cinematic.png",
+    image: "/images/cinematic/active-pipe-burst-close.png",
     imageAlt: "איתור פיצוץ בצנרת מים",
     relatedServiceSlugs: ["איתור-נזילות", "אינסטלטור"],
     takeaways: [
@@ -700,7 +700,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2020-03-24",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
+    image: "/images/cinematic/pipe-locator-road.png",
     imageAlt: "מכשיר אקוסטי לאיתור נזילות",
     relatedServiceSlugs: ["איתור-נזילות"],
     takeaways: [
@@ -1050,7 +1050,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2019-12-19",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/technician-level-wall.png",
     imageAlt: "תיקון ניאגרה ואסלה",
     relatedServiceSlugs: ["אינסטלטור", "פתיחת-סתימות", "איתור-נזילות"],
     takeaways: [
@@ -1150,7 +1150,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2017-09-05",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/water-pressure-pump.jpg",
+    image: "/images/cinematic/pressure-gauge-shower.png",
     imageAlt: "בדיקת לחץ מים בבית",
     relatedServiceSlugs: ["אינסטלטור", "איתור-נזילות"],
     takeaways: [
@@ -1450,7 +1450,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2020-01-28",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/rental-apartment-plumbing.jpg",
+    image: "/images/cinematic/technician-level-wall.png",
     imageAlt: "בדיקת אינסטלציה בדירה",
     relatedServiceSlugs: ["אינסטלטור", "איתור-נזילות", "פתיחת-סתימות"],
     takeaways: [
@@ -1551,7 +1551,7 @@ const rawBlogPosts: BlogPost[] = [
     date: "2020-10-07",
     updated: "2026-05-10",
     readingTime: "4 דקות",
-    image: "/images/blog/certified-plumber-tv.jpg",
+    image: "/images/cinematic/technician-ladder-cinematic.png",
     imageAlt: "אינסטלטור מקצועי ואמין בשטח",
     relatedServiceSlugs: ["אינסטלטור"],
     takeaways: [
@@ -1660,7 +1660,7 @@ type BlogPostMigrationAddition = {
 const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   "כל-הטיפים-לפתיחת-סתימה": {
     updated: "2026-05-11",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     imageAlt: "פתיחת סתימה מקצועית עם ציוד אינסטלציה מתקדם",
     takeaways: ["לא כל סתימה מתאימה לחומרים כימיים.", "סתימה שחוזרת היא סימן לבעיה עמוקה יותר בקו."],
     sections: [
@@ -1731,7 +1731,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "פתיחת-סתימה-בשירותים": {
     updated: "2026-05-11",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     imageAlt: "פתיחת סתימה בשירותים עם ציוד מקצועי",
     sections: [
       {
@@ -2019,7 +2019,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "איתור-נזילות-מים": {
     updated: "2026-05-11",
-    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
+    image: "/images/cinematic/thermal-leak-living-room.png",
     imageAlt: "איתור נזילת מים עם ציוד אקוסטי ותרמי",
     takeaways: ["לא כל כתם רטיבות נמצא מעל מקור הנזילה.", "שילוב כמה בדיקות נותן אבחון מדויק יותר."],
     sections: [
@@ -2073,7 +2073,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "איתור-נזילות-במצלמה-תרמית-במחיר-מעולה": {
     updated: "2026-05-11",
-    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
+    image: "/images/cinematic/thermal-leak-camera-door.png",
     imageAlt: "בדיקה תרמית ואקוסטית לאיתור מקור רטיבות",
     sections: [
       {
@@ -2095,7 +2095,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "בדיקת-לחץ-לצנרת-מים": {
     updated: "2026-05-11",
-    image: "/images/blog/pipe-pressure-test.png",
+    image: "/images/cinematic/pressure-gauge-shower.png",
     imageAlt: "בדיקת לחץ לצנרת מים",
     sections: [
       {
@@ -2119,7 +2119,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "איתור-פיצוץ-בצנרת-מים": {
     updated: "2026-05-11",
-    image: "/images/cinematic/active-pipe-burst-cinematic.png",
+    image: "/images/cinematic/active-pipe-burst-close.png",
     imageAlt: "פיצוץ בצנרת מים בזמן אבחון",
     sections: [
       {
@@ -2160,7 +2160,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "מכשיר-אקוסטי-לאיתור-נזילה": {
     updated: "2026-05-11",
-    image: "/images/cinematic/acoustic-leak-locator-cinematic.png",
+    image: "/images/cinematic/pipe-locator-road.png",
     imageAlt: "מכשיר אקוסטי לאיתור נזילות מים",
     sections: [
       {
@@ -2177,7 +2177,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "מד-לחות": {
     updated: "2026-05-11",
-    image: "/images/blog/moisture-meter.jpg",
+    image: "/images/cinematic/thermal-inspection-window.png",
     imageAlt: "מד לחות למיפוי רטיבות בקיר וברצפה",
     sections: [
       {
@@ -2194,7 +2194,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "איתור-נזילות-באמצעות-בלון-לחץ": {
     updated: "2026-05-11",
-    image: "/images/blog/pressure-balloon-leak-detection.jpg",
+    image: "/images/cinematic/pressure-gauge-shower.png",
     imageAlt: "בלון לחץ לבדיקת מקטעי צנרת וניקוז",
     sections: [
       {
@@ -2321,7 +2321,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "הגברת-לחץ-מים": {
     updated: "2026-05-11",
-    image: "/images/blog/water-pressure-pump.jpg",
+    image: "/images/cinematic/pressure-gauge-shower.png",
     imageAlt: "מערכת להגברת לחץ מים",
     takeaways: ["לחץ נמוך יכול להגיע ממסנן, קו צר, ברז תקול או תשתית בניין.", "לא תמיד משאבה היא הפתרון הראשון."],
     sections: [
@@ -2429,7 +2429,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "טיפים-באינסטלציה-לפני-שאתה-שוכרים-דיר": {
     updated: "2026-05-11",
-    image: "/images/blog/rental-apartment-plumbing.jpg",
+    image: "/images/cinematic/technician-level-wall.png",
     imageAlt: "בדיקת אינסטלציה לפני שכירת דירה",
     sections: [
       {
@@ -2463,7 +2463,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "אינסטלטור-יצאת-צדיק": {
     updated: "2026-05-11",
-    image: "/images/blog/certified-plumber-tv.jpg",
+    image: "/images/cinematic/technician-ladder-cinematic.png",
     imageAlt: "בחירת אינסטלטור אמין ומקצועי",
     sections: [
       {
@@ -2480,7 +2480,7 @@ const migrationBlogDepth: Record<string, BlogPostMigrationAddition> = {
   },
   "אינסטלציה-וסיכונים-מקצועיים": {
     updated: "2026-05-11",
-    image: "/images/cinematic/yard-excavation-cinematic.png",
+    image: "/images/cinematic/technician-ladder-cinematic.png",
     imageAlt: "עבודת אינסטלציה בשטח עם חפירה וציוד מקצועי",
     description:
       "אינסטלציה מקצועית נראית לפעמים כמו עבודה פשוטה, אבל בשטח היא כוללת סיכונים אמיתיים: אסבסט, עבודה בגובה, חומרים מסוכנים, החלקות, רעש, פגיעה בעיניים, כלי עבודה, חשמל ולחץ נפשי בזמן תקלה דחופה.",

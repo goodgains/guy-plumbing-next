@@ -60,7 +60,7 @@ const services = [
     title: "איתור נזילות",
     text: "איתור נזילות מים בטכנולוגיה מתקדמת ללא הרס.",
     href: "/איתור-נזילות",
-    image: "/images/cinematic/tracer-gas-garden-cinematic.png",
+    image: "/images/cinematic/thermal-leak-camera-door.png",
     icon: Wrench,
   },
   {
@@ -74,7 +74,7 @@ const services = [
     title: "תיקוני אינסטלציה",
     text: "תיקונים והחלפת ציוד, ברזים, אסלות, ניאגרות ועוד.",
     href: "/אינסטלטור",
-    image: "/images/cinematic/technician-clog-emergency.png",
+    image: "/images/cinematic/technician-level-wall.png",
     icon: Wrench,
   },
   {
@@ -95,7 +95,7 @@ const services = [
     title: "פתיחת סתימות",
     text: "פתיחת סתימות מכל סוג בכיור, באמבטיה, ברצפה ובקווי ניקוז.",
     href: "/פתיחת-סתימות",
-    image: "/images/cinematic/active-pipe-burst-cinematic.png",
+    image: "/images/cinematic/sink-plunger-close.png",
     icon: Toilet,
   },
 ];

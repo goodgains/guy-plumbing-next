@@ -24,10 +24,10 @@ export type GlossaryEntry = {
 const images = {
   sewer: "/images/cinematic/open-sewer-manhole-cinematic.png",
   sewerCamera: "/images/cinematic/pipe-camera-monitor-clear-cinematic.png",
-  leak: "/images/cinematic/acoustic-leak-locator-cinematic.png",
+  leak: "/images/cinematic/thermal-leak-camera-door.png",
   gas: "/images/cinematic/tracer-gas-garden-cinematic.png",
   pipeRepair: "/images/cinematic/underground-pipe-repair-cinematic.png",
-  indoor: "/images/cinematic/indoor-pipe-camera-cinematic.png",
+  indoor: "/images/cinematic/thermal-leak-living-room.png",
   van: "/images/cinematic/sewer-van-rain-close.png",
 };
 
