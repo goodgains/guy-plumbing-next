@@ -159,6 +159,27 @@ export function BlogArticle({ post }: { post: BlogPost }) {
                           ))}
                         </ul>
                       ) : null}
+                      {section.subsections ? (
+                        <div className="mt-8 grid gap-5">
+                          {section.subsections.map((subsection) => (
+                            <div key={subsection.title} className="rounded-lg border border-sky-200/15 bg-sky-300/[0.06] p-6">
+                              <h3 className="cool-subheading text-2xl font-black leading-tight">
+                                {subsection.title}
+                              </h3>
+                              <p className="mt-4 text-lg leading-8 text-blue-100">{subsection.body}</p>
+                              {subsection.bullets ? (
+                                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                                  {subsection.bullets.map((bullet) => (
+                                    <li key={bullet} className="rounded-lg bg-white/[0.06] px-4 py-3 text-base font-bold leading-7 text-blue-50">
+                                      {bullet}
+                                    </li>
+                                  ))}
+                                </ul>
+                              ) : null}
+                            </div>
+                          ))}
+                        </div>
+                      ) : null}
                     </section>
                   ))}
                 </div>
