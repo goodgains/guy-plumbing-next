@@ -9,7 +9,7 @@ export default function NotFound() {
         <p className="text-sm font-black text-red-300">404</p>
         <h1 className="mt-3 text-4xl font-black text-white">העמוד לא נמצא</h1>
         <p className="mt-4 text-lg leading-8 text-blue-100">
-          ייתכן שהקישור השתנה במסגרת המעבר מהאתר הישן. אפשר לחזור לעמוד הבית או
+          ייתכן שהקישור השתנה או שהעמוד אינו קיים יותר. אפשר לחזור לעמוד הבית או
           ליצור קשר לשירות מהיר.
         </p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">

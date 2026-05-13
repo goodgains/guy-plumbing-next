@@ -5,9 +5,9 @@ import { buildMetadata } from "@/lib/seo";
 import { getPageBySlug } from "@/data/site-pages";
 
 export const metadata = buildMetadata({
-  title: "גיא האינסטלטור ושירותי ביובית 24/6 | שירות מהיר ומקצועי",
+  title: "אינסטלטור 24/6 | גיא האינסטלטור ושירותי ביובית",
   description:
-    "גיא האינסטלטור ושירותי ביובית מספקים שירות 24/6 לפתיחת סתימות, שאיבות ביוב, איתור נזילות, צילום קווי ביוב ושאיבת הצפות.",
+    "גיא האינסטלטור מספק שירות אינסטלטור 24/6 לפתיחת סתימות, תיקון נזילות, איתור נזילות מים, לחץ מים, צילום קווי ביוב, ביובית ושאיבת הצפות.",
   path: "/",
   image: "/images/cinematic/sewer-van-rain-wide.png",
 });

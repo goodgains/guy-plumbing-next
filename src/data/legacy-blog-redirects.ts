@@ -22,12 +22,8 @@ function redirect(path: string, destination: string): LegacyRedirect[] {
 
 const supplementalRedirects: LegacyRedirect[] = [
   ...redirect("בלוג", "/blog"),
-  ...redirect("סרטוני-אינסטלציה", "/blog"),
+  ...redirect("סרטוני-אינסטלציה", "/גלריה"),
   ...redirect("דרושים", "/blog"),
-  ...redirect("גילוי-נזילות-מים", "/blog/איתור-נזילות-מים"),
-  ...redirect("החלפת-צנרת-ברזל", "/blog/התקנת-צנרת-מים"),
-  ...redirect("התקנת-מסנני-מים", "/blog/5-סיבות-למה-כדאי-להתקין-מסנני-מים"),
-  ...redirect("התקנת-כלים-סניטריים", "/אינסטלטור"),
   ...redirect("דף-404", "/"),
   ...redirect("cart", "/"),
   ...redirect("checkout", "/"),

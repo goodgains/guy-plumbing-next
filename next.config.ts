@@ -5,7 +5,9 @@ import { glossaryEntries } from "./src/data/glossary";
 import { sitePages } from "./src/data/site-pages";
 
 function sourceVariants(route: string) {
-  return [route, encodeURI(route)];
+  const normalized = route.startsWith("/") ? route : `/${route}`;
+  const withTrailingSlash = normalized.endsWith("/") ? normalized : `${normalized}/`;
+  return Array.from(new Set([normalized, withTrailingSlash, encodeURI(normalized), encodeURI(withTrailingSlash)]));
 }
 
 const preservedLegacySources = new Set(
@@ -32,6 +34,18 @@ const manualSeoRedirects = [
 const manualSeoSources = new Set(manualSeoRedirects.map((redirect) => redirect.source));
 
 const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "img.youtube.com",
+      },
+      {
+        protocol: "https",
+        hostname: "i.ytimg.com",
+      },
+    ],
+  },
   async redirects() {
     return [
       ...manualSeoRedirects,

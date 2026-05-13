@@ -634,7 +634,7 @@ function buildDefaultEntry(slug: string): GlossaryEntry {
     category,
     seoTitle: `${title} | מילון אינסטלציה, ביוב ונזילות`,
     description: `${title} - הסבר מקצועי קצר וברור, מתי המושג חשוב, אילו תקלות הוא יכול להסביר ולאיזה שירות כדאי לפנות.`,
-    summary: `${title} הוא חלק ממערכת אינסטלציה, מים, ניקוז או ביוב. בעמוד הזה תמצאו הסבר נקי ומעשי שממשיך את תוכן הידע מהאתר הישן בצורה מודרנית וברורה.`,
+    summary: `${title} הוא חלק ממערכת אינסטלציה, מים, ניקוז או ביוב. בעמוד הזה תמצאו הסבר מקצועי, מעשי ומודרני עם הקשר לשירות המתאים.`,
     image: defaults.image,
     imageAlt: `${title} בתחום אינסטלציה וביוב`,
     relatedServiceSlugs: defaults.relatedServiceSlugs,

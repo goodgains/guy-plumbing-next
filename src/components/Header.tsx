@@ -8,9 +8,11 @@ import { business } from "@/data/business";
 const navItems = [
   { href: "/", label: "דף הבית" },
   { href: "/אינסטלטור", label: "אינסטלציה" },
+  { href: "/איתור-נזילות", label: "איתור נזילות" },
   { href: "/ביובית", label: "ביובית" },
   { href: "/פתיחת-סתימות", label: "פתיחת סתימות" },
   { href: "/אזורי-שירות", label: "אזורי שירות" },
+  { href: "/גלריה", label: "גלריה" },
   { href: "/blog", label: "בלוג" },
   { href: "/צור-קשר", label: "צור קשר" },
 ];

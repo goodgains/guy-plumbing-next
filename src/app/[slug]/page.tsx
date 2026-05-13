@@ -1,5 +1,6 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { PageRenderer } from "@/components/PageRenderer";
+import { VideoGalleryPage } from "@/components/VideoGalleryPage";
 import { getBlogPostByLegacySlug } from "@/data/blog-posts";
 import { allPageSlugs, getPageBySlug } from "@/data/site-pages";
 import { buildMetadata } from "@/lib/seo";
@@ -11,12 +12,24 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return allPageSlugs.map((slug) => ({ slug }));
+  return [...allPageSlugs, "גלריה"].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
-  const page = getPageBySlug(decodeURIComponent(slug));
+  const decodedSlug = decodeURIComponent(slug);
+
+  if (decodedSlug === "גלריה") {
+    return buildMetadata({
+      title: "גלריית וידאו | עבודות אינסטלציה וביובית מהשטח",
+      description:
+        "סרטוני עבודה אמיתיים של גיא האינסטלטור: איתור נזילות, צילום קווי ביוב, פתיחת סתימות, ביובית, בדיקות לחץ ותיקוני צנרת.",
+      path: "/גלריה",
+      image: "/images/cinematic/work-gallery-collage.png",
+    });
+  }
+
+  const page = getPageBySlug(decodedSlug);
 
   if (!page) {
     return buildMetadata({
@@ -37,6 +50,11 @@ export async function generateMetadata({ params }: PageProps) {
 export default async function DynamicPage({ params }: PageProps) {
   const { slug } = await params;
   const decodedSlug = decodeURIComponent(slug);
+
+  if (decodedSlug === "גלריה") {
+    return <VideoGalleryPage />;
+  }
+
   const page = getPageBySlug(decodedSlug);
 
   if (!page) {

@@ -109,7 +109,7 @@ export function GlossaryArticle({ entry }: { entry: GlossaryEntry }) {
 
             <aside className="glass-panel rounded-[2rem] p-6">
               <ShieldCheck className="cool-icon h-9 w-9" aria-hidden="true" />
-              <p className="cool-heading mt-5 text-3xl font-black">הסבר מעשי, לא טקסט ישן</p>
+              <p className="cool-heading mt-5 text-3xl font-black">הסבר מעשי וברור</p>
               <p className="mt-4 text-lg leading-8 text-blue-100">{entry.summary}</p>
             </aside>
           </div>

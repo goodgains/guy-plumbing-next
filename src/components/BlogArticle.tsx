@@ -11,6 +11,7 @@ import { CTASection } from "./CTASection";
 import { FAQ } from "./FAQ";
 import { JsonLd } from "./JsonLd";
 import { RelatedArticles } from "./RelatedArticles";
+import { RelatedVideos } from "./RelatedVideos";
 
 export function BlogArticle({ post }: { post: BlogPost }) {
   const relatedServices = getRelatedServices(post.relatedServiceSlugs);
@@ -221,6 +222,12 @@ export function BlogArticle({ post }: { post: BlogPost }) {
           </div>
         </section>
 
+        <RelatedVideos
+          blogSlug={post.slug}
+          serviceSlugs={post.relatedServiceSlugs}
+          title="סרטונים שיעזרו להבין את התקלה"
+          description="בחרנו סרטונים רלוונטיים למאמר הזה מתוך עבודות אמיתיות: אבחון, פתיחה, צילום ותיקון לפי סוג התקלה."
+        />
         <CTASection
           title="רוצים להבין מה נכון לתקלה שלכם?"
           text="חייגו או שלחו וואטסאפ עם תמונה קצרה. תקבלו הכוונה ברורה לפני שמתחילים עבודה."

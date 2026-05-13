@@ -103,8 +103,8 @@ summary::-webkit-details-marker {
 .cool-heading {
   color: #93c5fd;
   background-image:
-    radial-gradient(circle at 18% 18%, rgb(255 255 255 / 0.95), transparent 18%),
-    linear-gradient(135deg, #f8fbff 0%, #dbeafe 18%, #93c5fd 42%, #7dd3fc 66%, #8b5cf6 100%);
+    radial-gradient(circle at 18% 18%, rgb(255 255 255 / 0.55), transparent 18%),
+    linear-gradient(135deg, #dff7ff 0%, #93c5fd 24%, #7dd3fc 48%, #60a5fa 72%, #8b5cf6 100%);
   background-size:
     140% 140%,
     100% 100%;
@@ -115,6 +115,17 @@ summary::-webkit-details-marker {
   filter:
     drop-shadow(0 12px 30px rgb(14 165 233 / 0.18))
     drop-shadow(0 1px 0 rgb(255 255 255 / 0.12));
+}
+
+main .bg-red-600 .cool-heading,
+footer .bg-red-600 .cool-heading {
+  color: #ffffff;
+  background-image: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  text-shadow: none;
+  filter: none;
 }
 
 .cool-subheading {

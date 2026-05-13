@@ -2,6 +2,7 @@ import { business } from "@/data/business";
 import type { BlogPost } from "@/data/blog-posts";
 import type { FAQItem } from "@/data/services";
 import type { SitePage } from "@/data/site-pages";
+import type { VideoItem } from "@/data/videos";
 import { absoluteUrl } from "./seo";
 
 export function localBusinessSchema() {
@@ -121,5 +122,28 @@ export function articleSchema(post: BlogPost) {
     publisher: {
       "@id": `${business.baseUrl}/#business`,
     },
+  };
+}
+
+export function videoGallerySchema(videos: VideoItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "גלריית סרטוני אינסטלציה וביובית",
+    itemListElement: videos.map((video, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "VideoObject",
+        name: video.title,
+        description: video.description,
+        thumbnailUrl: `https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`,
+        embedUrl: `https://www.youtube.com/embed/${video.youtubeId}`,
+        url: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+        publisher: {
+          "@id": `${business.baseUrl}/#business`,
+        },
+      },
+    })),
   };
 }

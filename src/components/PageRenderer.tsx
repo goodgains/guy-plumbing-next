@@ -11,9 +11,9 @@ import { FAQ } from "./FAQ";
 import { Hero } from "./Hero";
 import { JsonLd } from "./JsonLd";
 import { RelatedArticles } from "./RelatedArticles";
+import { RelatedVideos } from "./RelatedVideos";
 import { Reviews } from "./Reviews";
 import { ServiceGrid } from "./ServiceGrid";
-import { TrustBadges } from "./TrustBadges";
 import { WorkProofGallery } from "./WorkProofGallery";
 
 export function PageRenderer({ page }: { page: SitePage }) {
@@ -45,7 +45,6 @@ export function PageRenderer({ page }: { page: SitePage }) {
         primaryLabel="חייג עכשיו לשירות מהיר"
         breadcrumbs={breadcrumbs}
       />
-      <TrustBadges />
       <main>
         <section className="cinematic-section relative overflow-hidden py-24 text-white md:py-36">
           <div className="absolute inset-0 soft-grid opacity-25" aria-hidden="true" />
@@ -109,6 +108,11 @@ export function PageRenderer({ page }: { page: SitePage }) {
           </div>
         </section>
         <WorkProofGallery serviceSlugs={workProofSlugs} />
+        <RelatedVideos
+          serviceSlugs={workProofSlugs}
+          title="וידאו מהשטח לשירות הזה"
+          description="סרטונים קצרים מעבודות אמיתיות שממחישים את האבחון, הציוד והגישה המקצועית לפי סוג התקלה."
+        />
         {page.slug === "אזורי-שירות" ? <CityGrid /> : null}
         <CTASection title={page.ctaTitle} text={page.ctaText} />
         <ServiceGrid compact slugs={page.relatedServiceSlugs} />

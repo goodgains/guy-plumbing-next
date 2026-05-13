@@ -1,13 +1,25 @@
-﻿import Image from "next/image";
+"use client";
+
+import Image from "next/image";
 import Link from "next/link";
-import { BookOpenCheck, Clock3, ShieldCheck, Wrench } from "lucide-react";
+import { BookOpenCheck, FileText, Filter, Wrench } from "lucide-react";
+import { useMemo, useState } from "react";
 import { blogPosts } from "@/data/blog-posts";
 import { BlogCard } from "./BlogCard";
 
 const categories = Array.from(new Set(blogPosts.map((post) => post.category)));
+type BlogFilter = "הכל" | string;
 
 export function BlogIndex() {
-  const [featured, ...posts] = blogPosts;
+  const [selectedCategory, setSelectedCategory] = useState<BlogFilter>("הכל");
+  const filteredPosts = useMemo(() => {
+    if (selectedCategory === "הכל") {
+      return blogPosts;
+    }
+
+    return blogPosts.filter((post) => post.category === selectedCategory);
+  }, [selectedCategory]);
+  const [featured, ...posts] = filteredPosts;
 
   return (
     <main>
@@ -33,19 +45,25 @@ export function BlogIndex() {
           <div>
             <p className="text-lg font-black text-red-300">מדריכי אינסטלציה וביובית</p>
             <h1 className="mt-5 max-w-4xl break-words text-4xl font-black leading-[1.06] tracking-normal text-white drop-shadow-[0_10px_34px_rgba(0,0,0,0.78)] [text-wrap:balance] sm:text-5xl md:text-7xl md:leading-[0.98]">
-              ידע מקצועי קצר, ברור ושימושי לפני שמזמינים שירות.
+              מאמרים מקצועיים מלאים לפני שמזמינים שירות.
             </h1>
             <p className="mt-7 max-w-3xl text-2xl leading-10 text-[#e6ded2] drop-shadow-[0_6px_22px_rgba(0,0,0,0.7)]">
-              מדריכים על סתימות, ריחות ביוב, נזילות, דודי שמש, לחץ מים ותקלות שחוזרות שוב ושוב. כתיבה פשוטה שעוזרת להבין מה אפשר לבדוק לבד ומתי כדאי לקרוא לאיש מקצוע.
+              כל המדריכים החשובים רוכזו במבנה חדש ונקי: סתימות, ריחות ביוב, נזילות, דודי שמש, לחץ מים, בדיקות מקצועיות ותקלות שחוזרות שוב ושוב. המידע נשאר עמוק ומעשי, רק מוצג בצורה מודרנית ונוחה יותר לקריאה.
             </p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              {categories.slice(0, 7).map((category) => (
-                <span
+            <div className="mt-9 flex flex-wrap gap-3" aria-label="סינון מאמרים לפי נושא">
+              {["הכל", ...categories].map((category) => (
+                <button
                   key={category}
-                  className="rounded-full border border-white/20 bg-white/10 px-5 py-3 text-base font-black text-white backdrop-blur"
+                  type="button"
+                  onClick={() => setSelectedCategory(category)}
+                  className={`rounded-full border px-5 py-3 text-base font-black backdrop-blur transition ${
+                    selectedCategory === category
+                      ? "border-red-500 bg-red-600 text-white shadow-xl shadow-red-950/25"
+                      : "border-white/20 bg-white/10 text-white hover:border-sky-200/35 hover:bg-white/15"
+                  }`}
                 >
                   {category}
-                </span>
+                </button>
               ))}
             </div>
           </div>
@@ -54,8 +72,8 @@ export function BlogIndex() {
             <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
               {[
                 { icon: BookOpenCheck, label: "מדריכים מקצועיים", value: `${blogPosts.length}` },
-                { icon: ShieldCheck, label: "בדיקה לפני עבודה", value: "מסודר" },
-                { icon: Clock3, label: "זמינות חירום", value: "24/6" },
+                { icon: FileText, label: "תוכן מלא, לא תקצירים", value: "עמוק" },
+                { icon: Filter, label: "סינון מהיר לפי נושא", value: `${categories.length} נושאים` },
               ].map((item) => {
                 const Icon = item.icon;
 
@@ -74,10 +92,31 @@ export function BlogIndex() {
 
       <section className="cinematic-section py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-4">
-          <BlogCard post={featured} featured />
+          <div className="mb-8 flex flex-col gap-4 text-white md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-base font-black text-red-300">
+                {selectedCategory === "הכל" ? "כל המדריכים" : selectedCategory}
+              </p>
+              <h2 className="cool-heading mt-2 text-4xl font-black leading-tight md:text-5xl">
+                {filteredPosts.length} מאמרים זמינים לקריאה
+              </h2>
+            </div>
+            {selectedCategory !== "הכל" ? (
+              <button
+                type="button"
+                onClick={() => setSelectedCategory("הכל")}
+                className="w-fit rounded-full border border-white/15 bg-white/[0.06] px-5 py-3 text-sm font-black text-blue-100 transition hover:bg-white/10 hover:text-white"
+              >
+                הצג את כל המאמרים
+              </button>
+            ) : null}
+          </div>
+
+          {featured ? <BlogCard post={featured} featured /> : null}
         </div>
       </section>
 
+      {posts.length ? (
       <section className="cinematic-section py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-4">
           <div className="grid gap-7 lg:grid-cols-3">
@@ -89,6 +128,7 @@ export function BlogIndex() {
           </div>
         </div>
       </section>
+      ) : null}
 
       <section className="relative overflow-hidden bg-[#061226] py-20 text-white md:py-28">
         <Image

@@ -39,13 +39,13 @@ export function GlossaryIndex() {
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-red-400/30 bg-red-600/15 px-5 py-2 text-sm font-black text-red-100 backdrop-blur">
               <BookOpen className="h-4 w-4" aria-hidden="true" />
-              ידע מקצועי מהאתר הישן, מסודר מחדש
+              ידע מקצועי מסודר וברור
             </p>
             <h1 className="mt-7 max-w-5xl text-5xl font-black leading-[1.05] text-white drop-shadow-[0_14px_40px_rgba(0,0,0,0.82)] md:text-7xl">
               מילון אינסטלציה, ביוב ואיתור נזילות
             </h1>
             <p className="mt-7 max-w-4xl text-2xl leading-10 text-blue-100">
-              הסברים מקצועיים למונחים, תקלות ושיטות עבודה בתחום האינסטלציה והביוב. התוכן שומר על כוונת החיפוש מהאתר הישן, אבל מוצג בצורה נקייה, מודרנית וברורה.
+              הסברים מקצועיים למונחים, תקלות ושיטות עבודה בתחום האינסטלציה והביוב. התוכן בנוי לפי כוונת החיפוש של הלקוח ומוצג בצורה נקייה, מודרנית וברורה.
             </p>
           </div>
 
@@ -62,7 +62,7 @@ export function GlossaryIndex() {
               </div>
               <div className="rounded-2xl bg-white/10 p-4">
                 <p className="text-3xl font-black text-white">301</p>
-                <p className="text-sm font-bold text-blue-100">שמירה על URL ישן</p>
+                <p className="text-sm font-bold text-blue-100">כתובות ברורות לגוגל</p>
               </div>
             </div>
           </aside>
@@ -126,7 +126,7 @@ export function GlossaryIndex() {
                     <p className="text-sm font-black text-red-300">קטגוריה</p>
                     <h2 className="mt-2 text-3xl font-black">{category}</h2>
                     <p className="mt-4 text-base leading-7 text-blue-100">
-                      מונחים ישנים מהאתר הישן, עם הסבר נקי וקישורים לשירותים הרלוונטיים.
+                      מונחים מקצועיים חשובים, עם הסבר נקי וקישורים לשירותים הרלוונטיים.
                     </p>
                   </div>
                   <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

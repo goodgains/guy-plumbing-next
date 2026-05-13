@@ -6,9 +6,8 @@ import {
   Clock3,
   MessageCircle,
   Phone,
+  Search,
   ShieldCheck,
-  Truck,
-  UserRound,
   Wrench,
 } from "lucide-react";
 import { phoneHref, phoneLabel, whatsappHref } from "@/data/business";
@@ -33,41 +32,11 @@ type HeroProps = {
 const globalHeroImage = "/images/hero/emergency-van-rain.png";
 
 const sideSignals = [
-  { label: "שירות מקצועי, עד הגעתנו", icon: ShieldCheck },
-  { label: "הגעה מהירה וזמן קצר", icon: Clock3 },
-  { label: "אינסטלטורים מנוסים ומסודרים", icon: UserRound },
-  { label: "פתרונות מתקדמים לצנרת וביוב", icon: Wrench },
-  { label: "שקיפות מלאה ללא הפתעות", icon: BadgeDollarSign },
-];
-
-const quickHighlights = [
-  { label: "ביובית מוכנה לשטח", icon: Truck },
-  { label: "פתיחת סתימות קשות", icon: Wrench },
-  { label: "איתור וצילום קווים", icon: CheckCircle2 },
-  { label: "שירות חירום 24/6", icon: Clock3 },
-];
-
-const trustItems = [
-  {
-    title: "שירות 24/6",
-    text: "זמינים 24 שעות ביממה, 6 ימים בשבוע",
-    icon: Clock3,
-  },
-  {
-    title: "הגעה מהירה",
-    text: "זמן הגעה קצר ושירות בפריסה רחבה",
-    icon: Truck,
-  },
-  {
-    title: "מקצועיות ואמינות",
-    text: "עבודה עם ציוד מתקדם וצוות מנוסה",
-    icon: ShieldCheck,
-  },
-  {
-    title: "מחירים הוגנים",
-    text: "שקיפות מלאה לפני תחילת העבודה",
-    icon: BadgeDollarSign,
-  },
+  { label: "שואלים על סימנים כבר בשיחה", icon: MessageCircle },
+  { label: "מגיעים עם ציוד שמתאים לתקלה", icon: Wrench },
+  { label: "בודקים לפני פתיחת קיר או ריצוף", icon: Search },
+  { label: "מסבירים מחיר לפני תחילת עבודה", icon: BadgeDollarSign },
+  { label: "בודקים זרימה ונזילה בסיום", icon: CheckCircle2 },
 ];
 
 export function Hero({
@@ -111,11 +80,11 @@ export function Hero({
       <div dir="ltr" className="relative mx-auto grid min-h-[inherit] max-w-7xl items-center gap-10 px-4 pb-12 pt-16 sm:px-6 lg:grid-cols-[0.43fr_0.57fr] lg:px-8">
         <aside className="glass-panel order-2 hidden max-w-sm rounded-lg p-6 text-right lg:order-1 lg:block">
           <p className="flex items-center justify-end gap-3 text-lg font-black text-white">
-            שירות מקצועי, עד הגעתנו
+            לפני שמתחילים לעבוד נכון
             <ShieldCheck className="h-6 w-6 text-red-300" aria-hidden="true" />
           </p>
           <div className="mt-6 divide-y divide-white/10">
-            {sideSignals.slice(1).map((item) => {
+            {sideSignals.map((item) => {
               const Icon = item.icon;
 
               return (
@@ -179,36 +148,9 @@ export function Hero({
             </a>
           </div>
 
-          <div className="mt-10 hidden grid-cols-2 gap-3 md:grid xl:grid-cols-4">
-            {quickHighlights.map((item) => {
-              const Icon = item.icon;
-
-              return (
-                <span key={item.label} className="glass-panel inline-flex min-h-16 items-center justify-center gap-3 rounded-lg px-4 py-3 text-base font-black text-blue-50">
-                  <Icon className="h-5 w-5 text-red-300" aria-hidden="true" />
-                  {item.label}
-                </span>
-              );
-            })}
-          </div>
-        </div>
-      </div>
-
-      <div className="relative mx-auto hidden max-w-7xl px-4 pb-10 md:block lg:mt-4">
-        <div className="glass-panel grid overflow-hidden rounded-lg md:grid-cols-4">
-          {trustItems.map((item, index) => {
-            const Icon = item.icon;
-
-            return (
-              <div key={item.title} className={`flex items-center justify-center gap-5 p-6 text-right ${index ? "border-r border-white/10" : ""}`}>
-                <Icon className="h-9 w-9 shrink-0 text-red-500" aria-hidden="true" />
-                <div>
-                  <p className="text-xl font-black text-white">{item.title}</p>
-                  <p className="mt-2 text-sm font-semibold leading-6 text-blue-100">{item.text}</p>
-                </div>
-              </div>
-            );
-          })}
+          <p className="mx-auto mt-10 max-w-2xl border-t border-white/12 pt-5 text-base font-black leading-8 text-red-200/90 lg:mx-0">
+            שיחה קצרה · אבחון לפי סימנים · ציוד מתאים · פתרון שמחזיק לאורך זמן
+          </p>
         </div>
       </div>
     </section>

@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     new Set([
       "/",
       ...sitePages.map((page) => `/${page.slug}`),
+      "/גלריה",
       "/blog",
       ...blogPosts.map((post) => `/blog/${post.slug}`),
       "/glossary",
@@ -23,11 +24,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return {
       url: new URL(route, business.baseUrl).toString(),
       lastModified: blogPost?.updated ?? now,
-      changeFrequency: route === "/" || route === "/blog" || route === "/glossary" ? "weekly" : "monthly",
+      changeFrequency: route === "/" || route === "/גלריה" || route === "/blog" || route === "/glossary" ? "weekly" : "monthly",
       priority:
         route === "/"
           ? 1
-          : route === "/blog" || route === "/glossary"
+          : route === "/גלריה" || route === "/blog" || route === "/glossary"
             ? 0.75
             : route.startsWith("/blog/")
               ? 0.62

@@ -6,9 +6,9 @@ import { cities } from "@/data/cities";
 import { mainServices } from "@/data/services";
 
 const footerTrust = [
-  { label: "שירות חירום", value: "24/6", icon: Clock3 },
-  { label: "ביובית וציוד שטח", value: "מוכן", icon: Truck },
-  { label: "עבודה מסודרת", value: "שקופה", icon: ShieldCheck },
+  { label: "בודקים לפני שמחליפים", value: "אבחון", icon: Clock3 },
+  { label: "פתרון שמתאים לתקלה", value: "מדויק", icon: Truck },
+  { label: "שומרים על הבית נקי", value: "מסודר", icon: ShieldCheck },
 ];
 
 export function Footer() {
@@ -87,6 +87,12 @@ export function Footer() {
                   href="/blog"
                 >
                   מדריכים מקצועיים
+                </Link>
+                <Link
+                  className="rounded-lg bg-white/10 px-4 py-3 text-sm font-bold text-blue-100 transition hover:bg-white hover:text-blue-950"
+                  href="/גלריה"
+                >
+                  גלריית וידאו
                 </Link>
                 <Link
                   className="rounded-lg bg-white/10 px-4 py-3 text-sm font-bold text-blue-100 transition hover:bg-white hover:text-blue-950"
