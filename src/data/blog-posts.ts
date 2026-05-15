@@ -3994,10 +3994,43 @@ function applyBlogAddition(post: BlogPost, addition?: BlogPostMigrationAddition)
   };
 }
 
+function blogMetaDescriptionSuffix(post: BlogPost) {
+  const category = `${post.category} ${post.relatedServiceSlugs.join(" ")}`;
+
+  if (category.includes("נזיל")) {
+    return "כולל סימני רטיבות, בדיקות לחץ, מצלמה תרמית ומתי נכון להזמין איתור נזילות מקצועי.";
+  }
+
+  if (category.includes("סתימ")) {
+    return "כולל סימני אזהרה, פעולות בטוחות בבית ומתי להזמין אינסטלטור לפתיחת סתימות בלי נזק.";
+  }
+
+  if (category.includes("ביוב")) {
+    return "כולל הסבר על שאיבות, שטיפה בלחץ, צילום קווי ביוב ומתי נדרש שירות ביובית.";
+  }
+
+  if (category.includes("דוד") || category.includes("מים")) {
+    return "כולל בדיקות מעשיות, תקלות נפוצות, בטיחות ומתי כדאי להזמין אינסטלטור מקצועי.";
+  }
+
+  return "כולל הסבר מעשי, טעויות נפוצות, בדיקות ראשוניות ומתי כדאי להזמין איש מקצוע.";
+}
+
+function optimizeBlogMetadata(post: BlogPost): BlogPost {
+  if (post.description.length >= 110) {
+    return post;
+  }
+
+  return {
+    ...post,
+    description: `${post.description} ${blogMetaDescriptionSuffix(post)}`,
+  };
+}
+
 export const blogPosts: BlogPost[] = rawBlogPosts.map((post) => {
   const migratedPost = applyBlogAddition(post, migrationBlogDepth[post.slug]);
 
-  return applyBlogAddition(migratedPost, fullSeoBlogDepth[post.slug]);
+  return optimizeBlogMetadata(applyBlogAddition(migratedPost, fullSeoBlogDepth[post.slug]));
 });
 
 export const allBlogSlugs = blogPosts.map((post) => post.slug);

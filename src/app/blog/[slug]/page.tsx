@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
     description: post.description,
     path: `/blog/${post.slug}`,
     image: post.image,
+    type: "article",
   });
 }
 

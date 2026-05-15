@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: GlossaryEntryPageProps) {
     description: entry.description,
     path: `/glossary/${entry.slug}`,
     image: entry.image,
+    type: "article",
   });
 }
 

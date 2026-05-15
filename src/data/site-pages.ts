@@ -264,6 +264,23 @@ const leakDetectionSections: PageSection[] = [
   },
 ];
 
+function compactMetaDetail(text: string, limit = 92) {
+  const normalized = text.replace(/\s+/g, " ").trim();
+
+  if (normalized.length <= limit) {
+    return normalized;
+  }
+
+  const snippet = normalized.slice(0, limit);
+  const sentenceEnd = snippet.lastIndexOf(".");
+
+  if (sentenceEnd > 45) {
+    return snippet.slice(0, sentenceEnd + 1);
+  }
+
+  return `${snippet.replace(/\s+\S*$/, "")}.`;
+}
+
 function serviceToPage(service: Service): SitePage {
   const isPlumberPage = service.slug === "אינסטלטור";
   const isLeakDetectionPage = service.slug === "איתור-נזילות";
@@ -327,8 +344,8 @@ function plumberCityPage(city: City): SitePage {
   return {
     slug: city.plumberSlug,
     title: `אינסטלטור ${city.phrase} 24/6`,
-    seoTitle: `אינסטלטור ${city.phrase} 24/6 | פתיחת סתימות, נזילות ושירות חירום`,
-    description: `מחפשים אינסטלטור ${city.phrase}? שירות מהיר 24/6 לפתיחת סתימות, איתור נזילות, תיקוני צנרת ושירות חירום. חייגו עכשיו לקבלת שירות.`,
+    seoTitle: `אינסטלטור ${city.phrase} 24/6 | סתימות, נזילות וצנרת`,
+    description: `אינסטלטור ${city.phrase} 24/6 לפתיחת סתימות, איתור נזילות, תיקוני צנרת וברזים. ${compactMetaDetail(city.plumbingNeed)} מענה מהיר עם הסבר ברור.`,
     eyebrow: `שירות אינסטלציה ${city.phrase}`,
     heroTitle: `אינסטלטור ${city.phrase} 24/6`,
     heroSubtitle: `${city.plumbingNeed} זמינים למענה מהיר, עבודה נקייה והסבר ברור לפני ביצוע.`,
@@ -386,8 +403,8 @@ function sewerCityPage(city: City): SitePage {
   return {
     slug: city.sewerSlug,
     title: `ביובית ${city.phrase} 24/6`,
-    seoTitle: `ביובית ${city.phrase} 24/6 | שאיבות ביוב, פתיחת סתימות וצילום קווים`,
-    description: `מחפשים ביובית ${city.phrase}? שירות מהיר 24/6 לשאיבות ביוב, פתיחת סתימות קשות, צילום קווי ביוב ושאיבת הצפות. חייגו עכשיו לקבלת שירות.`,
+    seoTitle: `ביובית ${city.phrase} 24/6 | שאיבות, שטיפה וצילום קווים`,
+    description: `ביובית ${city.phrase} 24/6 לשאיבות ביוב, פתיחת סתימות קשות, שטיפה בלחץ וצילום קווי ביוב. ${compactMetaDetail(city.sewerNeed)} שירות נקי ומתואם.`,
     eyebrow: `שירות ביובית ${city.phrase}`,
     heroTitle: `ביובית ${city.phrase} 24/6`,
     heroSubtitle: `${city.sewerNeed} שירות מהיר לשאיבה, שטיפה בלחץ, פתיחת סתימות וצילום קווי ביוב.`,
@@ -451,8 +468,8 @@ function leakCityPage(city: City): SitePage | null {
   return {
     slug: city.leakSlug,
     title: `מאתר נזילות מים ${city.phrase}`,
-    seoTitle: `מאתר נזילות מים ${city.phrase} | איתור מדויק ללא הרס מיותר`,
-    description: `מחפשים מאתר נזילות מים ${city.phrase}? איתור רטיבות, פיצוץ בצנרת ונזילות סמויות עם ציוד מתקדם, אבחון מסודר ותיקון ממוקד.`,
+    seoTitle: `איתור נזילות ${city.phrase} | מצלמה תרמית ובדיקות לחץ`,
+    description: `איתור נזילות ${city.phrase} עם מצלמה תרמית, מד לחות ובדיקות לחץ לפי הצורך. ${compactMetaDetail(city.leakNeed)} אבחון לפני שבירה.`,
     eyebrow: `איתור נזילות מים ${city.phrase}`,
     heroTitle: `מאתר נזילות מים ${city.phrase}`,
     heroSubtitle: `${city.leakNeed} בודקים את מקור הרטיבות לפני שבירה ומסבירים את אפשרויות התיקון.`,
@@ -507,7 +524,7 @@ function leakCityPage(city: City): SitePage | null {
 const aboutPage: SitePage = {
   slug: "אודות",
   title: `אודות ${business.name}`,
-  seoTitle: `אודות | ${business.name}`,
+  seoTitle: `אודות גיא האינסטלטור | אינסטלציה וביובית 24/6`,
   description:
     "הכירו את גיא אינסטלציה וביובית: שירות מקצועי, מהיר ונקי לאינסטלציה, ביובית, שאיבות ואיתור נזילות באזורי המרכז, השפלה והדרום.",
   eyebrow: "מקצועיות, זמינות ושקיפות",
@@ -554,7 +571,7 @@ const aboutPage: SitePage = {
 const contactPage: SitePage = {
   slug: "צור-קשר",
   title: "צור קשר",
-  seoTitle: `צור קשר | ${business.name}`,
+  seoTitle: `צור קשר | אינסטלטור וביובית 24/6`,
   description:
     "צרו קשר עם גיא אינסטלציה וביובית לשירות אינסטלטור, ביובית, פתיחת סתימות, איתור נזילות ושאיבות חירום 24/6.",
   eyebrow: "מענה מהיר",
@@ -606,7 +623,7 @@ const contactPage: SitePage = {
 const serviceAreasPage: SitePage = {
   slug: "אזורי-שירות",
   title: "אזורי שירות",
-  seoTitle: "אזורי שירות | גיא האינסטלטור ושירותי ביובית במרכז, בשפלה ובדרום",
+  seoTitle: "אזורי שירות | אינסטלטור וביובית במרכז, בשפלה ובדרום",
   description:
     "אזורי השירות של גיא האינסטלטור ושירותי ביובית: אינסטלטור זמין 24/6, ביובית, פתיחת סתימות, איתור נזילות וצילום קווי ביוב במרכז, בשפלה ובדרום.",
   eyebrow: "פריסה רחבה 24/6",
@@ -741,7 +758,6 @@ export const cityPages = [
 
 export const sitePages: SitePage[] = [
   ...servicePages,
-  emergencyPlumberPage,
   ...cityPages,
   serviceAreasPage,
   aboutPage,

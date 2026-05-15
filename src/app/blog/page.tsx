@@ -5,9 +5,9 @@ import { breadcrumbSchema, localBusinessSchema } from "@/lib/schema";
 import { absoluteUrl, buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "בלוג אינסטלציה וביובית | מדריכים מקצועיים",
+  title: "בלוג אינסטלציה וביובית | מדריכים על סתימות ונזילות",
   description:
-    "מדריכי אינסטלציה, ביובית, פתיחת סתימות ואיתור נזילות בעברית ברורה, עם קישורים לשירותים הרלוונטיים וקריאה מהירה לפעולה.",
+    "מדריכים מקצועיים על אינסטלטור, פתיחת סתימות, ריח ביוב, איתור נזילות, לחץ מים, ביובית וצילום קווי ביוב עם הסברים ברורים וקישורים לשירות המתאים.",
   path: "/blog",
   image: "/images/field/sewer-jetting-van.jpeg",
 });

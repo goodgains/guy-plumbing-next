@@ -5,9 +5,9 @@ import { absoluteUrl, buildMetadata } from "@/lib/seo";
 import { breadcrumbSchema, localBusinessSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
-  title: "מילון אינסטלציה, ביוב ואיתור נזילות | גיא אינסטלציה וביובית",
+  title: "מילון אינסטלציה וביוב | מושגים, תקלות ונזילות",
   description:
-    "מילון מקצועי למונחי אינסטלציה, ביוב, ניקוז ואיתור נזילות עם הסברים מודרניים, ברורים וקישורים לשירותים הרלוונטיים.",
+    "מילון מקצועי למונחי אינסטלציה, ביוב, ניקוז ואיתור נזילות: בדיקות לחץ, מצלמת ביוב, סתימות, רטיבות, צנרת וקישורים לשירותים הרלוונטיים.",
   path: "/glossary",
   image: "/images/cinematic/work-gallery-collage.png",
 });

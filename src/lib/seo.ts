@@ -6,6 +6,7 @@ type SeoInput = {
   description: string;
   path?: string;
   image?: string;
+  type?: "website" | "article";
 };
 
 export function absoluteUrl(path = "/") {
@@ -17,14 +18,16 @@ export function buildMetadata({
   description,
   path = "/",
   image = "/images/field/sewer-jetting-van.jpeg",
+  type = "website",
 }: SeoInput): Metadata {
   const url = absoluteUrl(path);
+  const imageUrl = absoluteUrl(image);
 
   return {
     title,
     description,
     alternates: {
-      canonical: path,
+      canonical: url,
     },
     openGraph: {
       title,
@@ -32,10 +35,10 @@ export function buildMetadata({
       url,
       siteName: business.name,
       locale: "he_IL",
-      type: "website",
+      type,
       images: [
         {
-          url: image,
+          url: imageUrl,
           width: 1200,
           height: 630,
           alt: title,
@@ -46,7 +49,7 @@ export function buildMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: [imageUrl],
     },
   };
 }
