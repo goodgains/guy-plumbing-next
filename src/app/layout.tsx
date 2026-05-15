@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import Script from "next/script";
 import { business } from "@/data/business";
 import { EmergencyBanner } from "@/components/EmergencyBanner";
 import { Footer } from "@/components/Footer";
@@ -8,6 +9,8 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import "./globals.css";
 
 const allowIndexing = process.env.ALLOW_INDEXING === "true";
+const googleTagId = process.env.NEXT_PUBLIC_GOOGLE_TAG_ID ?? "G-SNJGEL9M5N";
+const shouldLoadGoogleTag = allowIndexing && googleTagId;
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.baseUrl),
@@ -69,6 +72,25 @@ export default function RootLayout({
       className="h-full antialiased"
     >
       <body className="flex min-h-full flex-col overflow-x-hidden">
+        {shouldLoadGoogleTag ? (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${googleTagId}`}
+              strategy="afterInteractive"
+            />
+            <Script
+              id="google-tag"
+              strategy="afterInteractive"
+            >
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${googleTagId}');
+              `}
+            </Script>
+          </>
+        ) : null}
         <EmergencyBanner />
         <Header />
         <div className="flex flex-1 flex-col">{children}</div>
